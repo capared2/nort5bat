@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 24,
   "count": 60,
-  "updated_at": "2026-11-28T08:03:21.412579Z",
+  "updated_at": "2026-11-28T20:18:31.949087Z",
   "titles": [
     {
       "id": "10008507-deep_water",
@@ -3685,10 +3685,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKY668PX/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:37:41.548145Z"
+      "scraped_at": "2026-11-28T20:18:07.987136Z"
     },
     {
       "id": "the_blue_black_hussar",

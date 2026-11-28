@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 36,
   "count": 60,
-  "updated_at": "2026-11-27T21:26:29.905639Z",
+  "updated_at": "2026-11-28T20:18:31.984115Z",
   "titles": [
     {
       "id": "1174414-color_of_olives",
@@ -3063,10 +3063,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DMKQN86G/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:33:19.663252Z"
+      "scraped_at": "2026-11-28T20:13:47.106520Z"
     },
     {
       "id": "searchers_2021",
@@ -3159,7 +3164,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:36:48.921217Z"
+      "scraped_at": "2026-11-28T20:17:16.011071Z"
     },
     {
       "id": "searching_for_the_wrong_eyed_jesus_2005",
@@ -3270,7 +3275,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:36:55.475799Z"
+      "scraped_at": "2026-11-28T20:17:23.003824Z"
     },
     {
       "id": "sick_the_life_and_death_of_bob_flanagan_supermasochist",

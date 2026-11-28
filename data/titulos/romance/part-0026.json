@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 26,
   "count": 60,
-  "updated_at": "2026-11-28T07:58:59.075081Z",
+  "updated_at": "2026-11-28T20:16:31.959665Z",
   "titles": [
     {
       "id": "a_faithful_man",
@@ -4160,10 +4160,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GWY5BVRW/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:30:22.783326Z"
+      "scraped_at": "2026-11-28T20:10:50.274769Z"
     },
     {
       "id": "romeria",
@@ -4289,7 +4294,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:31:01.493373Z"
+      "scraped_at": "2026-11-28T20:11:29.152418Z"
     },
     {
       "id": "sanctuary_2016",
@@ -4399,7 +4404,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T13:34:22.545341Z"
+      "scraped_at": "2026-11-28T20:14:49.807992Z"
     },
     {
       "id": "shubh_mangal_saavdhan",
