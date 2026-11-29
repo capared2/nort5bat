@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 52,
   "count": 60,
-  "updated_at": "2026-11-28T20:12:29.452302Z",
+  "updated_at": "2026-11-29T07:42:43.378129Z",
   "titles": [
     {
       "id": "1046772-three_musketeers",
@@ -5590,10 +5590,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GFNT831Z/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-08T22:19:09.720390Z"
+      "scraped_at": "2026-11-29T07:42:42.430613Z"
     },
     {
       "id": "spy_next_door",
