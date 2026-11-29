@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 20,
   "count": 60,
-  "updated_at": "2026-11-29T07:36:18.238861Z",
+  "updated_at": "2026-11-29T20:44:48.505939Z",
   "titles": [
     {
       "id": "10009552-julia",
@@ -5453,10 +5453,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DL3LYW53/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:44:39.808486Z"
+      "scraped_at": "2026-11-29T20:40:03.246272Z"
     },
     {
       "id": "state_like_sleep",
@@ -5579,11 +5584,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/State-Like-Sleep/1030054?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CGQRHZ4Y/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:48:24.732245Z"
+      "scraped_at": "2026-11-29T20:43:47.542327Z"
     },
     {
       "id": "styx_2019",

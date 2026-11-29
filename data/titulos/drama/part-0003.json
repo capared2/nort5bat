@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-11-28T20:16:31.494630Z",
+  "updated_at": "2026-11-29T20:44:48.226417Z",
   "titles": [
     {
       "id": "1143937-best_thief_in_the_world",
@@ -4721,10 +4721,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D9414521/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:44:45.674734Z"
+      "scraped_at": "2026-11-29T20:40:09.111205Z"
     },
     {
       "id": "starring_jerry_as_himself",
@@ -4824,7 +4829,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:48:07.615725Z"
+      "scraped_at": "2026-11-29T20:43:31.640860Z"
     },
     {
       "id": "step_mother",
@@ -4880,7 +4885,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:49:08.945950Z"
+      "scraped_at": "2026-11-29T20:44:32.561172Z"
     },
     {
       "id": "superior_2022",

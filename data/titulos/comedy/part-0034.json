@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 34,
   "count": 60,
-  "updated_at": "2026-11-29T07:38:20.331300Z",
+  "updated_at": "2026-11-29T20:44:47.880584Z",
   "titles": [
     {
       "id": "10009169-man_in_the_chair",
@@ -6040,7 +6040,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:44:00.760580Z"
+      "scraped_at": "2026-11-29T20:39:24.187984Z"
     },
     {
       "id": "sparkler",
@@ -6161,7 +6161,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:45:11.750390Z"
+      "scraped_at": "2026-11-29T20:40:35.197805Z"
     },
     {
       "id": "staying_vertical",
@@ -6285,10 +6285,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HF4XB9H3/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:48:48.448400Z"
+      "scraped_at": "2026-11-29T20:44:11.503070Z"
     },
     {
       "id": "swimming_with_sharks",

@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 13,
   "count": 9,
-  "updated_at": "2026-11-24T00:06:02.988310Z",
+  "updated_at": "2026-11-29T20:45:08.244336Z",
   "titles": [
     {
       "id": "big_fish_and_begonia",
@@ -654,21 +654,21 @@
       "title": "Steps",
       "original_title": "Steps",
       "genres": [
+        "Kids & Family",
         "Comedy",
         "Animation",
         "Adventure",
-        "Fantasy",
-        "Kids & Family"
+        "Fantasy"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
-      "runtime_minutes": 101,
-      "certificate": "In Theaters Nov 20",
-      "rating": null,
+      "runtime_minutes": 94,
+      "certificate": "PG",
+      "rating": 6.5,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": 32,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -743,10 +743,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/81212809?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:34:02.160029Z"
+      "scraped_at": "2026-11-29T20:44:48.795717Z"
     },
     {
       "id": "that_time_i_got_reincarnated_as_a_slime_the_movie_scarlet_bond",

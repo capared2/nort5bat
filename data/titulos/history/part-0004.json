@@ -2,7 +2,7 @@
   "genre": "history",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-11-28T20:18:32.905024Z",
+  "updated_at": "2026-11-29T20:38:46.521034Z",
   "titles": [
     {
       "id": "10002516-lost_city",
@@ -4845,10 +4845,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HMK3PC5B/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T06:42:54.049894Z"
+      "scraped_at": "2026-11-29T20:38:18.117190Z"
     },
     {
       "id": "sunset_2019",
