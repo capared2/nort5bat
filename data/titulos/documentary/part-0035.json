@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 35,
   "count": 60,
-  "updated_at": "2026-11-29T07:40:20.958098Z",
+  "updated_at": "2026-11-30T08:38:03.652649Z",
   "titles": [
     {
       "id": "11816",
@@ -3539,7 +3539,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:25:38.818560Z"
+      "scraped_at": "2026-11-30T08:31:37.953283Z"
     },
     {
       "id": "storm_lake",
@@ -3623,10 +3623,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GW5WTMCY/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:26:05.013031Z"
+      "scraped_at": "2026-11-30T08:32:03.136173Z"
     },
     {
       "id": "tahrir_liberation_square",
@@ -3714,7 +3719,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:32:01.265219Z"
+      "scraped_at": "2026-11-30T08:38:02.062568Z"
     },
     {
       "id": "the_devils_miner",

@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 43,
   "count": 60,
-  "updated_at": "2026-11-29T20:44:47.935753Z",
+  "updated_at": "2026-11-30T08:38:03.227290Z",
   "titles": [
     {
       "id": "10009186-skippy",
@@ -5534,10 +5534,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKZ1VZMP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:27:14.526898Z"
+      "scraped_at": "2026-11-30T08:33:12.911509Z"
     },
     {
       "id": "super",
@@ -5642,7 +5647,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:29:21.084756Z"
+      "scraped_at": "2026-11-30T08:35:22.045168Z"
     },
     {
       "id": "syrup_2013",
@@ -5767,7 +5772,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-09T22:31:46.352554Z"
+      "scraped_at": "2026-11-30T08:37:47.021865Z"
     },
     {
       "id": "the-idiots",
