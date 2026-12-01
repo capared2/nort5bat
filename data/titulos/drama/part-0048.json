@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 48,
   "count": 60,
-  "updated_at": "2026-11-30T08:39:44.732759Z",
+  "updated_at": "2026-12-01T02:22:01.243140Z",
   "titles": [
     {
       "id": "1096098-la_cucaracha",
@@ -4925,10 +4925,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HN1X91K2/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T07:26:22.800781Z"
+      "scraped_at": "2026-12-01T02:19:07.273884Z"
     },
     {
       "id": "the_antique_2024",
@@ -5047,7 +5052,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T07:29:02.270785Z"
+      "scraped_at": "2026-12-01T02:21:46.727259Z"
     },
     {
       "id": "the_delta",

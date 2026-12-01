@@ -1,7 +1,7 @@
 {
   "genre": "biography",
   "name": "Biography",
-  "count": 759,
+  "count": 761,
   "titles": [
     {
       "id": "1148076-no_direction_home_bob_dylan",
@@ -3615,6 +3615,31 @@
       ]
     },
     {
+      "id": "artificial_2026",
+      "category": "mystery-thriller",
+      "type": "movie",
+      "title": "Artificial",
+      "original_title": "Artificial",
+      "year": null,
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Mystery & Thriller",
+        "Drama"
+      ],
+      "rating": 7.7,
+      "votes": null,
+      "tomatometer": null,
+      "audience_score": null,
+      "runtime_minutes": 140,
+      "certificate": "PG-13",
+      "poster": "https://resizing.flixster.com/HQWDk_yVuJIRRlajmkiJWvmX11Q=/300x450/v2/https://resizing.flixster.com/Essmqoj5s4VwkMEgR_EleibDdHY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzA0ZTQyM2ZkLTJiYzAtNGEzNi04OTIxLTlhNzQyNzRhZWYwZi5qcGc=",
+      "plot": "From Luca Guadagnino comes the story of OpenAI and the two decade artificial intelligence arms race. When computer scientist Ilya Sutskever (Yura Borisov) and AI pioneer Professor Geoffrey Hinton…",
+      "directors": [
+        "Luca Guadagnino"
+      ]
+    },
+    {
       "id": "beautiful_mind",
       "category": "mystery-thriller",
       "type": "movie",
@@ -4736,30 +4761,6 @@
       "plot": "While in Uganda on a medical mission, Scottish doctor Nicholas Garrigan becomes the personal physician and close confidant of dictator Idi Amin. Although at first Dr. Garrigan feels flattered by his…",
       "directors": [
         "Kevin Macdonald"
-      ]
-    },
-    {
-      "id": "tick_tick_boom",
-      "category": "musical",
-      "type": "movie",
-      "title": "Tick, Tick... Boom!",
-      "original_title": "Tick, Tick... Boom!",
-      "year": 2021,
-      "genres": [
-        "Musical",
-        "Drama",
-        "Biography"
-      ],
-      "rating": 7.6,
-      "votes": null,
-      "tomatometer": null,
-      "audience_score": null,
-      "runtime_minutes": 115,
-      "certificate": "PG-13",
-      "poster": "https://resizing.flixster.com/zuHR9y2Z_72gmCucYVFd0uiRq-w=/300x450/v2/https://resizing.flixster.com/4_ssPkkL6X1ACSA0K3W6YQOXOWk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE4ZmFlZjk1LTNjNzQtNDA0Yy05MGJjLTVlYTAwNDFjZjQ4Yy5qcGc=",
-      "plot": "Pulitzer Prize and Tony Award winner Lin-Manuel Miranda makes his feature directorial debut with tick, tick...BOOM!, an adaptation of the autobiographical musical by Jonathan Larson, who…",
-      "directors": [
-        "Lin-Manuel Miranda"
       ]
     }
   ]

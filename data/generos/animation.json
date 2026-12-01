@@ -1,7 +1,7 @@
 {
   "genre": "animation",
   "name": "Animation",
-  "count": 487,
+  "count": 492,
   "titles": [
     {
       "id": "toy_story",
@@ -4804,6 +4804,33 @@
       ]
     },
     {
+      "id": "a_cat_in_paris",
+      "category": "animation",
+      "type": "movie",
+      "title": "A Cat in Paris",
+      "original_title": "A Cat in Paris",
+      "year": 2012,
+      "genres": [
+        "Kids & Family",
+        "Crime",
+        "Drama",
+        "Mystery & Thriller",
+        "Animation"
+      ],
+      "rating": 6.8,
+      "votes": null,
+      "tomatometer": null,
+      "audience_score": null,
+      "runtime_minutes": 65,
+      "certificate": "PG",
+      "poster": "https://resizing.flixster.com/-jLRlwHcLZVoSBOE3VHcFUaJ1qs=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9259497_p_v13_ab.jpg",
+      "plot": "A girl, struck mute by the trauma of her father's death, follows her pet cat across the Parisian rooftops and discovers that the animal has been working as a burglar's accomplice.",
+      "directors": [
+        "Jean-Loup Felicioli",
+        "Alain Gagnol"
+      ]
+    },
+    {
       "id": "abominable",
       "category": "animation",
       "type": "movie",
@@ -5056,32 +5083,6 @@
       "directors": [
         "Conrad Vernon",
         "Greg Tiernan"
-      ]
-    },
-    {
-      "id": "the_bad_guys_2",
-      "category": "animation",
-      "type": "movie",
-      "title": "The Bad Guys 2",
-      "original_title": "The Bad Guys 2",
-      "year": 2025,
-      "genres": [
-        "Kids & Family",
-        "Comedy",
-        "Adventure",
-        "Animation"
-      ],
-      "rating": 6.8,
-      "votes": null,
-      "tomatometer": null,
-      "audience_score": null,
-      "runtime_minutes": 104,
-      "certificate": "PG",
-      "poster": "https://resizing.flixster.com/_NPEp8g6s4ge1nKm8C0vRnLSdvU=/300x450/v2/https://resizing.flixster.com/VDxti2yXL-Hf_PeMNNV0lFgSOHU=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2E1YmI2YWE5LTI3NTMtNGUyZC04MjJhLWI4ZjQ0NzE4N2E1OC5qcGc=",
-      "plot": "Everyone's favorite felons are back, and this time, they've got company. In the new action-packed chapter from DreamWorks Animation's acclaimed comedy smash about a crackerjack crew of animal…",
-      "directors": [
-        "Pierre Perifel",
-        "JP Sans"
       ]
     }
   ]

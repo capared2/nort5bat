@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-11-29T07:42:46.041575Z",
-  "total_titles": 20993,
+  "generated_at": "2026-12-01T02:26:38.775233Z",
+  "total_titles": 21041,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3523,
+      "titles": 3525,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -243,15 +243,15 @@
         },
         {
           "file": "titulos/drama/part-0059.json",
-          "count": 45
+          "count": 47
         }
       ],
-      "tagged": 9444
+      "tagged": 9473
     },
     {
       "genre": "comedy",
       "name": "Comedy",
-      "titles": 3175,
+      "titles": 3187,
       "files": [
         {
           "file": "titulos/comedy/part-0001.json",
@@ -463,15 +463,19 @@
         },
         {
           "file": "titulos/comedy/part-0053.json",
-          "count": 58
+          "count": 60
+        },
+        {
+          "file": "titulos/comedy/part-0054.json",
+          "count": 10
         }
       ],
-      "tagged": 5425
+      "tagged": 5440
     },
     {
       "genre": "mystery-thriller",
       "name": "Mystery & Thriller",
-      "titles": 1910,
+      "titles": 1914,
       "files": [
         {
           "file": "titulos/mystery-thriller/part-0001.json",
@@ -599,15 +603,15 @@
         },
         {
           "file": "titulos/mystery-thriller/part-0032.json",
-          "count": 53
+          "count": 57
         }
       ],
-      "tagged": 4064
+      "tagged": 4070
     },
     {
       "genre": "documentary",
       "name": "Documentary",
-      "titles": 2622,
+      "titles": 2624,
       "files": [
         {
           "file": "titulos/documentary/part-0001.json",
@@ -783,10 +787,10 @@
         },
         {
           "file": "titulos/documentary/part-0044.json",
-          "count": 45
+          "count": 47
         }
       ],
-      "tagged": 3588
+      "tagged": 3594
     },
     {
       "genre": "action",
@@ -830,12 +834,12 @@
           "count": 22
         }
       ],
-      "tagged": 2296
+      "tagged": 2300
     },
     {
       "genre": "horror",
       "name": "Horror",
-      "titles": 2122,
+      "titles": 2123,
       "files": [
         {
           "file": "titulos/horror/part-0001.json",
@@ -979,15 +983,15 @@
         },
         {
           "file": "titulos/horror/part-0036.json",
-          "count": 24
+          "count": 25
         }
       ],
-      "tagged": 2127
+      "tagged": 2128
     },
     {
       "genre": "romance",
       "name": "Romance",
-      "titles": 1590,
+      "titles": 1596,
       "files": [
         {
           "file": "titulos/romance/part-0001.json",
@@ -1095,10 +1099,10 @@
         },
         {
           "file": "titulos/romance/part-0027.json",
-          "count": 30
+          "count": 36
         }
       ],
-      "tagged": 1863
+      "tagged": 1870
     },
     {
       "genre": "adventure",
@@ -1118,7 +1122,7 @@
           "count": 32
         }
       ],
-      "tagged": 1507
+      "tagged": 1510
     },
     {
       "genre": "crime",
@@ -1218,7 +1222,7 @@
           "count": 58
         }
       ],
-      "tagged": 1435
+      "tagged": 1436
     },
     {
       "genre": "fantasy",
@@ -1278,12 +1282,12 @@
           "count": 9
         }
       ],
-      "tagged": 1018
+      "tagged": 1020
     },
     {
       "genre": "sci-fi",
       "name": "Sci-Fi",
-      "titles": 833,
+      "titles": 836,
       "files": [
         {
           "file": "titulos/sci-fi/part-0001.json",
@@ -1339,22 +1343,22 @@
         },
         {
           "file": "titulos/sci-fi/part-0014.json",
-          "count": 54
+          "count": 57
         }
       ],
-      "tagged": 990
+      "tagged": 993
     },
     {
       "genre": "kids-family",
       "name": "Kids & Family",
-      "titles": 41,
+      "titles": 43,
       "files": [
         {
           "file": "titulos/kids-family/part-0001.json",
-          "count": 41
+          "count": 43
         }
       ],
-      "tagged": 893
+      "tagged": 900
     },
     {
       "genre": "biography",
@@ -1394,7 +1398,7 @@
           "count": 47
         }
       ],
-      "tagged": 759
+      "tagged": 761
     },
     {
       "genre": "history",
@@ -1431,7 +1435,7 @@
     {
       "genre": "music",
       "name": "Music",
-      "titles": 342,
+      "titles": 345,
       "files": [
         {
           "file": "titulos/music/part-0001.json",
@@ -1455,15 +1459,15 @@
         },
         {
           "file": "titulos/music/part-0006.json",
-          "count": 42
+          "count": 45
         }
       ],
-      "tagged": 523
+      "tagged": 526
     },
     {
       "genre": "lgbtq",
       "name": "LGBTQ+",
-      "titles": 214,
+      "titles": 215,
       "files": [
         {
           "file": "titulos/lgbtq/part-0001.json",
@@ -1479,15 +1483,15 @@
         },
         {
           "file": "titulos/lgbtq/part-0004.json",
-          "count": 34
+          "count": 35
         }
       ],
-      "tagged": 510
+      "tagged": 511
     },
     {
       "genre": "animation",
       "name": "Animation",
-      "titles": 262,
+      "titles": 267,
       "files": [
         {
           "file": "titulos/animation/part-0001.json",
@@ -1507,10 +1511,10 @@
         },
         {
           "file": "titulos/animation/part-0005.json",
-          "count": 22
+          "count": 27
         }
       ],
-      "tagged": 487
+      "tagged": 492
     },
     {
       "genre": "war",
@@ -1547,7 +1551,7 @@
     {
       "genre": "musical",
       "name": "Musical",
-      "titles": 234,
+      "titles": 237,
       "files": [
         {
           "file": "titulos/musical/part-0001.json",
@@ -1563,10 +1567,22 @@
         },
         {
           "file": "titulos/musical/part-0004.json",
-          "count": 55
+          "count": 58
         }
       ],
-      "tagged": 235
+      "tagged": 238
+    },
+    {
+      "genre": "holiday",
+      "name": "Holiday",
+      "titles": 11,
+      "files": [
+        {
+          "file": "titulos/holiday/part-0001.json",
+          "count": 11
+        }
+      ],
+      "tagged": 180
     },
     {
       "genre": "western",
@@ -1589,28 +1605,16 @@
       "tagged": 171
     },
     {
-      "genre": "holiday",
-      "name": "Holiday",
-      "titles": 7,
-      "files": [
-        {
-          "file": "titulos/holiday/part-0001.json",
-          "count": 7
-        }
-      ],
-      "tagged": 161
-    },
-    {
       "genre": "sports",
       "name": "Sports",
-      "titles": 39,
+      "titles": 40,
       "files": [
         {
           "file": "titulos/sports/part-0001.json",
-          "count": 39
+          "count": 40
         }
       ],
-      "tagged": 71
+      "tagged": 72
     },
     {
       "genre": "stand-up",
@@ -1646,11 +1650,11 @@
     {
       "genre": "other",
       "name": "Other",
-      "titles": 4,
+      "titles": 3,
       "files": [
         {
           "file": "titulos/other/part-0001.json",
-          "count": 4
+          "count": 3
         }
       ],
       "tagged": 20
@@ -1660,7 +1664,7 @@
       "name": "Short",
       "titles": 0,
       "files": [],
-      "tagged": 3
+      "tagged": 4
     }
   ]
 }

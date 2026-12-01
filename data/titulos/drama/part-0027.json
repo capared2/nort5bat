@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 27,
   "count": 60,
-  "updated_at": "2026-11-30T08:35:22.746475Z",
+  "updated_at": "2026-12-01T02:20:01.134138Z",
   "titles": [
     {
       "id": "1006416-east_of_eden",
@@ -5672,7 +5672,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T07:26:02.619232Z"
+      "scraped_at": "2026-12-01T02:18:47.326492Z"
     },
     {
       "id": "thaidi_exordre",
@@ -5752,10 +5752,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D3RSGBBT/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T07:26:18.848695Z"
+      "scraped_at": "2026-12-01T02:19:03.684119Z"
     },
     {
       "id": "the_flower_of_my_secret",

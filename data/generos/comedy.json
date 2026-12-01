@@ -1,7 +1,7 @@
 {
   "genre": "comedy",
   "name": "Comedy",
-  "count": 5425,
+  "count": 5440,
   "titles": [
     {
       "id": "august_big_bad_test_film",
@@ -168,6 +168,30 @@
       "certificate": null,
       "poster": "https://resizing.flixster.com/3NCCKZXAFnD5S8jNdigVAb4iDP4=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3584_p_v8_aa.jpg",
       "plot": "In Frank Capra's acclaimed romantic comedy, spoiled heiress Ellie Andrews impetuously marries the scheming King Westley, leading her tycoon father to spirit her away on his yacht. After jumping ship,…",
+      "directors": [
+        "Frank Capra"
+      ]
+    },
+    {
+      "id": "its_a_wonderful_life",
+      "category": "comedy",
+      "type": "movie",
+      "title": "It's a Wonderful Life",
+      "original_title": "It's a Wonderful Life",
+      "year": null,
+      "genres": [
+        "Holiday",
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 9.2,
+      "votes": null,
+      "tomatometer": null,
+      "audience_score": null,
+      "runtime_minutes": 129,
+      "certificate": "PG",
+      "poster": "https://resizing.flixster.com/bi3qV_sK5Y7IoKQo2m81FEN5jEU=/300x450/v2/https://resizing.flixster.com/Mn25ZPDA68cO--PPbYct0ndtWqo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE3MjMxOTA1LTBjNGEtNDcwOC1hZDI4LTdmNmQzZmRiYjRiOS5qcGc=",
+      "plot": "After George Bailey (James Stewart) wishes he had never been born, an angel (Henry Travers) is sent to earth to make George's wish come true. George starts to realize how many lives he has changed…",
       "directors": [
         "Frank Capra"
       ]
@@ -1808,29 +1832,6 @@
       ]
     },
     {
-      "id": "tender_loving_care_2026",
-      "category": "comedy",
-      "type": "movie",
-      "title": "Tender Loving Care",
-      "original_title": "Tender Loving Care",
-      "year": null,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "rating": 8.6,
-      "votes": null,
-      "tomatometer": null,
-      "audience_score": null,
-      "runtime_minutes": 107,
-      "certificate": "R",
-      "poster": "https://resizing.flixster.com/Vah0lXrZDElgymBxhEA0TR8omJ4=/300x450/v2/https://resizing.flixster.com/CsSe0El5SylRRQu1gIe_8ox2044=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQ1YjNmM2Q0LTAyMjYtNGFiNi1hODgxLTQxYTcxZjE4ZDBjYi5qcGc=",
-      "plot": "As the demands of work and family begin to converge, a social worker and those closest to her discover the strength found in compassion, community, and one another. Set in post-Brexit England, Mike…",
-      "directors": [
-        "Mike Leigh"
-      ]
-    },
-    {
       "id": "the_holdovers",
       "category": "crime",
       "type": "movie",
@@ -2255,6 +2256,29 @@
       "plot": "As members of the Frank family come together for a college graduation party in Chicago, they find their bonds being tested -- and strengthened -- in surprising ways.",
       "directors": [
         "Michael Glover Smith"
+      ]
+    },
+    {
+      "id": "tender_loving_care_2026",
+      "category": "comedy",
+      "type": "movie",
+      "title": "Tender Loving Care",
+      "original_title": "Tender Loving Care",
+      "year": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 8.5,
+      "votes": null,
+      "tomatometer": null,
+      "audience_score": null,
+      "runtime_minutes": 107,
+      "certificate": "R",
+      "poster": "https://resizing.flixster.com/LGlMszhL24Bpj5Tlzn_pH4A50yE=/300x450/v2/https://resizing.flixster.com/D1MZaI8c-Pd9LPUeafiQ5TAkkKE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzMxYjliOGM5LTM2Y2QtNDk0Ny05YTI0LTdmMmFmMzNmNzBkOC5qcGc=",
+      "plot": "As the demands of work and family begin to converge, a social worker and those closest to her discover the strength found in compassion, community, and one another. Set in post-Brexit England, Mike…",
+      "directors": [
+        "Mike Leigh"
       ]
     },
     {
@@ -4471,6 +4495,29 @@
       ]
     },
     {
+      "id": "the_debut_2026",
+      "category": "comedy",
+      "type": "movie",
+      "title": "The Debut",
+      "original_title": "The Debut",
+      "year": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 8.2,
+      "votes": null,
+      "tomatometer": null,
+      "audience_score": null,
+      "runtime_minutes": 105,
+      "certificate": "R",
+      "poster": "https://resizing.flixster.com/k4FKZ6vtCTm1P9EFRgXcoXBpdI8=/300x450/v2/https://resizing.flixster.com/8zjvBPe3YuU6CxFGb3aNLDhVj1I=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzYyZWRiODVjLWQyOGQtNDQyNS05YjQ5LTYzZGViZTE2ZTY0NC5qcGc=",
+      "plot": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic…",
+      "directors": [
+        "Jesse Eisenberg"
+      ]
+    },
+    {
       "id": "the_descendants_2011",
       "category": "romance",
       "type": "movie",
@@ -4692,51 +4739,6 @@
       "plot": "Lesbian couple Jules (Julianne Moore) and Nic (Annette Bening) have been together for almost 20 years and have two teenage offspring named Joni and Laser, who were conceived via artificial…",
       "directors": [
         "Lisa Cholodenko"
-      ]
-    },
-    {
-      "id": "1012370-lilies_of_the_field",
-      "category": "comedy",
-      "type": "movie",
-      "title": "Lilies of the Field",
-      "original_title": "Lilies of the Field",
-      "year": 1963,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "rating": 8.1,
-      "votes": null,
-      "tomatometer": null,
-      "audience_score": null,
-      "runtime_minutes": 94,
-      "certificate": null,
-      "poster": "https://resizing.flixster.com/H6VfFrMyDbFqn8vExUFIkD0RN0k=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3902_p_v10_ac.jpg",
-      "plot": "When traveling African-American handyman Homer Smith (Sidney Poitier) stops by a farm in rural Arizona, he is welcomed by a group of Roman Catholic nuns who have emigrated from Germany. Realizing…",
-      "directors": [
-        "Ralph Nelson"
-      ]
-    },
-    {
-      "id": "1015380-odd_couple",
-      "category": "comedy",
-      "type": "movie",
-      "title": "The Odd Couple",
-      "original_title": "The Odd Couple",
-      "year": 1968,
-      "genres": [
-        "Comedy"
-      ],
-      "rating": 8.1,
-      "votes": null,
-      "tomatometer": null,
-      "audience_score": null,
-      "runtime_minutes": 105,
-      "certificate": "G",
-      "poster": "https://resizing.flixster.com/-wn1v3A2CHYxttShuiTAE33HfMQ=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p1900_p_v8_aa.jpg",
-      "plot": "When fussy Felix (Jack Lemmon) becomes suicidal over his impending divorce, he accepts an offer to move in with his best friend, messy Oscar (Walter Matthau). Felix drives Oscar crazy with his…",
-      "directors": [
-        "Gene Saks"
       ]
     }
   ]
