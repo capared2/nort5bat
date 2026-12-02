@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 36,
   "count": 25,
-  "updated_at": "2026-12-01T02:26:36.570144Z",
+  "updated_at": "2026-12-02T02:50:41.831353Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -1672,7 +1672,7 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 106,
-      "certificate": null,
+      "certificate": "Dec 2026",
       "rating": null,
       "votes": null,
       "tomatometer": null,
@@ -1690,11 +1690,21 @@
           "caption": ""
         },
         {
+          "url": "https://resizing.flixster.com/Kr1Sc7imwJWwBig7pLk41rjltF8=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/1009/3/thumb_F4D35420-A1D5-4D88-ADE6-AFC068F919A9.jpg",
+          "caption": ""
+        },
+        {
           "url": "https://resizing.flixster.com/zsM158W_jH_K8GU9DVZgjtIDJXU=/fit-in/705x460/v2/https://resizing.flixster.com/SKSosdEQClRh47ix0JaAaFy7KK8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VhOGJkNzVhLTI0OWUtNGIyMC05NzBhLTQ4NTMzMWI1OGFiYS5wbmc=",
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "SVoKjd2q2QNu",
+        "title": "The Caged: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/1009/3/thumb_F4D35420-A1D5-4D88-ADE6-AFC068F919A9.jpg",
+        "seconds": 116,
+        "src": "https://link.theplatform.com/s/NGweTC/media/SVoKjd2q2QNu?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "jeffrey_scott_collins",
@@ -1710,26 +1720,26 @@
           "image": "https://resizing.flixster.com/F146b-ShdEheWeS91tekkRzxdE0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/487645_v9_bb.jpg"
         },
         {
-          "id": "edmund_kingsley",
-          "name": "Edmund Kingsley",
-          "character": "",
-          "image": "https://resizing.flixster.com/888vH-YWWCAzYcFAtc_g4GOc7ak=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/92581_v9_ba.jpg"
-        },
-        {
           "id": "raffiella_chapman",
           "name": "Raffiella Chapman",
           "character": "",
           "image": "https://resizing.flixster.com/kVleZGftCymxhGeRih5Na29jdQ0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/999810_v9_bb.jpg"
         },
         {
-          "id": "callen_carter",
-          "name": "Callen Carter",
+          "id": "whoopie_van_raam",
+          "name": "Whoopie Van Raam",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "virge_gilchrist",
-          "name": "Virge Gilchrist",
+          "id": "edmund_kingsley",
+          "name": "Edmund Kingsley",
+          "character": "",
+          "image": "https://resizing.flixster.com/888vH-YWWCAzYcFAtc_g4GOc7ak=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/92581_v9_ba.jpg"
+        },
+        {
+          "id": "callen_carter",
+          "name": "Callen Carter",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
@@ -1743,7 +1753,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:07:31.728369Z"
+      "scraped_at": "2026-12-02T02:45:23.393005Z"
     },
     {
       "id": "the_canvas",
@@ -1843,7 +1853,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:47:23.020261Z"
+      "scraped_at": "2026-12-02T02:45:38.315333Z"
     },
     {
       "id": "the_cycle_2026",
@@ -1864,7 +1874,7 @@
       "rating": 7.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 43,
+      "tomatometer_count": 45,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -1938,13 +1948,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Cycle/5381968?cmp=rt_where_to_watch"
+        },
+        {
           "name": "AMC+",
           "url": "https://www.amcplus.com/movies/the-cycle--1075883?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:49:38.608757Z"
+      "scraped_at": "2026-12-02T02:47:56.735161Z"
     },
     {
       "id": "the_devils",
@@ -2039,7 +2053,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:51:06.819292Z"
+      "scraped_at": "2026-12-02T02:49:26.155069Z"
     },
     {
       "id": "the_last_temptation_of_becky",

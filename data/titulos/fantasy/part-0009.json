@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 9,
   "count": 60,
-  "updated_at": "2026-12-01T02:24:03.137450Z",
+  "updated_at": "2026-12-02T02:52:42.281978Z",
   "titles": [
     {
       "id": "10004659-arthur",
@@ -5786,7 +5786,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:49:48.758890Z"
+      "scraped_at": "2026-12-02T02:48:07.012734Z"
     },
     {
       "id": "the_empty_mirror_1999",
@@ -5878,10 +5878,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HM2HRG5H/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:52:24.948691Z"
+      "scraped_at": "2026-12-02T02:50:43.816489Z"
     },
     {
       "id": "the_man_who_could_work_miracles",

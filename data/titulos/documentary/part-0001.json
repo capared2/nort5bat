@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-11-29T07:40:20.964138Z",
+  "updated_at": "2026-12-02T02:50:40.877911Z",
   "titles": [
     {
       "id": "a_beautiful_planet",
@@ -4326,7 +4326,7 @@
       "genres": [
         "Documentary"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 98,
@@ -4418,10 +4418,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HGHYW68X/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:49:39.515688Z"
+      "scraped_at": "2026-12-02T02:47:57.838205Z"
     },
     {
       "id": "the_eagle_huntress",
@@ -4533,7 +4538,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:52:05.684943Z"
+      "scraped_at": "2026-12-02T02:50:23.836151Z"
     },
     {
       "id": "the_gas_station_attendant",
