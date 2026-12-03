@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 9,
   "count": 22,
-  "updated_at": "2026-12-02T02:52:43.504453Z",
+  "updated_at": "2026-12-03T07:36:47.711501Z",
   "titles": [
     {
       "id": "1017818-rolling_thunder",
@@ -1914,15 +1914,15 @@
         "Action",
         "Adventure"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 158,
       "certificate": "PG-13",
-      "rating": null,
+      "rating": 6.5,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": 223,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1994,12 +1994,6 @@
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "elle_fanning",
-          "name": "Elle Fanning",
-          "character": "",
-          "image": "https://resizing.flixster.com/mayfWEmyp5Qlsi6iz8cyUET3iac=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0031EP2L.jpg"
-        },
-        {
           "id": "jesse-plemons",
           "name": "Jesse Plemons",
           "character": "",
@@ -2016,6 +2010,12 @@
           "name": "Ralph Fiennes",
           "character": "",
           "image": "https://resizing.flixster.com/rxm2PDSRNB_w4HmGNpikPPlxA34=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/52809_v9_bb.jpg"
+        },
+        {
+          "id": "glenn_close",
+          "name": "Glenn Close",
+          "character": "",
+          "image": "https://resizing.flixster.com/A-ZqXYk0nogufeGFI_sTOvSeGug=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/337_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -2024,10 +2024,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Hunger-Games-Sunrise-on-the-Reaping/5427815?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:34:40.248667Z"
+      "scraped_at": "2026-12-03T07:36:40.205121Z"
     },
     {
       "id": "the_paradise_2026",

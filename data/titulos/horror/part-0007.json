@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-02T02:52:43.341360Z",
+  "updated_at": "2026-12-03T07:40:49.147690Z",
   "titles": [
     {
       "id": "10012256-predators",
@@ -5711,7 +5711,7 @@
         "Sci-Fi",
         "Horror"
       ],
-      "year": null,
+      "year": 2007,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 120,
@@ -5719,17 +5719,17 @@
       "rating": 7.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 154,
+      "tomatometer_count": 155,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
       "plot": "Careless American military personnel dump chemicals into South Korea's Han River. Several years later, a creature emerges from the tainted waters and sinks its ravenous jaws into local residents. When the creature abducts their daughter (Go Ah-sung), a vendor (Song Kang-ho) and his family decide that they are the only ones who can save her.",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/8uzAsrcTsHS71OicTp0HQVH-rn8=/300x450/v2/https://resizing.flixster.com/ze2a1rxX5tb66L605smBuKc21hA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE4YjI4MjJhLWNhYjktNDdjZi1iY2EyLWVmNjdjNzgwYjQwMi5qcGc=",
+      "poster": "https://resizing.flixster.com/evH9sgDe6z08qcsnB2_fnzJ_XCM=/300x450/v2/https://resizing.flixster.com/A_Lc6_6s3IypoMKVLYtLvYeU2Nk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzU1MDUzNjg3LWIxZDEtNGQzNi04OWMyLTBjYTI2MGE1YmQzYi5qcGc=",
       "images": [
         {
-          "url": "https://resizing.flixster.com/8uzAsrcTsHS71OicTp0HQVH-rn8=/300x450/v2/https://resizing.flixster.com/ze2a1rxX5tb66L605smBuKc21hA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE4YjI4MjJhLWNhYjktNDdjZi1iY2EyLWVmNjdjNzgwYjQwMi5qcGc=",
+          "url": "https://resizing.flixster.com/evH9sgDe6z08qcsnB2_fnzJ_XCM=/300x450/v2/https://resizing.flixster.com/A_Lc6_6s3IypoMKVLYtLvYeU2Nk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzU1MDUzNjg3LWIxZDEtNGQzNi04OWMyLTBjYTI2MGE1YmQzYi5qcGc=",
           "caption": ""
         },
         {
@@ -5821,10 +5821,23 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GWFPD77X/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Peacock",
+          "url": "https://www.peacocktv.com/watch/playback/vod/GMO_00000000212373_02/05b7f14c-e5ae-3c10-9c99-e9c496ee1068?cmp=rt_where_to_watch&cid=2401evgnbcrownedi11546&utm_campaign=2401evg&utm_source=rt_rt_st-sv&utm_medium=own_edi_awa_bttn&utm_term=rtsitevisitors&utm_content=wheretowatch"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/the-host/umc.cmc.k1e6cehkytpyaw0ksg5l5paa?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:34:11.648729Z"
+      "scraped_at": "2026-12-03T07:36:10.500249Z"
     },
     {
       "id": "the_house_of_the_devil_2009",
@@ -5954,15 +5967,11 @@
         {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0GMRVQZ8H/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "AMC+",
-          "url": "https://www.amcplus.com/movies/the-house-of-the-devil--1033606?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:34:18.500926Z"
+      "scraped_at": "2026-12-03T07:36:17.254698Z"
     },
     {
       "id": "the_last_voyage_of_the_demeter",
@@ -6096,7 +6105,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:38:30.240507Z"
+      "scraped_at": "2026-12-03T07:40:29.323024Z"
     },
     {
       "id": "the_night_watchmen",

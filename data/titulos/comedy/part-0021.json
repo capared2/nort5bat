@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-02T02:53:03.943344Z",
+  "updated_at": "2026-12-03T07:34:47.397155Z",
   "titles": [
     {
       "id": "1006250-dragnet",
@@ -6644,10 +6644,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HMB3ZW6C/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:32:04.715074Z"
+      "scraped_at": "2026-12-03T07:34:02.963042Z"
     },
     {
       "id": "the_sessions",

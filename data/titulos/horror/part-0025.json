@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 25,
   "count": 60,
-  "updated_at": "2026-12-02T02:52:43.361546Z",
+  "updated_at": "2026-12-03T07:40:49.141891Z",
   "titles": [
     {
       "id": "1046180-trauma",
@@ -5204,7 +5204,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-10T19:55:01.406026Z"
+      "scraped_at": "2026-12-03T07:33:03.891708Z"
     },
     {
       "id": "the_hellper",
@@ -5304,10 +5304,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CV26XDPM/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:33:39.664985Z"
+      "scraped_at": "2026-12-03T07:35:38.496778Z"
     },
     {
       "id": "the_leech_2022",
@@ -5421,7 +5426,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:38:46.295848Z"
+      "scraped_at": "2026-12-03T07:40:45.699841Z"
     },
     {
       "id": "the_manor_2021",

@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 56,
   "count": 59,
-  "updated_at": "2026-12-02T02:50:42.047387Z",
+  "updated_at": "2026-12-03T07:38:48.796863Z",
   "titles": [
     {
       "id": "10009445-my_brothers_wedding",
@@ -5683,10 +5683,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GHPTLL2G/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:36:26.787127Z"
+      "scraped_at": "2026-12-03T07:38:27.148527Z"
     },
     {
       "id": "tristana",

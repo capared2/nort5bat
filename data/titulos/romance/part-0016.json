@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 16,
   "count": 60,
-  "updated_at": "2026-12-01T02:26:03.190033Z",
+  "updated_at": "2026-12-03T07:36:48.116129Z",
   "titles": [
     {
       "id": "10002103-samsara",
@@ -6491,10 +6491,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKTJ1SGP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T06:34:10.806654Z"
+      "scraped_at": "2026-12-03T07:36:09.366981Z"
     },
     {
       "id": "the_right_kind_of_wrong",
