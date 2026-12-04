@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 13,
   "count": 10,
-  "updated_at": "2026-12-03T07:41:10.987066Z",
+  "updated_at": "2026-12-04T08:00:50.965909Z",
   "titles": [
     {
       "id": "big_fish_and_begonia",
@@ -850,10 +850,10 @@
       "release_date": null,
       "runtime_minutes": 111,
       "certificate": "PG",
-      "rating": 5.7,
+      "rating": 5.2,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 12,
+      "tomatometer_count": 18,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -955,10 +955,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKV815KW/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-03T07:41:09.851846Z"
+      "scraped_at": "2026-12-04T08:00:37.020238Z"
     },
     {
       "id": "weathering_with_you",

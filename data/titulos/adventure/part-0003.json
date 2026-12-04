@@ -2,7 +2,7 @@
   "genre": "adventure",
   "part": 3,
   "count": 32,
-  "updated_at": "2026-12-03T07:40:49.742532Z",
+  "updated_at": "2026-12-04T08:04:52.696460Z",
   "titles": [
     {
       "id": "1017238-razors_edge",
@@ -2934,7 +2934,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T19:39:54.123553Z"
+      "scraped_at": "2026-12-04T07:59:51.957131Z"
     },
     {
       "id": "the_north",
@@ -2947,7 +2947,7 @@
         "Drama",
         "Adventure"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 130,
@@ -2955,7 +2955,7 @@
       "rating": 6.8,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 15,
+      "tomatometer_count": 16,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -3045,10 +3045,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HPZCTPQT/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/the-north/umc.cmc.bnh4q25rpzyr93mizgwm84sj?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T19:43:09.427849Z"
+      "scraped_at": "2026-12-04T08:03:11.688726Z"
     },
     {
       "id": "the_other_side_of_heaven_2_fire_of_faith",
@@ -3181,7 +3190,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T19:43:59.632231Z"
+      "scraped_at": "2026-12-04T08:04:00.829523Z"
     },
     {
       "id": "the_tale_of_king_crab",

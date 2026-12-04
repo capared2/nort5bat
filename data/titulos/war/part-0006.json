@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 6,
   "count": 9,
-  "updated_at": "2026-12-01T02:26:02.607489Z",
+  "updated_at": "2026-12-04T08:04:52.995470Z",
   "titles": [
     {
       "id": "1133964-king_arthur",
@@ -912,7 +912,7 @@
       "rating": 5.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 33,
+      "tomatometer_count": 62,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -930,22 +930,6 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/QQFtcmd23q_ZpQ67qisPBubVOb0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34256186_v_h9_aa.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/CwVv-25OeAHLLRBeUU1m-5nPz_g=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34256186_v_v9_aa.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/oIlU0OiGITtxU0Ey-EaPu7hsAYk=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34256186_v_v8_aa.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/IwSIKPFgtJsmlekiYwNA3gjDVWM=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34256186_v_h10_aa.jpg",
-          "caption": ""
-        },
-        {
           "url": "https://resizing.flixster.com/xPGEvhyG68Lms6E32MIyVkGulRw=/fit-in/705x460/v2/https://resizing.flixster.com/sbs5E4Qw5SKJHHf3bMV3phqBhLo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ZlZGU2NzU5LTI1YWMtNGY2MC04NzU0LWJhOWEwZmFhYzk4MC5qcGc=",
           "caption": ""
         },
@@ -959,6 +943,22 @@
         },
         {
           "url": "https://resizing.flixster.com/jtqpiQWhBgHH-IprYTDmnUov8XA=/fit-in/705x460/v2/https://resizing.flixster.com/OJZOnsyJ4GRkbv67DqkrZUgqnp0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2IwMzhhZTNkLThmZTEtNGY3Mi1hNGYzLWYxMGZlOGQ5OWIwYi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/_aIlPYjf6Nb-JGUW9oE51bxw3Qg=/fit-in/705x460/v2/https://resizing.flixster.com/ZmQ6ODnK8D3E8PYTmkbsgyIHcRI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE1MGM2YTc5LWY2YzYtNDY5Ni05Nzk1LWI2M2RhNmYyMjRjNC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/J4Cof-sRj_w-oLRKK5Dm4e9yLow=/fit-in/705x460/v2/https://resizing.flixster.com/4Bk2Yd180JQAtSewWAGXxI8FVeo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQ5NzU0ZjZmLTA0OTUtNDg0Yi1hZTU2LTlhMDcyOTAzZTk0NC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/mjreHFYvgyOMl5DSFaEWPVe_a2c=/fit-in/705x460/v2/https://resizing.flixster.com/k3un1Y1TPqlhmWDq8fDll2PhhNQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZhZGYyOWU4LWM2ODctNDQ2Ny05MmE3LWRmNTk2NDg0MjkxYi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/bq1THWXecLwYtU9EjkNroMqNiL0=/fit-in/705x460/v2/https://resizing.flixster.com/SWn82wC1FEI9hBfd-3Or9jbHdy8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc3YzMwYWE3LWM0YjctNDk1ZS1hNmZkLTA1ZDE3YjY2MmQ1Yi5qcGc=",
           "caption": ""
         }
       ],
@@ -1014,10 +1014,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/81661161?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T19:42:04.819871Z"
+      "scraped_at": "2026-12-04T08:02:07.768805Z"
     },
     {
       "id": "the_optimist_the_bravest_act_is_truth",
@@ -1031,7 +1036,7 @@
         "Drama",
         "War"
       ],
-      "year": null,
+      "year": 2023,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 102,
@@ -1039,7 +1044,7 @@
       "rating": 7.2,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 22,
+      "tomatometer_count": 23,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1135,10 +1140,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HK7GSV27/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/the-optimist/umc.cmc.4ccirw9is8n8gijm0nll0i5co?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-11T19:43:49.575415Z"
+      "scraped_at": "2026-12-04T08:03:50.384121Z"
     }
   ]
 }
