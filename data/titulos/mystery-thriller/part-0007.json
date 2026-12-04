@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-04T08:04:51.842859Z",
+  "updated_at": "2026-12-04T20:58:54.117547Z",
   "titles": [
     {
       "id": "1007141-fatal_attraction",
@@ -6807,7 +6807,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T07:16:55.236978Z"
+      "scraped_at": "2026-12-04T20:55:58.329135Z"
     },
     {
       "id": "the_saratov_approach",
@@ -6932,7 +6932,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T07:17:21.033433Z"
+      "scraped_at": "2026-12-04T20:56:26.163002Z"
     },
     {
       "id": "the_stepdaughter_2",
@@ -7017,10 +7017,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HFQCX1Z5/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/the-stepdaughter-2/umc.cmc.2hta7tu84er12gesq4t2uprvv?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T07:19:36.802699Z"
+      "scraped_at": "2026-12-04T20:58:41.994816Z"
     },
     {
       "id": "the_wonder_2022",

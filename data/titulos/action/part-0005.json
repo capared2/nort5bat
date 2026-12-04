@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-04T08:04:53.007558Z",
+  "updated_at": "2026-12-04T21:02:57.012518Z",
   "titles": [
     {
       "id": "10010153-bitch_slap",
@@ -5754,10 +5754,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DFSXJCMS/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T07:16:51.324285Z"
+      "scraped_at": "2026-12-04T20:55:55.299730Z"
     },
     {
       "id": "the_taking_of_beverly_hills",
@@ -5844,7 +5849,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T07:20:45.871013Z"
+      "scraped_at": "2026-12-04T20:59:51.063490Z"
     },
     {
       "id": "the_warriorr",
@@ -5943,7 +5948,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T07:23:31.914475Z"
+      "scraped_at": "2026-12-04T21:02:36.765451Z"
     },
     {
       "id": "true_legend",
