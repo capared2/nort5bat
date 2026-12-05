@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 44,
   "count": 60,
-  "updated_at": "2026-12-04T21:02:55.979761Z",
+  "updated_at": "2026-12-05T08:00:41.676178Z",
   "titles": [
     {
       "id": "10000390-mickey",
@@ -6129,10 +6129,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Three-Seasons/5375543?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:02:29.609757Z"
+      "scraped_at": "2026-12-05T07:58:45.247055Z"
     },
     {
       "id": "time_to_leave",
@@ -6251,7 +6256,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:03:52.930580Z"
+      "scraped_at": "2026-12-05T08:00:07.188847Z"
     },
     {
       "id": "vive_lamour_1994",

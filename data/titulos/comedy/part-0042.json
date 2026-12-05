@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 42,
   "count": 60,
-  "updated_at": "2026-12-04T20:56:54.024100Z",
+  "updated_at": "2026-12-05T08:03:08.117039Z",
   "titles": [
     {
       "id": "1007990-funny_farm",
@@ -6246,7 +6246,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:01:59.606998Z"
+      "scraped_at": "2026-12-05T07:58:13.745104Z"
     },
     {
       "id": "tony_n_tinas_wedding_2007",
@@ -6374,7 +6374,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:05:44.072148Z"
+      "scraped_at": "2026-12-05T08:02:00.717271Z"
     },
     {
       "id": "tourist_family",
@@ -6491,10 +6491,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Hulu",
+          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:06:20.039292Z"
+      "scraped_at": "2026-12-05T08:02:36.573968Z"
     },
     {
       "id": "toy",
@@ -6598,7 +6607,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:06:33.571253Z"
+      "scraped_at": "2026-12-05T08:02:51.481247Z"
     },
     {
       "id": "used_cars",

@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-04T21:02:56.076732Z",
+  "updated_at": "2026-12-05T08:03:08.257345Z",
   "titles": [
     {
       "id": "10009526-public_enemies",
@@ -7250,10 +7250,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0B6R728CR/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:06:43.671768Z"
+      "scraped_at": "2026-12-05T08:03:00.306733Z"
     },
     {
       "id": "white_sands",
