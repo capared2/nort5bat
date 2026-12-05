@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-05T08:00:41.341640Z",
+  "updated_at": "2026-12-05T20:38:42.368438Z",
   "titles": [
     {
       "id": "10012207-stolen",
@@ -6596,7 +6596,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:50:57.020702Z"
+      "scraped_at": "2026-12-05T20:35:34.112654Z"
     },
     {
       "id": "trespass_2011",
@@ -6724,7 +6724,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:51:17.019169Z"
+      "scraped_at": "2026-12-05T20:35:54.058529Z"
     },
     {
       "id": "twisted_sister_2024",
@@ -6804,10 +6804,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DCMMR2JR/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:53:43.399096Z"
+      "scraped_at": "2026-12-05T20:38:20.944801Z"
     },
     {
       "id": "wrecked_2011",

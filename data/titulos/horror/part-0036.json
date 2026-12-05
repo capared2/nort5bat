@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 36,
   "count": 26,
-  "updated_at": "2026-12-04T21:02:56.436141Z",
+  "updated_at": "2026-12-05T20:36:42.057045Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -2428,11 +2428,11 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 118,
-      "certificate": "Now Playing",
-      "rating": 7.6,
+      "certificate": "Nov 2026",
+      "rating": 7.7,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 18,
+      "tomatometer_count": 19,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2528,10 +2528,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Trauma-or-Monsters-All/5294546?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:50:58.837221Z"
+      "scraped_at": "2026-12-05T20:35:35.792071Z"
     },
     {
       "id": "victorian_psycho",

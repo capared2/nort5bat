@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-05T08:00:41.420423Z",
+  "updated_at": "2026-12-05T20:42:43.135403Z",
   "titles": [
     {
       "id": "10007729-screamers",
@@ -4973,10 +4973,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DH9B7V2C/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:52:19.965910Z"
+      "scraped_at": "2026-12-05T20:36:57.997282Z"
     },
     {
       "id": "ultraviolence",
@@ -5023,7 +5028,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:54:59.385612Z"
+      "scraped_at": "2026-12-05T20:39:37.468467Z"
     },
     {
       "id": "unwanted_2024",
@@ -5079,7 +5084,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:57:42.437116Z"
+      "scraped_at": "2026-12-05T20:42:20.276911Z"
     },
     {
       "id": "west_of_the_jordan_river",

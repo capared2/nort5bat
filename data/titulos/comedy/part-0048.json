@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 48,
   "count": 59,
-  "updated_at": "2026-12-04T20:58:54.991461Z",
+  "updated_at": "2026-12-05T20:43:03.576878Z",
   "titles": [
     {
       "id": "1002178-best_of_times",
@@ -6091,7 +6091,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-12T20:06:58.259039Z"
+      "scraped_at": "2026-12-05T20:34:53.382831Z"
     },
     {
       "id": "vaazha_biopic_of_a_billion_boys",
@@ -6208,10 +6208,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Hulu",
+          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T06:58:24.886390Z"
+      "scraped_at": "2026-12-05T20:43:02.629276Z"
     },
     {
       "id": "viva_la_liberta_2013",
