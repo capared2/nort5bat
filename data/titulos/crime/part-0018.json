@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-04T21:02:56.115689Z",
+  "updated_at": "2026-12-06T07:46:33.591921Z",
   "titles": [
     {
       "id": "ab_tak_chhappan_2",
@@ -6913,7 +6913,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:48:05.547107Z"
+      "scraped_at": "2026-12-06T07:43:11.644456Z"
     },
     {
       "id": "wallflower_2019",
@@ -7036,10 +7036,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HN7WPLZF/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:49:37.623948Z"
+      "scraped_at": "2026-12-06T07:44:43.098482Z"
     },
     {
       "id": "wazir",
@@ -7161,7 +7166,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:50:57.994423Z"
+      "scraped_at": "2026-12-06T07:46:02.256211Z"
     },
     {
       "id": "yardie",

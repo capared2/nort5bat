@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 28,
   "count": 60,
-  "updated_at": "2026-12-05T20:43:03.509001Z",
+  "updated_at": "2026-12-06T07:48:43.161446Z",
   "titles": [
     {
       "id": "1002205-betrayed",
@@ -6544,10 +6544,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKR8ZVN1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/vicious-murder/umc.cmc.43pukd8en4g0guk6tsh944u5s?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:47:07.619168Z"
+      "scraped_at": "2026-12-06T07:42:11.439864Z"
     },
     {
       "id": "welcome_to_mercy",
@@ -6673,15 +6682,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Welcome-to-Mercy/1003370?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "AMC+",
-          "url": "https://www.amcplus.com/movies/welcome-to-mercy--1026990?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:52:12.785247Z"
+      "scraped_at": "2026-12-06T07:47:17.164514Z"
     }
   ]
 }

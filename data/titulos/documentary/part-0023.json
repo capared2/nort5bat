@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-05T20:36:41.796980Z",
+  "updated_at": "2026-12-06T07:48:41.932460Z",
   "titles": [
     {
       "id": "1140725-celsius_4111",
@@ -5219,10 +5219,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GZ1R6NNP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:47:56.492086Z"
+      "scraped_at": "2026-12-06T07:43:02.188435Z"
     },
     {
       "id": "what_our_fathers_did_a_nazi_legacy",
@@ -5324,7 +5329,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:53:17.257131Z"
+      "scraped_at": "2026-12-06T07:48:29.596386Z"
     },
     {
       "id": "women_art_revolution_a_secret_history",

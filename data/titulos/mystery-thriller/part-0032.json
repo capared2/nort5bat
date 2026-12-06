@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 32,
   "count": 58,
-  "updated_at": "2026-12-05T20:36:41.538050Z",
+  "updated_at": "2026-12-06T07:48:43.195575Z",
   "titles": [
     {
       "id": "014dffa4-331e-3390-bde9-ef4ed16ecde8",
@@ -6248,7 +6248,7 @@
           "id": "brady_wagner",
           "name": "Brady Wagner",
           "character": "",
-          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+          "image": "https://resizing.flixster.com/fr-f7ct-4t9cn0QCteFT-o1r2co=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003XWJYG.jpg"
         }
       ],
       "keywords": [],
@@ -6265,7 +6265,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:46:37.252200Z"
+      "scraped_at": "2026-12-06T07:41:40.282053Z"
     },
     {
       "id": "whalefall",
@@ -6287,7 +6287,7 @@
       "rating": 6.5,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 198,
+      "tomatometer_count": 200,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -6389,10 +6389,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Whalefall/5383928?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-13T19:52:51.060990Z"
+      "scraped_at": "2026-12-06T07:48:03.265051Z"
     },
     {
       "id": "wife_and_dog",
