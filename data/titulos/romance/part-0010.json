@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-06T07:49:05.456802Z",
+  "updated_at": "2026-12-06T20:40:29.201332Z",
   "titles": [
     {
       "id": "10000_km",
@@ -7184,7 +7184,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:49:04.101385Z"
+      "scraped_at": "2026-12-06T20:36:29.298805Z"
     },
     {
       "id": "william_shakespeares_romeo_and_juliet",
@@ -7197,7 +7197,7 @@
         "Romance",
         "Drama"
       ],
-      "year": null,
+      "year": 1996,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 120,
@@ -7205,7 +7205,7 @@
       "rating": 7.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 137,
+      "tomatometer_count": 139,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -7307,10 +7307,27 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Romeo-and-Juliet/7674?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "HBO Max",
+          "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Hulu",
+          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:33:48.018534Z"
+      "scraped_at": "2026-12-06T20:40:04.507011Z"
     },
     {
       "id": "youth_in_revolt",

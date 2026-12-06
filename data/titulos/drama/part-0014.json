@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-06T07:42:31.782813Z",
+  "updated_at": "2026-12-06T20:38:27.433772Z",
   "titles": [
     {
       "id": "1005199-dangerous_liaisons",
@@ -6657,12 +6657,7 @@
         }
       ],
       "trailer": null,
-      "directors": [
-        {
-          "id": "john_gray_phd",
-          "name": "John Gray"
-        }
-      ],
+      "directors": [],
       "writers": [],
       "cast": [
         {
@@ -6694,6 +6689,12 @@
           "name": "Peter Riegert",
           "character": "",
           "image": "https://resizing.flixster.com/x7SqBPVh7lCy2oWpkE3Y3nYPQj8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/51536_v9_bd.jpg"
+        },
+        {
+          "id": "leslie_murphy",
+          "name": "Leslie Murphy",
+          "character": "",
+          "image": "https://resizing.flixster.com/W2DVvCXruEpwokKfkDdptco6iAE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/502213_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -6704,13 +6705,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GG5RSM7W/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/white-irish-drinkers/umc.cmc.4rkyi9g2px9yhbdzmmw4zj7ik?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:31:31.096848Z"
+      "scraped_at": "2026-12-06T20:37:47.770159Z"
     },
     {
       "id": "youngblood",

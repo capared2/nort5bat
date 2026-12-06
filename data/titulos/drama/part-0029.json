@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 29,
   "count": 60,
-  "updated_at": "2026-12-05T20:43:03.384248Z",
+  "updated_at": "2026-12-06T20:44:31.654409Z",
   "titles": [
     {
       "id": "10010972-mammoth",
@@ -6849,7 +6849,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:36:20.031535Z"
+      "scraped_at": "2026-12-06T20:42:38.676379Z"
     },
     {
       "id": "yossi_and_jagger",
@@ -6961,10 +6961,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HM19S3P3/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:38:08.310594Z"
+      "scraped_at": "2026-12-06T20:44:25.740670Z"
     }
   ]
 }

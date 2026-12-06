@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-06T07:46:33.756722Z",
+  "updated_at": "2026-12-06T20:40:29.078259Z",
   "titles": [
     {
       "id": "10008678-wild_child",
@@ -6765,10 +6765,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DN8LB2XX/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:31:02.107752Z"
+      "scraped_at": "2026-12-06T20:37:18.637438Z"
     },
     {
       "id": "willie_and_me",
@@ -6895,7 +6900,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:33:52.110522Z"
+      "scraped_at": "2026-12-06T20:40:08.700574Z"
     },
     {
       "id": "young_sexy_and_dead",

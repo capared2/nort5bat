@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 39,
   "count": 60,
-  "updated_at": "2026-12-06T07:48:41.960298Z",
+  "updated_at": "2026-12-06T20:44:31.226276Z",
   "titles": [
     {
       "id": "10009680-matador",
@@ -5085,7 +5085,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:34:17.293621Z"
+      "scraped_at": "2026-12-06T20:40:35.215284Z"
     },
     {
       "id": "ximei",
@@ -5154,10 +5154,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GH82BYM8/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:37:09.591796Z"
+      "scraped_at": "2026-12-06T20:43:26.781343Z"
     },
     {
       "id": "yes_men_fix_the_world",
@@ -5266,7 +5271,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:37:56.065119Z"
+      "scraped_at": "2026-12-06T20:44:12.728592Z"
     }
   ]
 }
