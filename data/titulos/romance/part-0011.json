@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-06T20:44:31.410042Z",
+  "updated_at": "2026-12-07T08:27:37.313589Z",
   "titles": [
     {
       "id": "10008097-lady_chatterley",
@@ -118,7 +118,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:12:19.089784Z"
+      "scraped_at": "2026-12-07T08:24:53.457635Z"
     },
     {
       "id": "10011154-golden_boys",
@@ -231,10 +231,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HN1WTMB9/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:14:05.826182Z"
+      "scraped_at": "2026-12-07T08:26:41.200719Z"
     },
     {
       "id": "1037780-man_in_the_moon",

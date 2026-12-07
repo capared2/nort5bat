@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 41,
   "count": 59,
-  "updated_at": "2026-12-06T20:44:31.083317Z",
+  "updated_at": "2026-12-07T08:25:35.985898Z",
   "titles": [
     {
       "id": "10006321",
@@ -86,10 +86,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HG7HDRGY/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:11:51.792549Z"
+      "scraped_at": "2026-12-07T08:24:26.478578Z"
     },
     {
       "id": "10009055-rocker",
@@ -213,7 +218,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:12:57.265847Z"
+      "scraped_at": "2026-12-07T08:25:31.506536Z"
     },
     {
       "id": "1019234-smile",

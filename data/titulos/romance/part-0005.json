@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-06T07:48:42.424397Z",
+  "updated_at": "2026-12-07T08:27:37.232205Z",
   "titles": [
     {
       "id": "10011946-wonderful_world",
@@ -119,10 +119,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HNZBLZL1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:14:23.810806Z"
+      "scraped_at": "2026-12-07T08:26:59.820052Z"
     },
     {
       "id": "10012042-going_the_distance",
@@ -247,7 +252,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:14:28.914198Z"
+      "scraped_at": "2026-12-07T08:27:04.082266Z"
     },
     {
       "id": "1156352-adam_and_steve",

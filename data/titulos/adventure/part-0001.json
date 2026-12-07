@@ -2,7 +2,7 @@
   "genre": "adventure",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-06T20:44:32.322216Z",
+  "updated_at": "2026-12-07T08:29:58.395401Z",
   "titles": [
     {
       "id": "1001425-aviator",
@@ -106,11 +106,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/The-Aviator/25081?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GM6JY4C1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:14:47.718874Z"
+      "scraped_at": "2026-12-07T08:27:23.728338Z"
     },
     {
       "id": "1009517-hercules",
@@ -210,10 +214,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GKZVHCXP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:17:05.078836Z"
+      "scraped_at": "2026-12-07T08:29:40.435296Z"
     },
     {
       "id": "1011512-kidnapped",

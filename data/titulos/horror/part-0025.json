@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 25,
   "count": 60,
-  "updated_at": "2026-12-06T20:42:30.683472Z",
+  "updated_at": "2026-12-07T08:23:33.935574Z",
   "titles": [
     {
       "id": "1046180-trauma",
@@ -6870,10 +6870,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DK7SZBX4/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:39:06.543974Z"
+      "scraped_at": "2026-12-07T08:22:06.461271Z"
     }
   ]
 }

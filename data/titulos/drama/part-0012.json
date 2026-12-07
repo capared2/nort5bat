@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 12,
   "count": 60,
-  "updated_at": "2026-12-05T08:02:43.885326Z",
+  "updated_at": "2026-12-07T08:23:33.766982Z",
   "titles": [
     {
       "id": "1046076-home_of_our_own",
@@ -6904,10 +6904,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D2LR7QMC/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T06:39:11.704929Z"
+      "scraped_at": "2026-12-07T08:22:11.484167Z"
     },
     {
       "id": "za_danas_toliko",
@@ -6985,7 +6990,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:10:09.159425Z"
+      "scraped_at": "2026-12-07T08:22:42.433727Z"
     }
   ]
 }

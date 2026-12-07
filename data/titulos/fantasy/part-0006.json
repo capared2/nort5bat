@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 6,
   "count": 60,
-  "updated_at": "2026-12-06T20:44:32.019099Z",
+  "updated_at": "2026-12-07T08:25:35.129644Z",
   "titles": [
     {
       "id": "10005047-blue_bird",
@@ -104,10 +104,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D57T5S9G/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:11:35.049799Z"
+      "scraped_at": "2026-12-07T08:24:10.591577Z"
     },
     {
       "id": "10008502-christmas_carol",
@@ -214,7 +219,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:12:26.168343Z"
+      "scraped_at": "2026-12-07T08:25:01.109166Z"
     },
     {
       "id": "1011617-king_kong",
