@@ -1,6 +1,6 @@
 {
   "letter": "f",
-  "count": 2100,
+  "count": 2101,
   "titles": [
     [
       "august_big_bad_test_film",
@@ -48,7 +48,7 @@
       "1013139-maltese_falcon",
       "crime",
       "The Maltese Falcon",
-      null,
+      1941,
       9.5
     ],
     [
@@ -2943,13 +2943,6 @@
       7.5
     ],
     [
-      "1016119-pennies_from_heaven",
-      "musical",
-      "Pennies From Heaven",
-      1981,
-      7.4
-    ],
-    [
       "1197200-my_father_my_lord",
       "drama",
       "My Father My Lord",
@@ -3261,6 +3254,13 @@
       "1006717-escape_from_new_york",
       "sci-fi",
       "Escape From New York",
+      1981,
+      7.3
+    ],
+    [
+      "1016119-pennies_from_heaven",
+      "musical",
+      "Pennies From Heaven",
       1981,
       7.3
     ],
@@ -13811,6 +13811,13 @@
       "drama",
       "Finding Faith",
       2024,
+      null
+    ],
+    [
+      "fing",
+      "sci-fi",
+      "Fing!",
+      null,
       null
     ],
     [

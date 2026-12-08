@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 13,
   "count": 60,
-  "updated_at": "2026-12-07T08:27:37.286479Z",
+  "updated_at": "2026-12-08T02:13:58.629470Z",
   "titles": [
     {
       "id": "10003660-americano",
@@ -499,7 +499,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:33:21.478586Z"
+      "scraped_at": "2026-12-08T02:12:47.426088Z"
     },
     {
       "id": "1042062-madame_bovary",
@@ -596,10 +596,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HMM7SRDZ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:33:58.177989Z"
+      "scraped_at": "2026-12-08T02:13:23.008750Z"
     },
     {
       "id": "1202807-easy_virtue",

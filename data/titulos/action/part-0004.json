@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-07T08:29:38.505660Z",
+  "updated_at": "2026-12-08T02:16:39.555717Z",
   "titles": [
     {
       "id": "1003060-breakout",
@@ -218,10 +218,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GWCPYX97/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:17:27.378075Z"
+      "scraped_at": "2026-12-08T02:08:00.569258Z"
     },
     {
       "id": "1022576-victory",
@@ -333,7 +338,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:31:57.374390Z"
+      "scraped_at": "2026-12-08T02:11:22.795046Z"
     },
     {
       "id": "1035639-toy_soldiers",
@@ -441,7 +446,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:32:59.494171Z"
+      "scraped_at": "2026-12-08T02:12:25.529079Z"
     },
     {
       "id": "1072457-chain_reaction",
@@ -547,15 +552,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Chain-Reaction/7815?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0CBHF67G6/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:36:18.240447Z"
+      "scraped_at": "2026-12-08T02:15:42.484121Z"
     },
     {
       "id": "1075984-iron_monkey",
@@ -679,7 +680,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:36:54.699928Z"
+      "scraped_at": "2026-12-08T02:16:19.377368Z"
     },
     {
       "id": "1198524-ninja_assassin",

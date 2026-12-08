@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 25,
   "count": 60,
-  "updated_at": "2026-12-07T08:27:37.162557Z",
+  "updated_at": "2026-12-08T02:15:59.532581Z",
   "titles": [
     {
       "id": "10012288-wild_hunt",
@@ -230,7 +230,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:32:43.388279Z"
+      "scraped_at": "2026-12-08T02:12:08.768906Z"
     },
     {
       "id": "1042295-vanishing",
@@ -334,7 +334,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:34:02.219017Z"
+      "scraped_at": "2026-12-08T02:13:27.785122Z"
     },
     {
       "id": "1049512-young_americans",
@@ -430,10 +430,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Young-Americans/5385615?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:34:43.199269Z"
+      "scraped_at": "2026-12-08T02:14:08.575701Z"
     },
     {
       "id": "1066331-wild_side",
@@ -528,7 +533,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:35:38.791753Z"
+      "scraped_at": "2026-12-08T02:15:02.898896Z"
     },
     {
       "id": "1090024-resurrection",

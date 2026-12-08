@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-06T20:42:30.755713Z",
+  "updated_at": "2026-12-08T02:15:59.115672Z",
   "titles": [
     {
       "id": "1013139-maltese_falcon",
@@ -15,11 +15,11 @@
         "Crime",
         "Drama"
       ],
-      "year": null,
+      "year": 1941,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 100,
-      "certificate": "In Theaters Dec 6",
+      "certificate": null,
       "rating": 9.5,
       "votes": null,
       "tomatometer": null,
@@ -107,10 +107,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Maltese-Falcon/9319?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T18:18:08.853475Z"
+      "scraped_at": "2026-12-08T02:08:41.532339Z"
     },
     {
       "id": "1016591-postman_always_rings_twice",
@@ -219,7 +224,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:30:12.055195Z"
+      "scraped_at": "2026-12-08T02:09:36.875132Z"
     },
     {
       "id": "1016885-public_enemy",
@@ -324,7 +329,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:30:19.981795Z"
+      "scraped_at": "2026-12-08T02:09:44.716751Z"
     },
     {
       "id": "1035050-night_nurse",
@@ -421,11 +426,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Night-Nurse/89789?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "HBO Max",
+          "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:32:56.533157Z"
+      "scraped_at": "2026-12-08T02:12:22.107333Z"
     },
     {
       "id": "1035061-fury",
@@ -530,7 +539,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:32:57.535513Z"
+      "scraped_at": "2026-12-08T02:12:22.727451Z"
     },
     {
       "id": "1063050-maltese_falcon",
@@ -617,7 +626,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-14T22:35:30.213131Z"
+      "scraped_at": "2026-12-08T02:14:54.255874Z"
     },
     {
       "id": "act_of_violence",
