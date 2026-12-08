@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 44,
   "count": 60,
-  "updated_at": "2026-12-08T02:11:57.553557Z",
+  "updated_at": "2026-12-08T18:44:52.526547Z",
   "titles": [
     {
       "id": "1007977-fun_with_dick_and_jane",
@@ -311,10 +311,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0FQMWHS22/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T06:44:54.790312Z"
+      "scraped_at": "2026-12-08T18:43:08.592969Z"
     },
     {
       "id": "adventure_of_sherlock_holmes_smarter_brother",
