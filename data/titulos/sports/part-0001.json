@@ -2,7 +2,7 @@
   "genre": "sports",
   "part": 1,
   "count": 40,
-  "updated_at": "2026-12-05T20:42:43.905797Z",
+  "updated_at": "2026-12-09T11:40:17.316404Z",
   "titles": [
     {
       "id": "a_marble_in_the_jar",
@@ -96,13 +96,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HK9VSRL6/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/a-marble-in-the-jar/umc.cmc.5wjz3z9vvwa9fggvwhxrmkpzb?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T19:00:38.029727Z"
+      "scraped_at": "2026-12-09T11:39:34.779320Z"
     },
     {
       "id": "air_2023",

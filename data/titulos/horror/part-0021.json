@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-08T18:38:48.578311Z",
+  "updated_at": "2026-12-09T11:40:17.115230Z",
   "titles": [
     {
       "id": "1006438-eaten_alive",
@@ -328,7 +328,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T06:47:28.457673Z"
+      "scraped_at": "2026-12-09T11:32:44.530295Z"
     },
     {
       "id": "a-quiet-place-in-the-country-un-tranquillo-posto-in-campagna",
@@ -412,10 +412,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DKB7JY9R/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:57:52.708239Z"
+      "scraped_at": "2026-12-09T11:36:49.973689Z"
     },
     {
       "id": "a_banquet",
@@ -539,17 +544,13 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "AMC+",
-          "url": "https://www.amcplus.com/movies/a-banquet--1053972?cmp=rt_where_to_watch"
-        },
-        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/a-banquet/umc.cmc.166a3tucx6rgy57ks0ophjpfo?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:58:00.763035Z"
+      "scraped_at": "2026-12-09T11:36:58.505574Z"
     },
     {
       "id": "a_girl_walks_home_alone_at_night",
@@ -663,7 +664,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:59:37.105901Z"
+      "scraped_at": "2026-12-09T11:38:35.994033Z"
     },
     {
       "id": "a_horrible_way_to_die",
@@ -780,7 +781,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T19:00:02.300247Z"
+      "scraped_at": "2026-12-09T11:39:00.415798Z"
     },
     {
       "id": "alligator",

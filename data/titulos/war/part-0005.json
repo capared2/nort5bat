@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-08T18:40:48.664823Z",
+  "updated_at": "2026-12-09T11:34:15.863776Z",
   "titles": [
     {
       "id": "10010331-ascent",
@@ -594,10 +594,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HG4C4L2L/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T06:47:24.512745Z"
+      "scraped_at": "2026-12-09T11:32:40.483798Z"
     },
     {
       "id": "adam_resurrected",

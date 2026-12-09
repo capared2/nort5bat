@@ -1,8 +1,8 @@
 {
   "genre": "documentary",
   "part": 44,
-  "count": 48,
-  "updated_at": "2026-12-08T02:16:39.628208Z",
+  "count": 49,
+  "updated_at": "2026-12-09T11:40:16.953728Z",
   "titles": [
     {
       "id": "14th",
@@ -14,25 +14,37 @@
       "genres": [
         "Documentary"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 100,
-      "certificate": null,
-      "rating": 7.4,
+      "certificate": "R",
+      "rating": 7.2,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 19,
+      "tomatometer_count": 35,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
-      "plot": "Written in the wreckage of the Civil War, the 14th Amendment was meant to close the door on the hierarchy of human worth. Instead, it has become a permanent argument. Ava DuVernay’s 14th pulls this constitutional fight out of the footnotes and into the present, chronicling the vicious battle over the amendment that has raged for over 150 years. Threading deep archival scholarship with piercing headlines of today, 14th brings together legal minds, politicians, historians and cultural voices in direct conversation with a question America still hasn’t settled: Who gets to belong?",
+      "plot": "Written in the wreckage of the Civil War, the 14th Amendment was meant to close the door on the hierarchy of human worth. Instead, it has become a permanent argument. Ava DuVernay's 14th pulls this constitutional fight out of the footnotes and into the present, chronicling the vicious battle over the amendment that has raged for over 150 years. Threading deep archival scholarship with piercing headlines of today, 14th brings together legal minds, politicians, historians and cultural voices in direct conversation with a question America still hasn't settled: Who gets to belong?",
       "tagline": "",
-      "poster": null,
+      "poster": "https://resizing.flixster.com/eteu2R0PJXs-HAkSO7tjMP1fXB4=/300x450/v2/https://resizing.flixster.com/Q4AdpBjPjojW48OWJQJpjjWNuSw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzlhM2U2OGYzLWJlNTAtNDczZC1iNjJhLWQ0ZTg2OWJiMjhmYy5qcGc=",
       "images": [
         {
-          "url": "https://resizing.flixster.com/_hl8ioL1oOrPxW7L9K2qU5vIzgE=/620x336/v2/https://resizing.flixster.com/2TqktuCKnItCCs7lOh6uN1NYuCo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzM0MzQxMjIwLWVmMDItNDYyNy1hZjRlLTU4YTI5OWY5NzI2MC5qcGc=",
+          "url": "https://resizing.flixster.com/eteu2R0PJXs-HAkSO7tjMP1fXB4=/300x450/v2/https://resizing.flixster.com/Q4AdpBjPjojW48OWJQJpjjWNuSw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzlhM2U2OGYzLWJlNTAtNDczZC1iNjJhLWQ0ZTg2OWJiMjhmYy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/obeRWOJ3FZgy4eUuBFc7HqWOkP4=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/939/182/thumb_6F1E511B-7404-442B-9AF0-594C9C67648D.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/Po9mkEbpMwh0T-xpE7GgeJ4vcv0=/fit-in/705x460/v2/https://resizing.flixster.com/Q4AdpBjPjojW48OWJQJpjjWNuSw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzlhM2U2OGYzLWJlNTAtNDczZC1iNjJhLWQ0ZTg2OWJiMjhmYy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/-x6TenoL5NljbTE20pS4xy4_1dM=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34571372_v_v8_aa.jpg",
           "caption": ""
         },
         {
@@ -40,7 +52,13 @@
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "zkOpVqoe43DU",
+        "title": "14th: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/939/182/thumb_6F1E511B-7404-442B-9AF0-594C9C67648D.jpg",
+        "seconds": 131,
+        "src": "https://link.theplatform.com/s/NGweTC/media/zkOpVqoe43DU?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "ava_duvernay",
@@ -55,10 +73,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/81908710?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:54:27.548528Z"
+      "scraped_at": "2026-12-09T11:33:22.205908Z"
     },
     {
       "id": "67_bombs_to_enid",
@@ -74,11 +97,11 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 88,
-      "certificate": "In Theaters Dec 5",
+      "certificate": "Dec 2026",
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 2,
+      "tomatometer_count": 3,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -126,7 +149,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T00:06:00.657549Z"
+      "scraped_at": "2026-12-09T11:35:56.728833Z"
     },
     {
       "id": "a_fire_within",
@@ -251,7 +274,110 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:59:24.839114Z"
+      "scraped_at": "2026-12-09T11:38:21.519000Z"
+    },
+    {
+      "id": "a_fox_under_a_pink_moon",
+      "url": "https://www.rottentomatoes.com/m/a_fox_under_a_pink_moon",
+      "category": "documentary",
+      "type": "movie",
+      "title": "A Fox Under a Pink Moon",
+      "original_title": "A Fox Under a Pink Moon",
+      "genres": [
+        "Documentary"
+      ],
+      "year": 2025,
+      "end_year": null,
+      "release_date": null,
+      "runtime_minutes": 77,
+      "certificate": "Dec 2026",
+      "rating": null,
+      "votes": null,
+      "tomatometer": null,
+      "tomatometer_count": 7,
+      "tomatometer_certified": false,
+      "audience_score": null,
+      "audience_count": null,
+      "metascore": null,
+      "plot": "Sixteen-year-old Soraya is a strong-willed Afghan sculptor and illustrator trying to find a way out of Iran and join her mother in Austria. This subtly textured self-portrait, shot by Soraya with her cell phone camera and co-directed with Mehrdad Oskouei, interweaves Soraya's illustrations with chilling scenes of her escape attempts, political news from Afghanistan, and videos in which she sings and dances, or shows the bruises inflicted by her violent husband. Through masterful cinematography often filmed in dangerous conditions -- and the protagonist's radiant energy -- this empowering collaboration between an established filmmaker and a young new artist enables her to reclaim her identity.",
+      "tagline": "",
+      "poster": "https://resizing.flixster.com/WvbA43gEBYBpg4pichvsGI7BOMY=/300x450/v2/https://resizing.flixster.com/ZtJ6S12frs6xyspplzuJ8QFWtBs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc4YWI5ODg5LWVmYWEtNGUzNi04YTZiLWIwMjE3OWVlOWZkYy5qcGc=",
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/WvbA43gEBYBpg4pichvsGI7BOMY=/300x450/v2/https://resizing.flixster.com/ZtJ6S12frs6xyspplzuJ8QFWtBs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc4YWI5ODg5LWVmYWEtNGUzNi04YTZiLWIwMjE3OWVlOWZkYy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/5NzRt-KKe-Nu599MXDd0YRqjbhg=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/43/959/thumb_B6DB6B40-8395-4651-805C-A4C14236A5AC.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/6BQIKN0YrSZCS4BkFM2LCIVQNwc=/fit-in/705x460/v2/https://resizing.flixster.com/IGKBwmVh8-4l0aZZgTP-agHxG1s=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Y0YWQyZmNkLTdmMzktNDY1OC05ZmY0LWQ5NDdhODQzZGNkYi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/KEoOmn3gqHmdrGFU2tZxp3i54Eo=/fit-in/705x460/v2/https://resizing.flixster.com/64EuiQ9M2mP5eXp3fT6q-vsmx9I=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzI5YWIwZjllLTg3NzEtNDYxZi1iZThkLTcyZGNiYWE1OWM0Yi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/Owv8Ad_Qp-taqX7038OaVqoB1Ns=/fit-in/705x460/v2/https://resizing.flixster.com/opWyTEoabFgrpUok5SHzTW53BYk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE2YWE1NTEyLWFlZmUtNDZkOS05OTE3LTM5NzkzNzNhOWUwNy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/k46oBga-rbxbbM34-tdbg_kAVX8=/fit-in/705x460/v2/https://resizing.flixster.com/taITjvy7PYzBUqbF6MPEUOFt-GM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzNiNjY3ZjY2LTc5NmMtNGVjYy04NWY5LTgwMGIyNTU3MjUyMC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/dztG6ShP8Zy-tfSgKlBRMSFi29Y=/fit-in/705x460/v2/https://resizing.flixster.com/m_-JkR-nFhWJJxiFPIA_zp4jgjo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJlNzNjNjYwLWMyMTEtNDhlYS1hMTg0LTUyNGFkODNiZTkyMy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/HOwX6INnSEdLO1PL4wJ3xvoTBIA=/fit-in/705x460/v2/https://resizing.flixster.com/b-CWZlOVIOEqtXu26pC_L5vKNrY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VjNWFiMGI5LWExNzktNDkxMS1hOTA1LTQxZDY5NmYzNWYyOS5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/zzvbx375NKfQdZgBYPFi9KZSTJ4=/fit-in/705x460/v2/https://resizing.flixster.com/ZtJ6S12frs6xyspplzuJ8QFWtBs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzc4YWI5ODg5LWVmYWEtNGUzNi04YTZiLWIwMjE3OWVlOWZkYy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/phPhVNcJhKWaQXYSvwxEjobmnJc=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33019371_i_h10_ab.jpg",
+          "caption": "A Fox Under a Pink Moon (2025)"
+        }
+      ],
+      "trailer": {
+        "id": "EvUeUpzmuCRa",
+        "title": "A Fox Under a Pink Moon: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/43/959/thumb_B6DB6B40-8395-4651-805C-A4C14236A5AC.jpg",
+        "seconds": 136,
+        "src": "https://link.theplatform.com/s/NGweTC/media/EvUeUpzmuCRa?formats=M3U+none"
+      },
+      "directors": [
+        {
+          "id": "soraya_akhalaghi",
+          "name": "Soraya Akhalaghi"
+        },
+        {
+          "id": "mehrdad_oskouei",
+          "name": "Mehrdad Oskouei"
+        }
+      ],
+      "writers": [],
+      "cast": [],
+      "keywords": [],
+      "countries": [],
+      "languages": [],
+      "companies": [],
+      "budget": null,
+      "gross_worldwide": null,
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/A-Fox-Under-a-Pink-Moon/5402008?cmp=rt_where_to_watch"
+        }
+      ],
+      "similar": [],
+      "source": "rottentomatoes.com",
+      "scraped_at": "2026-12-09T11:38:27.278616Z"
     },
     {
       "id": "a_girl_and_a_gun_2012",
@@ -344,7 +470,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:59:35.260332Z"
+      "scraped_at": "2026-12-09T11:38:33.516819Z"
     },
     {
       "id": "america_the_beautiful_2008",

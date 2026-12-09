@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 42,
   "count": 60,
-  "updated_at": "2026-12-08T02:16:39.186743Z",
+  "updated_at": "2026-12-09T11:38:16.565260Z",
   "titles": [
     {
       "id": "1007990-funny_farm",
@@ -467,10 +467,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HL7H2G8Q/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T18:58:04.713568Z"
+      "scraped_at": "2026-12-09T11:37:02.075319Z"
     },
     {
       "id": "all_sorts",

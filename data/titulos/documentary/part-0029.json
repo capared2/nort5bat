@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 29,
   "count": 60,
-  "updated_at": "2026-12-08T18:42:51.503694Z",
+  "updated_at": "2026-12-09T11:34:15.625556Z",
   "titles": [
     {
       "id": "10008390_blood_and_tears",
@@ -262,10 +262,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GL3SZR55/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T06:47:20.931155Z"
+      "scraped_at": "2026-12-09T11:32:36.387087Z"
     },
     {
       "id": "1216015-horse_boy",
@@ -358,7 +363,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T06:47:38.219178Z"
+      "scraped_at": "2026-12-09T11:32:52.342271Z"
     },
     {
       "id": "back_of_the_world",
