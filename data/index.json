@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-12-10T03:19:42.483961Z",
-  "total_titles": 21070,
+  "generated_at": "2026-12-10T23:02:30.360613Z",
+  "total_titles": 21071,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3529,
+      "titles": 3530,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -243,15 +243,15 @@
         },
         {
           "file": "titulos/drama/part-0059.json",
-          "count": 51
+          "count": 52
         }
       ],
-      "tagged": 9482
+      "tagged": 9483
     },
     {
       "genre": "comedy",
       "name": "Comedy",
-      "titles": 3189,
+      "titles": 3188,
       "files": [
         {
           "file": "titulos/comedy/part-0001.json",
@@ -467,10 +467,10 @@
         },
         {
           "file": "titulos/comedy/part-0054.json",
-          "count": 13
+          "count": 12
         }
       ],
-      "tagged": 5452
+      "tagged": 5451
     },
     {
       "genre": "mystery-thriller",
@@ -795,7 +795,7 @@
     {
       "genre": "action",
       "name": "Action",
-      "titles": 502,
+      "titles": 503,
       "files": [
         {
           "file": "titulos/action/part-0001.json",
@@ -831,7 +831,7 @@
         },
         {
           "file": "titulos/action/part-0009.json",
-          "count": 22
+          "count": 23
         }
       ],
       "tagged": 2307
@@ -1366,7 +1366,7 @@
           "count": 43
         }
       ],
-      "tagged": 904
+      "tagged": 905
     },
     {
       "genre": "biography",

@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-10T03:13:16.662792Z",
+  "updated_at": "2026-12-10T23:02:07.197850Z",
   "titles": [
     {
       "id": "1003060-breakout",
@@ -1050,7 +1050,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:45:09.076750Z"
+      "scraped_at": "2026-12-10T22:54:54.701452Z"
     },
     {
       "id": "angel_vision",
@@ -1113,10 +1113,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D5Q1YW2R/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:12:42.719022Z"
+      "scraped_at": "2026-12-10T22:57:34.849974Z"
     },
     {
       "id": "as_good_as_dead_2022",
@@ -1224,7 +1229,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:16:19.990702Z"
+      "scraped_at": "2026-12-10T23:01:16.008932Z"
     },
     {
       "id": "ashes_of_time_redux_2008",
@@ -1348,7 +1353,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:16:39.957204Z"
+      "scraped_at": "2026-12-10T23:01:36.989722Z"
     },
     {
       "id": "big_hit",

@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-09T11:40:17.120266Z",
+  "updated_at": "2026-12-10T23:00:05.373776Z",
   "titles": [
     {
       "id": "1001428-awakening",
@@ -694,10 +694,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DDSB2Z5J/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:14:33.225334Z"
+      "scraped_at": "2026-12-10T22:59:26.417946Z"
     },
     {
       "id": "blood_beach",

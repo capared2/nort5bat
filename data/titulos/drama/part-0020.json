@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 20,
   "count": 60,
-  "updated_at": "2026-12-10T03:19:19.126370Z",
+  "updated_at": "2026-12-10T23:02:27.725694Z",
   "titles": [
     {
       "id": "10004689-staircase",
@@ -1094,10 +1094,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0FYFL5HQM/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:45:16.831881Z"
+      "scraped_at": "2026-12-10T22:55:02.079194Z"
     },
     {
       "id": "american_heart",
@@ -1201,15 +1206,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/American-Heart/7332?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Starz",
-          "url": "https://www.starz.com/us/en/play/35448?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:10:13.582663Z"
+      "scraped_at": "2026-12-10T22:55:04.686754Z"
     },
     {
       "id": "angels_and_insects",
@@ -1312,7 +1313,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:12:48.004371Z"
+      "scraped_at": "2026-12-10T22:57:40.337633Z"
     },
     {
       "id": "assisted_living",
@@ -1431,7 +1432,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:17:10.361768Z"
+      "scraped_at": "2026-12-10T23:02:07.674152Z"
     },
     {
       "id": "big_night",

@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-10T03:19:18.428215Z",
+  "updated_at": "2026-12-10T23:00:05.503071Z",
   "titles": [
     {
       "id": "10008705-mr_untouchable",
@@ -452,10 +452,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0F2ZFPLQT/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:14:07.702557Z"
+      "scraped_at": "2026-12-10T22:59:01.578167Z"
     },
     {
       "id": "beba",

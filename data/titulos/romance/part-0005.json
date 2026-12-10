@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-10T03:17:18.458718Z",
+  "updated_at": "2026-12-10T23:02:27.927832Z",
   "titles": [
     {
       "id": "10011946-wonderful_world",
@@ -1088,7 +1088,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:13:13.732556Z"
+      "scraped_at": "2026-12-10T22:58:07.275133Z"
     },
     {
       "id": "ask_the_dust",
@@ -1213,7 +1213,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:16:46.807010Z"
+      "scraped_at": "2026-12-10T23:01:43.864490Z"
     },
     {
       "id": "at_midnight",
@@ -1332,10 +1332,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Hulu",
+          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:17:25.068335Z"
+      "scraped_at": "2026-12-10T23:02:22.890258Z"
     },
     {
       "id": "break_up",
