@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-06T20:44:31.789205Z",
+  "updated_at": "2026-12-10T03:17:18.232252Z",
   "titles": [
     {
       "id": "ab_tak_chhappan_2",
@@ -105,10 +105,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HFYXC3PB/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:37:03.173971Z"
+      "scraped_at": "2026-12-10T03:12:23.318477Z"
     },
     {
       "id": "akillas_escape",
@@ -239,7 +244,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:40:52.568175Z"
+      "scraped_at": "2026-12-10T03:16:14.978607Z"
     },
     {
       "id": "andhadhun",

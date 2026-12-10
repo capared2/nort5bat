@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 59,
   "count": 51,
-  "updated_at": "2026-12-09T11:40:41.253939Z",
+  "updated_at": "2026-12-10T03:19:19.210447Z",
   "titles": [
     {
       "id": "10007169-pied_piper",
@@ -858,7 +858,7 @@
       "genres": [
         "Drama"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 196,
@@ -866,7 +866,7 @@
       "rating": 8.5,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 67,
+      "tomatometer_count": 103,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -884,19 +884,27 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/oc2KHsPJBbaS-NkDVcaJCiHXtH0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32989325_i_h10_aa.jpg",
-          "caption": "All of a Sudden (2026)"
-        },
-        {
-          "url": "https://resizing.flixster.com/uDgIG0xim_s4O-jdqlQmvu_6O-4=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32989325_k_h10_aa.jpg",
-          "caption": ""
-        },
-        {
           "url": "https://resizing.flixster.com/3pvw_YobBmdPp5fdE2ldg8pGnB0=/fit-in/705x460/v2/https://resizing.flixster.com/OS1Zrr2XpCiEHyD4WPHzPHlKnlM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Y2MmY3ZjliLThhNzEtNDQ4MC1hOTllLTFiZGY4MzdlYWVhZi5qcGc=",
           "caption": ""
         },
         {
           "url": "https://resizing.flixster.com/rg7_3hkLSxD2clS6wVLqMlF5FoI=/fit-in/705x460/v2/https://resizing.flixster.com/nisFzO11n3gQWYiDsSN5hxqkuzY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzRkYWVjMjJmLTk0NDAtNDIyYi1hNGI2LTQ0Yzk4ZTczYmE4MS5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/rCdCZ05QjbCodqJz4am2udB4O9k=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32989325_p_v13_ab.jpg",
+          "caption": "All of a Sudden (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/WU2kWEM6ifxZRDMAmc5PBiM7KJs=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32989325_p_v12_ab.jpg",
+          "caption": "All of a Sudden (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/oc2KHsPJBbaS-NkDVcaJCiHXtH0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32989325_i_h10_aa.jpg",
+          "caption": "All of a Sudden (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/uDgIG0xim_s4O-jdqlQmvu_6O-4=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32989325_k_h10_aa.jpg",
           "caption": ""
         },
         {
@@ -956,10 +964,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/All-of-a-Sudden/5351588?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:42:30.087762Z"
+      "scraped_at": "2026-12-10T03:17:53.996309Z"
     },
     {
       "id": "anna_and_the_king_of_siam",

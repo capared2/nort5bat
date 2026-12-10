@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 16,
   "count": 60,
-  "updated_at": "2026-12-08T18:40:48.629543Z",
+  "updated_at": "2026-12-10T03:17:18.224769Z",
   "titles": [
     {
       "id": "10009886-vice",
@@ -1175,13 +1175,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Hulu",
           "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:37:42.215445Z"
+      "scraped_at": "2026-12-10T03:13:04.114009Z"
     },
     {
       "id": "aka",
@@ -1308,7 +1312,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:40:49.513416Z"
+      "scraped_at": "2026-12-10T03:16:12.141456Z"
     },
     {
       "id": "angel_of_evil",

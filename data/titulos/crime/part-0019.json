@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 19,
   "count": 60,
-  "updated_at": "2026-12-09T11:40:40.938734Z",
+  "updated_at": "2026-12-10T03:19:19.526946Z",
   "titles": [
     {
       "id": "10008754-flawless",
@@ -857,7 +857,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:37:38.318615Z"
+      "scraped_at": "2026-12-10T03:13:00.057390Z"
     },
     {
       "id": "action_jackson_2014",
@@ -960,10 +960,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HFX1V4QJ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/action-jackson/umc.cmc.2oxi5vkil52ed5spiw5zjegq3?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:38:19.179753Z"
+      "scraped_at": "2026-12-10T03:13:42.504137Z"
     },
     {
       "id": "all_things_to_all_men",
@@ -1068,7 +1077,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:43:14.235442Z"
+      "scraped_at": "2026-12-10T03:18:36.358566Z"
     },
     {
       "id": "angel_face",

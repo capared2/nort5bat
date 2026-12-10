@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-08T02:16:39.515171Z",
+  "updated_at": "2026-12-10T03:17:18.515936Z",
   "titles": [
     {
       "id": "1017991-runaway",
@@ -124,15 +124,15 @@
         "Action",
         "Sci-Fi"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 87,
       "certificate": "R",
-      "rating": null,
+      "rating": 4.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": 20,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -218,10 +218,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Above-the-Below/5456510?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:18:39.659571Z"
+      "scraped_at": "2026-12-10T03:12:55.980349Z"
     },
     {
       "id": "akira",
@@ -301,7 +306,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:40:53.294975Z"
+      "scraped_at": "2026-12-10T03:16:15.750404Z"
     },
     {
       "id": "april_and_the_extraordinary_world_2016",

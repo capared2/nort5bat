@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 24,
   "count": 60,
-  "updated_at": "2026-12-08T18:38:48.566428Z",
+  "updated_at": "2026-12-10T03:19:18.602396Z",
   "titles": [
     {
       "id": "1003625-carrie",
@@ -899,10 +899,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GX2VHPNZ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:43:27.098522Z"
+      "scraped_at": "2026-12-10T03:18:49.247127Z"
     },
     {
       "id": "blair_witch_project",

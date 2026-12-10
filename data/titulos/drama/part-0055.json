@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 55,
   "count": 60,
-  "updated_at": "2026-12-09T11:36:16.038899Z",
+  "updated_at": "2026-12-10T03:17:18.159731Z",
   "titles": [
     {
       "id": "10012426-lottery",
@@ -653,10 +653,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HL5GSZT9/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-15T19:01:43.588705Z"
+      "scraped_at": "2026-12-10T03:11:18.758384Z"
     },
     {
       "id": "ajami",
@@ -778,7 +783,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:40:49.140896Z"
+      "scraped_at": "2026-12-10T03:16:11.123491Z"
     },
     {
       "id": "as_if_i_am_not_there_2011",

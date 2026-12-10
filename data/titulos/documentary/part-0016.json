@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 16,
   "count": 60,
-  "updated_at": "2026-12-09T11:36:15.797106Z",
+  "updated_at": "2026-12-10T03:19:40.096914Z",
   "titles": [
     {
       "id": "1119552-atlantis",
@@ -364,7 +364,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:37:33.205940Z"
+      "scraped_at": "2026-12-10T03:12:53.973682Z"
     },
     {
       "id": "after_parkland",
@@ -463,7 +463,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:39:38.377385Z"
+      "scraped_at": "2026-12-10T03:15:00.270573Z"
     },
     {
       "id": "along_for_the_ride_2017",
@@ -563,10 +563,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Along-for-the-Ride/917996?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:43:56.048521Z"
+      "scraped_at": "2026-12-10T03:19:18.363305Z"
     },
     {
       "id": "always_in_season",
@@ -661,7 +666,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T06:44:12.266615Z"
+      "scraped_at": "2026-12-10T03:19:35.865052Z"
     },
     {
       "id": "attack_of_the_doc",
