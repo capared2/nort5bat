@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 12,
   "count": 60,
-  "updated_at": "2026-12-10T22:56:02.929755Z",
+  "updated_at": "2026-12-11T15:22:32.074995Z",
   "titles": [
     {
       "id": "1046076-home_of_our_own",
@@ -1126,7 +1126,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T07:59:37.129142Z"
+      "scraped_at": "2026-12-11T15:16:05.090947Z"
     },
     {
       "id": "bedtime_stories_tales_of_love_and_hate",
@@ -1200,10 +1200,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DCH6F89H/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:05:13.015858Z"
+      "scraped_at": "2026-12-11T15:21:41.620008Z"
     },
     {
       "id": "birds_of_paradise_2021",

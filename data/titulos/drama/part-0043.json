@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 43,
   "count": 60,
-  "updated_at": "2026-12-10T23:02:06.245362Z",
+  "updated_at": "2026-12-11T15:18:30.374955Z",
   "titles": [
     {
       "id": "10009138-look",
@@ -1190,7 +1190,7 @@
       "trailer": null,
       "directors": [
         {
-          "id": "michael-carter",
+          "id": "michael_carter_2",
           "name": "Michael Carter"
         },
         {
@@ -1231,10 +1231,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CY3P6M6T/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:01:25.130428Z"
+      "scraped_at": "2026-12-11T15:17:52.960288Z"
     },
     {
       "id": "between_two_waters",

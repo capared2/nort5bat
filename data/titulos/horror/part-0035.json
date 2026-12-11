@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 35,
   "count": 59,
-  "updated_at": "2026-12-08T02:16:00.020664Z",
+  "updated_at": "2026-12-11T15:22:32.532520Z",
   "titles": [
     {
       "id": "1002448-birds",
@@ -1433,10 +1433,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Begotten/5402011?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:05:43.929255Z"
+      "scraped_at": "2026-12-11T15:22:12.259760Z"
     },
     {
       "id": "black_friday",

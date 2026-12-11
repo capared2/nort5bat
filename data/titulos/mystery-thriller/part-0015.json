@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 15,
   "count": 58,
-  "updated_at": "2026-12-10T23:00:06.046917Z",
+  "updated_at": "2026-12-11T15:22:31.794928Z",
   "titles": [
     {
       "id": "10009469-the_other_man",
@@ -916,7 +916,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-16T22:18:32.816057Z"
+      "scraped_at": "2026-12-11T15:15:32.677587Z"
     },
     {
       "id": "beautiful_mind",
@@ -931,7 +931,7 @@
         "Mystery & Thriller",
         "Romance"
       ],
-      "year": null,
+      "year": 2002,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 135,
@@ -1041,10 +1041,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/A-Beautiful-Mind/5850?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:04:39.192693Z"
+      "scraped_at": "2026-12-11T15:21:08.449805Z"
     },
     {
       "id": "birth",
