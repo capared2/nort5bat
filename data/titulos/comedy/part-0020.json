@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 20,
   "count": 60,
-  "updated_at": "2026-12-11T15:22:53.784431Z",
+  "updated_at": "2026-12-12T09:48:49.996806Z",
   "titles": [
     {
       "id": "10012141-kids_are_all_right",
@@ -1094,7 +1094,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:06:27.072953Z"
+      "scraped_at": "2026-12-12T09:40:29.089493Z"
     },
     {
       "id": "boat_trip",
@@ -1211,10 +1211,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Peacock",
+          "url": "https://www.peacocktv.com/watch/playback/vod/GMO_00000001059025_01/7caa5b29-40da-32fe-bb35-ada08b99b370?cmp=rt_where_to_watch&cid=2401evgnbcrownedi11546&utm_campaign=2401evg&utm_source=rt_rt_st-sv&utm_medium=own_edi_awa_bttn&utm_term=rtsitevisitors&utm_content=wheretowatch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:06:30.015399Z"
+      "scraped_at": "2026-12-12T09:48:41.712595Z"
     },
     {
       "id": "booksmart",

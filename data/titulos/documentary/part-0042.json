@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 42,
   "count": 60,
-  "updated_at": "2026-12-10T23:02:06.555339Z",
+  "updated_at": "2026-12-12T09:48:27.857972Z",
   "titles": [
     {
       "id": "10008660-price_of_sugar",
@@ -1050,10 +1050,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HNDHS3QP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:00:51.557567Z"
+      "scraped_at": "2026-12-12T09:43:00.859028Z"
     },
     {
       "id": "blossoms_of_fire_2006",
@@ -1113,7 +1118,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:05:26.276415Z"
+      "scraped_at": "2026-12-12T09:47:39.090111Z"
     },
     {
       "id": "caucus",

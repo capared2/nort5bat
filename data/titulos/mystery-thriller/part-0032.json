@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 32,
   "count": 59,
-  "updated_at": "2026-12-11T15:18:30.982380Z",
+  "updated_at": "2026-12-12T09:42:25.815798Z",
   "titles": [
     {
       "id": "014dffa4-331e-3390-bde9-ef4ed16ecde8",
@@ -432,15 +432,15 @@
         "Action",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 98,
-      "certificate": "In Theaters Nov 20",
-      "rating": null,
+      "certificate": "Nov 2026",
+      "rating": 5.3,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 3,
+      "tomatometer_count": 25,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -518,10 +518,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Best-Pancakes-in-the-County/5250300?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T08:07:16.614532Z"
+      "scraped_at": "2026-12-12T09:41:18.828804Z"
     },
     {
       "id": "bunker_2026",

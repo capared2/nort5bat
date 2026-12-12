@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T15:22:56.977494Z",
-  "seen": 21074,
+  "updated_at": "2026-12-12T09:48:52.510765Z",
+  "seen": 21075,
   "pending": 0,
   "failed": 23,
   "abandoned": 20,
-  "refresh_cursor": 3384,
+  "refresh_cursor": 3884,
   "last_run": {
     "mode": "incremental",
     "discovered": 123,
@@ -15,49 +15,48 @@
     "skipped_thin": 0,
     "failed": 0,
     "genres": {
+      "drama": 0,
+      "fantasy": 0,
+      "crime": 0,
+      "comedy": 1,
       "documentary": 0,
       "mystery-thriller": 0,
-      "drama": 0,
-      "adventure": 0,
+      "lgbtq": 0,
+      "biography": 0,
       "action": 0,
-      "crime": 1,
-      "comedy": 0,
       "sci-fi": 0,
       "horror": 0,
-      "war": 0,
+      "adventure": 0,
       "romance": 0,
-      "history": 0,
-      "biography": 0,
-      "musical": 0,
-      "music": 0,
-      "fantasy": 0,
       "kids-family": 0,
+      "musical": 0,
+      "history": 0,
+      "war": 0,
+      "music": 0,
       "western": 0,
-      "animation": 0,
-      "sports": 0,
       "nature": 0,
-      "anime": 0,
-      "lgbtq": 0,
-      "holiday": 0
+      "sports": 0,
+      "anime": 0
     },
     "seo": {
-      "generated_at": "2026-12-11T15:22:56.964271Z",
+      "generated_at": "2026-12-12T09:48:52.498842Z",
       "site_url": "https://nort5.com",
-      "total_urls": 21102,
+      "total_urls": 21103,
       "sitemaps": [
         "sitemap-genres.xml",
         "sitemap-movies-0001.xml"
       ]
     },
-    "total_titles": 21072,
+    "total_titles": 21073,
     "total_genres": 27,
-    "duration_seconds": 514.6,
+    "duration_seconds": 515.7,
     "http": {
       "requests": 509,
-      "errors": 0,
+      "errors": 1,
       "blocked": 0,
       "statuses": {
-        "200": 508
+        "200": 507,
+        "404": 1
       }
     }
   }

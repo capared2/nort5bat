@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-10T22:56:03.629162Z",
+  "updated_at": "2026-12-12T09:48:29.098833Z",
   "titles": [
     {
       "id": "10012207-stolen",
@@ -1405,7 +1405,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:03:55.224212Z"
+      "scraped_at": "2026-12-12T09:46:06.019189Z"
     },
     {
       "id": "blue_power",
@@ -1485,10 +1485,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DBQGBVCG/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:06:08.976356Z"
+      "scraped_at": "2026-12-12T09:48:20.075586Z"
     },
     {
       "id": "careful_what_you_wish_for",
