@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-13T04:40:41.454927Z",
+  "updated_at": "2026-12-13T21:51:29.099204Z",
   "titles": [
     {
       "id": "1003098-bright_lights_big_city",
@@ -1965,8 +1965,12 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/Cherry/4287319?cmp=rt_where_to_watch"
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/cherry/umc.cmc.40gvwq6hnbilmnxuutvmejx4r?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CYP5QMC7/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         },
         {
           "name": "Apple TV",
@@ -1975,7 +1979,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:40:48.146284Z"
+      "scraped_at": "2026-12-13T21:50:22.399890Z"
     },
     {
       "id": "children_of_a_lesser_god",
@@ -2085,7 +2089,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:41:11.017811Z"
+      "scraped_at": "2026-12-13T21:50:44.178698Z"
     },
     {
       "id": "come_see_the_paradise",

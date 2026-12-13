@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 28,
   "count": 60,
-  "updated_at": "2026-12-13T04:41:01.642344Z",
+  "updated_at": "2026-12-13T21:53:29.698473Z",
   "titles": [
     {
       "id": "1016035-patrick",
@@ -1191,7 +1191,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:37:56.464453Z"
+      "scraped_at": "2026-12-13T21:47:31.377802Z"
     },
     {
       "id": "chop_chop",
@@ -1322,7 +1322,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:41:48.109580Z"
+      "scraped_at": "2026-12-13T21:51:33.153127Z"
     },
     {
       "id": "chum",
@@ -1414,10 +1414,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D9HSFX5B/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:42:24.189786Z"
+      "scraped_at": "2026-12-13T21:52:10.278473Z"
     },
     {
       "id": "clowntown_2016",

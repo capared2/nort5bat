@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-13T04:40:40.789594Z",
+  "updated_at": "2026-12-13T21:53:30.218239Z",
   "titles": [
     {
       "id": "ab_tak_chhappan_2",
@@ -1217,7 +1217,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:43:17.067247Z"
+      "scraped_at": "2026-12-13T21:46:17.444147Z"
     },
     {
       "id": "chapel",
@@ -1335,10 +1335,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HNPVJ7C2/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/chapel/umc.cmc.2br3ovzbsub9hxrdetodvtlrp?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:39:32.704360Z"
+      "scraped_at": "2026-12-13T21:49:06.287321Z"
     },
     {
       "id": "christmas_in_wonderland",
@@ -1471,7 +1480,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:42:06.962677Z"
+      "scraped_at": "2026-12-13T21:51:53.137190Z"
     },
     {
       "id": "crown_and_anchor",

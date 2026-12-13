@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 36,
   "count": 28,
-  "updated_at": "2026-12-13T04:38:40.424666Z",
+  "updated_at": "2026-12-13T21:53:29.707049Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -317,7 +317,7 @@
         "Horror",
         "Comedy"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 98,
@@ -423,10 +423,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Christmas-at-the-Kringles/5402021?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:42:04.110496Z"
+      "scraped_at": "2026-12-13T21:51:48.030866Z"
     },
     {
       "id": "clowntergeist",

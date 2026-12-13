@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-13T04:40:40.797531Z",
+  "updated_at": "2026-12-13T21:53:50.782444Z",
   "titles": [
     {
       "id": "1013139-maltese_falcon",
@@ -1650,11 +1650,11 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 116,
-      "certificate": "Now Playing",
+      "certificate": "Oct 2026",
       "rating": 7.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 60,
+      "tomatometer_count": 64,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -1670,6 +1670,10 @@
         {
           "url": "https://resizing.flixster.com/82izCLAGCVTFxG7ekJr09gtKSfg=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/508/907/thumb_527AAE98-3372-495D-86C7-BCF1DB573C92.jpg",
           "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/W_bxin_hPhJX6YyJyNW1BJXuFfA=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30134045_i_h8_ac.jpg",
+          "caption": "Dossier 137 (2025)"
         },
         {
           "url": "https://resizing.flixster.com/oUZHG6bjmwJH82nMj7XG2NVVmNM=/fit-in/705x460/v2/https://resizing.flixster.com/eInDXru1OazCuFUQWD_OwoYaeys=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQxNGY4ODNmLTc5MDUtNDkyMi04MmJmLWNmMzc0MGIyOGI3Ny5qcGc=",
@@ -1714,28 +1718,28 @@
           "image": "https://resizing.flixster.com/wltl35h03x0YgW9a50jVDV7eA6I=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/242013_v9_bd.jpg"
         },
         {
-          "id": "guslagie_malanda",
-          "name": "Guslagie Malanda",
+          "id": "jonathan_turnbull",
+          "name": "Jonathan Turnbull",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "stanislas_merhar",
-          "name": "Stanislas Merhar",
-          "character": "",
-          "image": "https://resizing.flixster.com/EspCg2s2EhdFCg8l8MkQUqTR_ww=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/157778_v9_bb.jpg"
-        },
-        {
-          "id": "laurent_bozzi",
-          "name": "Laurent Bozzi",
+          "id": "mathilde_roehrich",
+          "name": "Mathilde Roehrich",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "dorothee_martinet",
-          "name": "Dorothée Martinet",
+          "id": "pascal_sangla",
+          "name": "Pascal Sangla",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "claire-bodson",
+          "name": "Claire Bodson",
+          "character": "",
+          "image": "https://resizing.flixster.com/p3fgWR44i0yNA4lNhLHM381S5aE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/603532_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -1744,10 +1748,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Case-137/5301002?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:37:27.147682Z"
+      "scraped_at": "2026-12-13T21:47:01.559503Z"
     },
     {
       "id": "clean_hands_2026",
@@ -1866,7 +1875,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:43:58.025246Z"
+      "scraped_at": "2026-12-13T21:53:45.679603Z"
     },
     {
       "id": "come_with_me_2026",

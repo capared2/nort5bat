@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 34,
   "count": 60,
-  "updated_at": "2026-12-13T04:36:38.674243Z",
+  "updated_at": "2026-12-13T21:53:29.829873Z",
   "titles": [
     {
       "id": "10006630-life_of_reilly",
@@ -829,10 +829,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0BZWJWWT1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:38:15.676738Z"
+      "scraped_at": "2026-12-13T21:47:50.316074Z"
     },
     {
       "id": "chuck_berry_hail_hail_rock_n_roll",
@@ -909,7 +914,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T20:42:19.791057Z"
+      "scraped_at": "2026-12-13T21:52:06.184098Z"
     },
     {
       "id": "coachella",
