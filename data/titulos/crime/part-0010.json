@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-12T09:48:28.526416Z",
+  "updated_at": "2026-12-13T04:40:40.781686Z",
   "titles": [
     {
       "id": "1023286-were_no_angels",
@@ -2767,7 +2767,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:07:31.024103Z"
+      "scraped_at": "2026-12-13T04:33:30.832250Z"
     },
     {
       "id": "busting",
@@ -2868,10 +2868,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DJR1B67P/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:40:47.949753Z"
+      "scraped_at": "2026-12-13T04:39:32.433449Z"
     },
     {
       "id": "chang_can_dunk",

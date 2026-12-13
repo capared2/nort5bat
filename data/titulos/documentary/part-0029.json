@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 29,
   "count": 60,
-  "updated_at": "2026-12-12T09:42:25.697451Z",
+  "updated_at": "2026-12-13T04:40:41.200444Z",
   "titles": [
     {
       "id": "10008390_blood_and_tears",
@@ -545,10 +545,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HJD4RHDJ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:35:29.899970Z"
+      "scraped_at": "2026-12-13T04:34:13.076104Z"
     },
     {
       "id": "breakfast_with_hunter",
@@ -612,7 +617,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:37:02.704106Z"
+      "scraped_at": "2026-12-13T04:35:47.365428Z"
     },
     {
       "id": "buffalo_girls_2012",
@@ -692,7 +697,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:39:48.259145Z"
+      "scraped_at": "2026-12-13T04:38:30.385570Z"
     },
     {
       "id": "calle_54",
@@ -807,7 +812,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:41:52.726487Z"
+      "scraped_at": "2026-12-13T04:40:37.302434Z"
     },
     {
       "id": "can_you_bring_it_bill_t_jones_and_d_man_in_the_waters",

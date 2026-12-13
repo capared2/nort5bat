@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 20,
   "count": 60,
-  "updated_at": "2026-12-12T09:48:28.100710Z",
+  "updated_at": "2026-12-13T04:34:38.036987Z",
   "titles": [
     {
       "id": "10004689-staircase",
@@ -1762,10 +1762,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HFFYMDVP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-17T21:06:38.959729Z"
+      "scraped_at": "2026-12-13T04:32:40.034810Z"
     },
     {
       "id": "chariots_of_fire",

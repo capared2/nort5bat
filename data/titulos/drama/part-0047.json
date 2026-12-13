@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 47,
   "count": 60,
-  "updated_at": "2026-12-12T09:44:26.566764Z",
+  "updated_at": "2026-12-13T04:38:39.892832Z",
   "titles": [
     {
       "id": "10008667-black_irish",
@@ -1752,10 +1752,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GKYDWV3Q/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:39:46.026943Z"
+      "scraped_at": "2026-12-13T04:38:28.321718Z"
     },
     {
       "id": "claire-dolan",

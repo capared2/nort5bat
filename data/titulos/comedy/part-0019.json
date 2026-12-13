@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 19,
   "count": 60,
-  "updated_at": "2026-12-12T09:48:28.931923Z",
+  "updated_at": "2026-12-13T04:40:40.949136Z",
   "titles": [
     {
       "id": "1007073-fandango",
@@ -1404,10 +1404,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKR3NB5H/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:35:26.822308Z"
+      "scraped_at": "2026-12-13T04:34:10.075035Z"
     },
     {
       "id": "california_split",
@@ -1516,7 +1521,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-18T07:41:40.877814Z"
+      "scraped_at": "2026-12-13T04:40:25.396107Z"
     },
     {
       "id": "candidate",
