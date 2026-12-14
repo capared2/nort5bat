@@ -1,7 +1,7 @@
 {
   "genre": "comedy",
   "name": "Comedy",
-  "count": 5452,
+  "count": 5453,
   "titles": [
     {
       "id": "august_big_bad_test_film",
@@ -2047,6 +2047,30 @@
       "directors": [
         "Peter Lord",
         "Nick Park"
+      ]
+    },
+    {
+      "id": "club_kid",
+      "category": "comedy",
+      "type": "movie",
+      "title": "Club Kid",
+      "original_title": "Club Kid",
+      "year": 2026,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "LGBTQ+"
+      ],
+      "rating": 8.5,
+      "votes": null,
+      "tomatometer": null,
+      "audience_score": null,
+      "runtime_minutes": 126,
+      "certificate": "R",
+      "poster": "https://resizing.flixster.com/7simNYNKkFLWp23_0AOkT41TnBI=/300x450/v2/https://resizing.flixster.com/OKOeBFZSECNCOe9D7RCfN220sM8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzNkMTA3YmQwLTIyMjEtNGQyNy1iNmQwLTZmNDNlODUzZTEzZS5qcGc=",
+      "plot": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "directors": [
+        "Jordan Firstman"
       ]
     },
     {
@@ -4716,29 +4740,6 @@
       "plot": "Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Amongst the…",
       "directors": [
         "Martin McDonagh"
-      ]
-    },
-    {
-      "id": "1000581-alfie",
-      "category": "comedy",
-      "type": "movie",
-      "title": "Alfie",
-      "original_title": "Alfie",
-      "year": 1966,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "rating": 8.1,
-      "votes": null,
-      "tomatometer": null,
-      "audience_score": null,
-      "runtime_minutes": 114,
-      "certificate": "PG",
-      "poster": "https://resizing.flixster.com/6erqR-EZmHQT5nncwStnWfFp8Fk=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p95_p_v8_ba.jpg",
-      "plot": "Set in postwar London, \"Alfie\" features Michael Caine as a chauffeur bent on promiscuity. After impregnating his girlfriend he takes off on vacation. He continues his life of womanizing, but he can't…",
-      "directors": [
-        "Lewis Gilbert"
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 26,
   "count": 60,
-  "updated_at": "2026-12-13T21:53:29.841698Z",
+  "updated_at": "2026-12-14T14:20:46.819763Z",
   "titles": [
     {
       "id": "10012058-prodigal_sons",
@@ -1094,10 +1094,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GW7B61F1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T07:33:28.255974Z"
+      "scraped_at": "2026-12-14T14:20:20.776421Z"
     },
     {
       "id": "de_humani_corporis_fabrica",
