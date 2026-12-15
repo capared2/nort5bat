@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-12-14T14:25:11.742129Z",
-  "total_titles": 21075,
+  "generated_at": "2026-12-15T14:08:39.968173Z",
+  "total_titles": 21091,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3529,
+      "titles": 3541,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -243,10 +243,14 @@
         },
         {
           "file": "titulos/drama/part-0059.json",
-          "count": 51
+          "count": 60
+        },
+        {
+          "file": "titulos/drama/part-0060.json",
+          "count": 3
         }
       ],
-      "tagged": 9484
+      "tagged": 9497
     },
     {
       "genre": "comedy",
@@ -475,7 +479,7 @@
     {
       "genre": "mystery-thriller",
       "name": "Mystery & Thriller",
-      "titles": 1916,
+      "titles": 1918,
       "files": [
         {
           "file": "titulos/mystery-thriller/part-0001.json",
@@ -603,15 +607,19 @@
         },
         {
           "file": "titulos/mystery-thriller/part-0032.json",
-          "count": 59
+          "count": 60
+        },
+        {
+          "file": "titulos/mystery-thriller/part-0033.json",
+          "count": 1
         }
       ],
-      "tagged": 4080
+      "tagged": 4082
     },
     {
       "genre": "documentary",
       "name": "Documentary",
-      "titles": 2626,
+      "titles": 2627,
       "files": [
         {
           "file": "titulos/documentary/part-0001.json",
@@ -787,10 +795,10 @@
         },
         {
           "file": "titulos/documentary/part-0044.json",
-          "count": 49
+          "count": 50
         }
       ],
-      "tagged": 3596
+      "tagged": 3597
     },
     {
       "genre": "action",
@@ -834,7 +842,7 @@
           "count": 23
         }
       ],
-      "tagged": 2308
+      "tagged": 2309
     },
     {
       "genre": "horror",
@@ -1559,7 +1567,7 @@
     {
       "genre": "musical",
       "name": "Musical",
-      "titles": 237,
+      "titles": 238,
       "files": [
         {
           "file": "titulos/musical/part-0001.json",
@@ -1575,10 +1583,10 @@
         },
         {
           "file": "titulos/musical/part-0004.json",
-          "count": 58
+          "count": 59
         }
       ],
-      "tagged": 238
+      "tagged": 239
     },
     {
       "genre": "holiday",

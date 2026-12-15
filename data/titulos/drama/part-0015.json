@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 15,
   "count": 60,
-  "updated_at": "2026-12-14T14:25:10.028922Z",
+  "updated_at": "2026-12-15T14:06:01.168247Z",
   "titles": [
     {
       "id": "1040322-of_mice_and_men",
@@ -1777,10 +1777,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DDC9M3WJ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:43:33.300344Z"
+      "scraped_at": "2026-12-15T14:02:59.069887Z"
     },
     {
       "id": "deep_end_of_the_ocean",
@@ -1888,6 +1893,12 @@
           "name": "Ryan Merriman",
           "character": "",
           "image": "https://resizing.flixster.com/aWmhCD9BnB1ph6Ij4ufW6oyH_lM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/73335_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "John Kapelos",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1904,7 +1915,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:46:02.727293Z"
+      "scraped_at": "2026-12-15T14:05:28.372616Z"
     },
     {
       "id": "dirty_god",

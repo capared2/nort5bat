@@ -2,7 +2,7 @@
   "genre": "biography",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-14T14:20:47.374422Z",
+  "updated_at": "2026-12-15T14:08:38.184784Z",
   "titles": [
     {
       "id": "1061000-rob_roy",
@@ -2425,6 +2425,12 @@
           "name": "Stanislav Grof",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Al Holt",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2433,10 +2439,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HRXS6GYV/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:42:06.624611Z"
+      "scraped_at": "2026-12-15T14:01:32.757097Z"
     },
     {
       "id": "desire_the_carl_craig_story",
@@ -2539,7 +2550,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:47:30.819101Z"
+      "scraped_at": "2026-12-15T14:06:57.745655Z"
     },
     {
       "id": "diana_2013",
@@ -2648,6 +2659,12 @@
           "name": "Juliet Stevenson",
           "character": "",
           "image": "https://resizing.flixster.com/4RkcnA2RhYUecxOHMzxzrZpvboE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1705_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Cas Anvar",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2664,7 +2681,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:48:41.355284Z"
+      "scraped_at": "2026-12-15T14:08:08.629663Z"
     },
     {
       "id": "diana_vreeland_the_eye_has_to_travel_2012",
@@ -2769,6 +2786,24 @@
           "name": "Manolo Blahnik",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Bob Colacello",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Hubert de Givenchy",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Oscar de la Renta",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2785,7 +2820,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:48:44.406855Z"
+      "scraped_at": "2026-12-15T14:08:11.725425Z"
     },
     {
       "id": "ellis_park",

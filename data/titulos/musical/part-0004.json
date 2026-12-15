@@ -1,8 +1,8 @@
 {
   "genre": "musical",
   "part": 4,
-  "count": 58,
-  "updated_at": "2026-12-14T14:22:47.863564Z",
+  "count": 59,
+  "updated_at": "2026-12-15T14:08:38.273898Z",
   "titles": [
     {
       "id": "10011235-fame",
@@ -319,6 +319,108 @@
       "similar": [],
       "source": "rottentomatoes.com",
       "scraped_at": "2026-12-08T18:37:10.651040Z"
+    },
+    {
+      "id": "1084081-tango",
+      "url": "https://www.rottentomatoes.com/m/1084081-tango",
+      "category": "musical",
+      "type": "movie",
+      "title": "Tango",
+      "original_title": "Tango",
+      "genres": [
+        "Drama",
+        "Musical"
+      ],
+      "year": 1999,
+      "end_year": null,
+      "release_date": null,
+      "runtime_minutes": 115,
+      "certificate": "PG-13",
+      "rating": 6.7,
+      "votes": null,
+      "tomatometer": null,
+      "tomatometer_count": 21,
+      "tomatometer_certified": false,
+      "audience_score": null,
+      "audience_count": null,
+      "metascore": null,
+      "plot": "When Argentinean theater director Mario Suarez's (Miguel Ángel Solá) wife leaves him, he concentrates on making a movie centered around the tango. It isn't long before complications arise, starting with his leading lady, a dancer named Elena (Mía Maestro) — who happens to be the girlfriend of financier Angelo Larroca (Juan Luis Galiardo). As Mario and Elena enter into an affair, he also finds himself challenged by backers who disapprove of dance sequences reflecting the country's dark years.",
+      "tagline": "",
+      "poster": "https://resizing.flixster.com/TNkeV4H1x2k8NofpUX9ZzHm3iZs=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24010_v_v8_ac.jpg",
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/TNkeV4H1x2k8NofpUX9ZzHm3iZs=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24010_v_v8_ac.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/fBFKiCPQGRqJusEbhl86UeKRzc8=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24010_i_h10_ab.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/ovTDkaWjoqyoLfWsQyoIBRm7Itg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24010_v_v8_ac.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/-OEjOG6tarsh2zkraJHukuvHfjs=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24010_i_h10_ab.jpg",
+          "caption": "Tango (1998)"
+        }
+      ],
+      "trailer": null,
+      "directors": [
+        {
+          "id": "carlos_saura",
+          "name": "Carlos Saura"
+        }
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "id": "miguel_angel_sola",
+          "name": "Miguel Ángel Solá",
+          "character": "",
+          "image": "https://resizing.flixster.com/lk1p1xvY_wFkbVRWS4qlC2coto4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/46283_v9_ba.jpg"
+        },
+        {
+          "id": "cecilia_narova",
+          "name": "Cecilia Narova",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "mia_maestro",
+          "name": "Mía Maestro",
+          "character": "",
+          "image": "https://resizing.flixster.com/filY-IUhwpACLAYU4RMi0b05xSI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/165597_v9_ba.jpg"
+        },
+        {
+          "id": "juan_carlos_copes",
+          "name": "Juan Carlos Copes",
+          "character": "",
+          "image": "https://resizing.flixster.com/EkXb0Zp9nBuYCSk-AEGrLxBTiik=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/165598_v9_ba.jpg"
+        },
+        {
+          "id": "julio_bocca",
+          "name": "Julio Bocca",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Juan Luis Galiardo",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
+      "keywords": [],
+      "countries": [],
+      "languages": [],
+      "companies": [],
+      "budget": null,
+      "gross_worldwide": null,
+      "streaming": [],
+      "similar": [],
+      "source": "rottentomatoes.com",
+      "scraped_at": "2026-12-15T14:08:34.651686Z"
     },
     {
       "id": "1087348-king_and_i",
@@ -1759,7 +1861,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:42:54.258305Z"
+      "scraped_at": "2026-12-15T14:02:19.748345Z"
     },
     {
       "id": "doctor_dolittle",

@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 6,
   "count": 10,
-  "updated_at": "2026-12-14T14:22:47.795000Z",
+  "updated_at": "2026-12-15T14:04:00.815442Z",
   "titles": [
     {
       "id": "1133964-king_arthur",
@@ -544,15 +544,15 @@
         "History",
         "War"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 157,
-      "certificate": "In Theaters Dec 4",
+      "certificate": "Dec 2026",
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": 9,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -620,6 +620,12 @@
           "name": "Thierry Lhermitte",
           "character": "",
           "image": "https://resizing.flixster.com/9EenILUQvEYAORpxPOYGmEfB3Ng=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/76257_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Karim Leklou",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -628,10 +634,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HNMRFK5K/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/de-gaulle-part-ii-liberty/umc.cmc.2r0gjiwrdphqaqxunqnikuxzi?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:43:38.296501Z"
+      "scraped_at": "2026-12-15T14:03:03.482882Z"
     },
     {
       "id": "flyboys",

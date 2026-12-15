@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 31,
   "count": 60,
-  "updated_at": "2026-12-14T14:24:47.878449Z",
+  "updated_at": "2026-12-15T14:08:01.907252Z",
   "titles": [
     {
       "id": "1009058-gung_ho",
@@ -2085,6 +2085,12 @@
           "name": "Karan Soni",
           "character": "",
           "image": "https://resizing.flixster.com/2dVO1e1gCm3rg22By0UuvwBHf48=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/657039_v9_bd.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Page Leong",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2101,7 +2107,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:44:43.363117Z"
+      "scraped_at": "2026-12-15T14:04:08.508497Z"
     },
     {
       "id": "death_at_a_funeral_2010",
@@ -2206,6 +2212,12 @@
           "name": "Danny Glover",
           "character": "",
           "image": "https://resizing.flixster.com/6MHpw9kmsSMsWkARFioBNqvbFA8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003C91B6.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Regina Hall",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2222,7 +2234,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:45:05.988811Z"
+      "scraped_at": "2026-12-15T14:04:31.308639Z"
     },
     {
       "id": "death_to_2020",
@@ -2334,6 +2346,18 @@
           "name": "Kumail Nanjiani",
           "character": "",
           "image": "https://resizing.flixster.com/0O-0Hh6CvDOpvW9V3MUGNX-pVRU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/543607_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Tracey Ullman",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Samson Kayo",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2345,7 +2369,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:45:26.077480Z"
+      "scraped_at": "2026-12-15T14:04:51.344640Z"
     },
     {
       "id": "delivery_man",
@@ -2453,6 +2477,12 @@
           "name": "Simon Delaney",
           "character": "",
           "image": "https://resizing.flixster.com/2jmuaZxgQ0FM0vr3wRQ4up4h9KE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/238897_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Bobby Moynihan",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2465,11 +2495,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Delivery-Man/476560?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/70274336?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:46:45.446886Z"
+      "scraped_at": "2026-12-15T14:06:10.767562Z"
     },
     {
       "id": "desperately_seeking_susan",
@@ -2487,10 +2521,10 @@
       "release_date": null,
       "runtime_minutes": 104,
       "certificate": "PG-13",
-      "rating": 6.5,
+      "rating": 6.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 34,
+      "tomatometer_count": 35,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2566,6 +2600,12 @@
           "name": "Robert Joy",
           "character": "",
           "image": "https://resizing.flixster.com/yt1WAfEeEZmotDY5ZlhT96coCqw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0025H96C.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Laurie Metcalf",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2578,11 +2618,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Desperately-Seeking-Susan/140684?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0FBSZQ5RQ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:47:38.541409Z"
+      "scraped_at": "2026-12-15T14:07:05.661046Z"
     },
     {
       "id": "dinner_in_america",
