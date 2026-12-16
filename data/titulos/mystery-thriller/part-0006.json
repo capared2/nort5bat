@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 6,
   "count": 60,
-  "updated_at": "2026-12-15T14:02:00.048700Z",
+  "updated_at": "2026-12-16T08:45:10.717917Z",
   "titles": [
     {
       "id": "1046129-fugitive",
@@ -1985,6 +1985,12 @@
           "name": "Rick Yune",
           "character": "",
           "image": "https://resizing.flixster.com/y92aJrz3Ke0a7UOXxK71rp0bwcw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/171739_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Judi Dench",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2005,7 +2011,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:49:04.136647Z"
+      "scraped_at": "2026-12-16T08:38:41.944448Z"
     },
     {
       "id": "die_hard",
@@ -2018,7 +2024,7 @@
         "Action",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 1988,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 132,
@@ -2026,7 +2032,7 @@
       "rating": 9.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 87,
+      "tomatometer_count": 88,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -2104,6 +2110,12 @@
           "name": "Alexander Godunov",
           "character": "",
           "image": "https://resizing.flixster.com/Sr3g-GPwJffjVM4OLe3yxPMHGWo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/3384_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Paul Gleason",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2112,10 +2124,27 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Die-Hard/7652?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CVW5TP1Z/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Hulu",
+          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:49:06.993527Z"
+      "scraped_at": "2026-12-16T08:38:45.224262Z"
     },
     {
       "id": "dragonfly",
@@ -2223,6 +2252,12 @@
           "name": "Susanna Thompson",
           "character": "",
           "image": "https://resizing.flixster.com/QK96iHLA7z2tOlhuJ4ecm0qDWR0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71624_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jacob Vargas",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2239,7 +2274,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:25:50.959850Z"
+      "scraped_at": "2026-12-16T08:43:53.686773Z"
     },
     {
       "id": "eliza_graves",

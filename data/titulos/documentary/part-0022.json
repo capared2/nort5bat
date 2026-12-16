@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 22,
   "count": 60,
-  "updated_at": "2026-12-15T14:06:00.953488Z",
+  "updated_at": "2026-12-16T08:46:52.792229Z",
   "titles": [
     {
       "id": "2016_obamas_america",
@@ -1387,7 +1387,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "undefined",
+          "name": "Steve McQueen",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -1397,7 +1404,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:27:46.139507Z"
+      "scraped_at": "2026-12-16T08:45:50.878779Z"
     },
     {
       "id": "everybody_knows_elizabeth_murray",

@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-15T14:08:02.052649Z",
+  "updated_at": "2026-12-16T08:43:09.684108Z",
   "titles": [
     {
       "id": "10003184-turning_point",
@@ -2684,18 +2684,18 @@
         "Comedy",
         "Crime"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 150,
-      "certificate": "In Theaters Nov 12",
+      "certificate": "Nov 2026",
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": 1,
       "tomatometer_certified": false,
       "audience_score": null,
-      "audience_count": 0,
+      "audience_count": null,
       "metascore": null,
       "plot": "",
       "tagline": "",
@@ -2756,10 +2756,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/82811453?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-01T13:32:17.976124Z"
+      "scraped_at": "2026-12-16T08:41:39.405386Z"
     },
     {
       "id": "donga_naa_koduku_2",
@@ -2940,6 +2945,12 @@
           "name": "Fortunio Bonanova",
           "character": "",
           "image": "https://resizing.flixster.com/nAbrL5oGGh8ds_ejtqJo-iBZg-M=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/80898_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jean Heather",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2956,7 +2967,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:24:45.983846Z"
+      "scraped_at": "2026-12-16T08:42:47.642972Z"
     },
     {
       "id": "glass_key",

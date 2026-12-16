@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 25,
   "count": 60,
-  "updated_at": "2026-12-15T14:08:01.657242Z",
+  "updated_at": "2026-12-16T08:40:28.357992Z",
   "titles": [
     {
       "id": "1002361-big_town",
@@ -1986,6 +1986,12 @@
           "name": "Antoinette Engel",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Natalie Becker",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1994,10 +2000,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HDBRYTYP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:50:16.498233Z"
+      "scraped_at": "2026-12-16T08:39:53.779527Z"
     },
     {
       "id": "eye_of_god",

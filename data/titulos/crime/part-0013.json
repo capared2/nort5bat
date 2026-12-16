@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 13,
   "count": 60,
-  "updated_at": "2026-12-15T14:06:01.372370Z",
+  "updated_at": "2026-12-16T08:45:11.163262Z",
   "titles": [
     {
       "id": "1005865-dillinger",
@@ -2610,7 +2610,7 @@
       "rating": 7.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 48,
+      "tomatometer_count": 49,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -2704,6 +2704,12 @@
           "name": "Andrew Robinson",
           "character": "",
           "image": "https://resizing.flixster.com/oBUtr0fmjsEHXPfgwrx_YI4ixUY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/79244_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "John Vernon",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2716,11 +2722,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Dirty-Harry/9021?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "HBO Max",
+          "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:49:52.634468Z"
+      "scraped_at": "2026-12-16T08:39:30.756684Z"
     },
     {
       "id": "drive_2011",
@@ -2836,6 +2846,12 @@
           "name": "Oscar Isaac",
           "character": "",
           "image": "https://resizing.flixster.com/Gfw1jYFcJnRWA5s2CKNehSOApCE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/493617_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Ron Perlman",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2852,7 +2868,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:26:34.812150Z"
+      "scraped_at": "2026-12-16T08:44:36.737492Z"
     },
     {
       "id": "essex_boys",

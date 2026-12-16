@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 53,
   "count": 59,
-  "updated_at": "2026-12-15T14:06:00.614909Z",
+  "updated_at": "2026-12-16T08:40:27.897573Z",
   "titles": [
     {
       "id": "a_dogs_perfect_christmas",
@@ -1411,7 +1411,7 @@
       "rating": 6.1,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 353,
+      "tomatometer_count": 356,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1453,11 +1453,11 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/edI8fIMr7HXOC_WuJ6UBByCDuxk=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32002872_i_h8_ac.jpg",
-          "caption": "Digger (2026)"
+          "url": "https://resizing.flixster.com/DaBVWQoa3XiW6ARgNHqvPaRsFUg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32002872_k_h9_ac.jpg",
+          "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/Cl7Q76gvb0qcmg8_cYpWMP1ho0Q=/fit-in/705x460/v2/https://resizing.flixster.com/EWYSigsLMYhK7DpIOE1q1kNDQrw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE3NzgwNTc2LWFiMGMtNDQ5MC1hODM2LTNjNzRhZGRkZmJiNy5qcGc=",
+          "url": "https://resizing.flixster.com/cA7LJB2gJ__CSoFbdWE5FW50nmA=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32002872_k_v13_ac.jpg",
           "caption": ""
         }
       ],
@@ -1505,6 +1505,12 @@
           "name": "Michael Stuhlbarg",
           "character": "",
           "image": "https://resizing.flixster.com/KGASYkuNE8ADqimmeXcy7984rf8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/428835_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jesse Plemons",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1513,10 +1519,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Digger/5209202?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-19T20:49:20.204916Z"
+      "scraped_at": "2026-12-16T08:38:58.450615Z"
     },
     {
       "id": "fallen_angels_by_noel_coward",

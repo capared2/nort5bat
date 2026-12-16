@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 28,
   "count": 60,
-  "updated_at": "2026-12-15T14:08:38.318936Z",
+  "updated_at": "2026-12-16T08:45:10.972265Z",
   "titles": [
     {
       "id": "1016035-patrick",
@@ -2421,6 +2421,12 @@
           "name": "Alex Carter",
           "character": "",
           "image": "https://resizing.flixster.com/xgIqRhM2EUubqpH1SmN-T7P41to=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/73188_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Andrew Caldwell",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2437,7 +2443,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:24:10.008288Z"
+      "scraped_at": "2026-12-16T08:42:11.438614Z"
     },
     {
       "id": "dreadful_chapters",
@@ -2546,6 +2552,12 @@
           "name": "Nibin Stany",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Lasya Balakrishnan",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2554,10 +2566,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DDNKWSKN/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:25:58.903059Z"
+      "scraped_at": "2026-12-16T08:44:02.193699Z"
     },
     {
       "id": "drifter_2017",
@@ -2672,6 +2689,12 @@
           "name": "Rebecca Fraiser",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "James McCabe",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2688,7 +2711,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:26:30.863049Z"
+      "scraped_at": "2026-12-16T08:44:31.744185Z"
     },
     {
       "id": "follow_her",
