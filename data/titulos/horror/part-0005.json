@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-16T08:45:10.994630Z",
+  "updated_at": "2026-12-16T21:16:27.748753Z",
   "titles": [
     {
       "id": "10011388-blood_the_last_vampire",
@@ -2555,6 +2555,12 @@
           "name": "Clara Lago",
           "character": "",
           "image": "https://resizing.flixster.com/3nuiq7mYmLs3BMkP1rdmXLDzaBg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/306347_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Eduardo Fedriani",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2569,13 +2575,17 @@
           "url": "https://athome.fandango.com/content/browse/details/Extinction/657454?cmp=rt_where_to_watch"
         },
         {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/80060190?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0FMFYL23M/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:31:18.753464Z"
+      "scraped_at": "2026-12-16T21:14:30.871469Z"
     },
     {
       "id": "fear_2023",

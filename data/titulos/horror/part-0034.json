@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 34,
   "count": 60,
-  "updated_at": "2026-12-16T08:43:09.820414Z",
+  "updated_at": "2026-12-16T21:14:22.000908Z",
   "titles": [
     {
       "id": "420_massacre",
@@ -2117,6 +2117,12 @@
           "name": "Michael Berryman",
           "character": "",
           "image": "https://resizing.flixster.com/pwdW5EAhzGI76qlu3TzS_M94UcY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/100541_v9_ba.jpg"
+        },
+        {
+          "id": "malcolm_mcdowell",
+          "name": "Malcolm McDowell",
+          "character": "",
+          "image": "https://resizing.flixster.com/RPh-PArZcZ9uDQ_MZBrUdOJv81s=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/41639_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -2127,13 +2133,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/Ever-After/5069686?cmp=rt_where_to_watch"
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HCY5RB86/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/ever-after/umc.cmc.2feath4lbqy4vgm3p6dt4oygn?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:29:43.110702Z"
+      "scraped_at": "2026-12-16T21:12:54.292382Z"
     },
     {
       "id": "gator_face",

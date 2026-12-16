@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 19,
   "count": 60,
-  "updated_at": "2026-12-16T08:45:10.610839Z",
+  "updated_at": "2026-12-16T21:16:27.905290Z",
   "titles": [
     {
       "id": "1007073-fandango",
@@ -2137,6 +2137,12 @@
           "name": "Marcia Shapiro",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Johnny Green",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2157,7 +2163,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:29:16.126828Z"
+      "scraped_at": "2026-12-16T21:08:45.819291Z"
     },
     {
       "id": "ezra_2024",
@@ -2272,6 +2278,12 @@
           "name": "Rainn Wilson",
           "character": "",
           "image": "https://resizing.flixster.com/mwiSZ-2AUvX0baGZGV-ee2BDSdQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002CYKSK.jpg"
+        },
+        {
+          "id": "tony_goldwyn",
+          "name": "Tony Goldwyn",
+          "character": "",
+          "image": "https://resizing.flixster.com/vutKsnbe-gEVJeN3cLtpht6dpCg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71525_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -2284,11 +2296,23 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Ezra/3245740?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/82138230?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Disney+",
+          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Hulu",
+          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:31:46.237933Z"
+      "scraped_at": "2026-12-16T21:14:59.156845Z"
     },
     {
       "id": "feeling_minnesota",

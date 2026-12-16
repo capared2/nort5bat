@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 27,
   "count": 37,
-  "updated_at": "2026-12-16T08:43:09.352907Z",
+  "updated_at": "2026-12-16T21:14:22.167102Z",
   "titles": [
     {
       "id": "1040325-friends",
@@ -989,18 +989,18 @@
       "title": "Eternal Return",
       "original_title": "Eternal Return",
       "genres": [
-        "Drama",
-        "Romance"
+        "Romance",
+        "Drama"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 115,
-      "certificate": "In Theaters Dec 4",
-      "rating": null,
+      "certificate": "Dec 2026",
+      "rating": 5.4,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": 28,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1020,6 +1020,10 @@
         {
           "url": "https://resizing.flixster.com/POBeGgpwVDDSGELz2NV80xPLl6E=/fit-in/705x460/v2/https://resizing.flixster.com/2fNOjNo61e5Z86QeVFIiRJkfeHE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFlZWM1Y2ZjLWYxYTgtNDhhOC05MTUyLWVhZjVlYjhhZTQ3Yi5qcGc=",
           "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/MUrW7kMohqT3Ms8a4IcgZDkbDVE=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29845273_i_h10_ab.jpg",
+          "caption": "Eternal Return (2025)"
         },
         {
           "url": "https://resizing.flixster.com/O3wAbvY5bXzdt3djobuuONg5KHQ=/fit-in/705x460/v2/https://resizing.flixster.com/BOsSkmIcwj3pC-fCx61oaJDM4h0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZkNjlhN2E0LWUzOWMtNGM5OS1iNzRmLWRjMjczODQ3ZjZlYy5qcGc=",
@@ -1042,18 +1046,6 @@
       "writers": [],
       "cast": [
         {
-          "id": "naomi_scott",
-          "name": "Naomi Scott",
-          "character": "",
-          "image": "https://resizing.flixster.com/T4kWdN65Xmig8SUMhjS8Ey46qME=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/607355_v9_be.jpg"
-        },
-        {
-          "id": "kit_harington",
-          "name": "Kit Harington",
-          "character": "",
-          "image": "https://resizing.flixster.com/B7spZwQklcB629S51QIKUojOrhE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/613076_v9_bb.jpg"
-        },
-        {
           "id": "sonoya_mizuno",
           "name": "Sonoya Mizuno",
           "character": "",
@@ -1066,10 +1058,28 @@
           "image": "https://resizing.flixster.com/u4tx4PHVeCvUJT9uRFJc6-VrJmY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1239186_v9_aa.jpg"
         },
         {
-          "id": "simon_kunz",
-          "name": "Simon Kunz",
+          "id": "naomi_scott",
+          "name": "Naomi Scott",
           "character": "",
-          "image": "https://resizing.flixster.com/qFcvs_JpXi0Z9qOxGjhSPVgM2Wk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151373_v9_ba.jpg"
+          "image": "https://resizing.flixster.com/T4kWdN65Xmig8SUMhjS8Ey46qME=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/607355_v9_be.jpg"
+        },
+        {
+          "id": "kit_harington",
+          "name": "Kit Harington",
+          "character": "",
+          "image": "https://resizing.flixster.com/B7spZwQklcB629S51QIKUojOrhE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/613076_v9_bb.jpg"
+        },
+        {
+          "id": "ben_ashenden",
+          "name": "Ben Ashenden",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Lucia Aliu",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1078,10 +1088,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Eternal-Return/5402107?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:29:13.885728Z"
+      "scraped_at": "2026-12-16T21:12:25.115932Z"
     },
     {
       "id": "flesh_and_the_devil",

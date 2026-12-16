@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-16T08:45:10.694667Z",
+  "updated_at": "2026-12-16T21:10:18.449527Z",
   "titles": [
     {
       "id": "1017502-revenge",
@@ -3146,6 +3146,12 @@
           "name": "Mustafa Shakir",
           "character": "",
           "image": "https://resizing.flixster.com/R1eghJ441pEhJ9deXy0dPd8wgwc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/301984_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Steven Ogg",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3156,17 +3162,21 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/Emancipation/4217140?cmp=rt_where_to_watch"
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/emancipation/umc.cmc.1j6fdxookwtqml3bd8ivvcbbv?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D9WZR7SZ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         },
         {
           "name": "Apple TV",
-          "url": "https://tv.apple.com/us/movie/emancipation/umc.cmc.1j6fdxookwtqml3bd8ivvcbbv?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+          "url": "https://tv.apple.com/us/movie/--emancipation/umc.cmc.1j6fdxookwtqml3bd8ivvcbbv?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:26:59.811234Z"
+      "scraped_at": "2026-12-16T21:10:07.962385Z"
     },
     {
       "id": "firebrand_2023",

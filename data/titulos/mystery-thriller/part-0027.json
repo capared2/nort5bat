@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 27,
   "count": 60,
-  "updated_at": "2026-12-15T14:08:01.785540Z",
+  "updated_at": "2026-12-16T21:16:27.515400Z",
   "titles": [
     {
       "id": "1095979-inferno",
@@ -2024,6 +2024,12 @@
           "name": "Phillip Granger",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Caranita Harrelson",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2032,10 +2038,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0F92JXDZY/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:33:07.101451Z"
+      "scraped_at": "2026-12-16T21:16:19.392703Z"
     },
     {
       "id": "forgive_me_father_2024",

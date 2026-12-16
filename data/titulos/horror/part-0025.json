@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 25,
   "count": 60,
-  "updated_at": "2026-12-16T08:43:09.891111Z",
+  "updated_at": "2026-12-16T21:14:21.935418Z",
   "titles": [
     {
       "id": "1046180-trauma",
@@ -2527,10 +2527,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0D172RK55/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:30:35.053673Z"
+      "scraped_at": "2026-12-16T21:13:46.685913Z"
     },
     {
       "id": "evilspeak",
@@ -2622,6 +2627,12 @@
           "name": "Claude Earl Jones",
           "character": "",
           "image": "https://resizing.flixster.com/C0MwxmN8Yfv5fiPVPvT39WJ4DF0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/13209_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Lynn Hancock",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2638,15 +2649,11 @@
         {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0DH3T3NZX/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "AMC+",
-          "url": "https://www.amcplus.com/movies/evilspeak--1027916?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:30:36.882355Z"
+      "scraped_at": "2026-12-16T21:13:48.362752Z"
     },
     {
       "id": "faye",

@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-16T08:46:51.866030Z",
+  "updated_at": "2026-12-16T21:16:27.956523Z",
   "titles": [
     {
       "id": "1006250-dragnet",
@@ -2746,6 +2746,12 @@
           "name": "Martin Landau",
           "character": "",
           "image": "https://resizing.flixster.com/G08FvvIusz9Y4bVZDSxuSmFHueo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71847_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Sally Kirkland",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2758,15 +2764,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/EdTV/4969?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0FTCPHPD4/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T07:29:04.463515Z"
+      "scraped_at": "2026-12-16T21:08:33.774184Z"
     },
     {
       "id": "family_camp",
@@ -2881,6 +2883,12 @@
           "name": "Robert Amaya",
           "character": "",
           "image": "https://resizing.flixster.com/cfDgVoomMvXj1pwI8CF5NgdugD4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/617595_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Cece Kelly",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2893,11 +2901,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Family-Camp/2007808?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HSPKSS1D/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:32:52.219990Z"
+      "scraped_at": "2026-12-16T21:16:04.234969Z"
     },
     {
       "id": "fat_albert",
