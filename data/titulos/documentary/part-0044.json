@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 44,
   "count": 51,
-  "updated_at": "2026-12-17T06:04:11.736323Z",
+  "updated_at": "2026-12-17T13:18:40.873335Z",
   "titles": [
     {
       "id": "14th",
@@ -1376,7 +1376,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "undefined",
+          "name": "George Bush",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -1391,7 +1398,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:22:07.861830Z"
+      "scraped_at": "2026-12-17T13:17:20.033068Z"
     },
     {
       "id": "gunda_2020",

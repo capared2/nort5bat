@@ -2,7 +2,7 @@
   "genre": "music",
   "part": 6,
   "count": 46,
-  "updated_at": "2026-12-16T21:12:21.306707Z",
+  "updated_at": "2026-12-17T13:18:41.032578Z",
   "titles": [
     {
       "id": "1215016-anita_oday_the_life_of_a_jazz_singer",
@@ -1336,15 +1336,15 @@
         "Documentary",
         "Music"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 113,
-      "certificate": "In Theaters Dec 11",
-      "rating": null,
+      "certificate": "Dec 2026",
+      "rating": 8.1,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": 19,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1359,22 +1359,6 @@
         },
         {
           "url": "https://resizing.flixster.com/qbNdJf0Dv_i9lTvu-2D941XBGA8=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/207/283/thumb_EE9300B1-E9E3-4670-B21E-00568D5407FD.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/d2IcxRMPOCUf6Xt3VnZLwkcCbkg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33849034_v_h9_aa.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/8WAvvyC_RsNAi7A_dERTEdmQZZs=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33849034_v_v13_aa.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/1YwN25pxQmMt0IU_dLwk7sibXdg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33849034_v_v12_aa.jpg",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/NMute20nU3TyutLmqlPfZdcjwLo=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33849034_v_h8_aa.jpg",
           "caption": ""
         },
         {
@@ -1395,12 +1379,12 @@
       },
       "directors": [
         {
-          "id": "andy_morahan_2",
-          "name": "Andy Morahan"
-        },
-        {
           "id": "david_austin_3",
           "name": "David Austin"
+        },
+        {
+          "id": "andy_morahan_2",
+          "name": "Andy Morahan"
         }
       ],
       "writers": [],
@@ -1411,10 +1395,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/George-Michael-The-Faith-Tour/5487682?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:25:48.370544Z"
+      "scraped_at": "2026-12-17T13:18:36.708865Z"
     },
     {
       "id": "heima",

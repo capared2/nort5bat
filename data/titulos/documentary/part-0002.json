@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 2,
   "count": 58,
-  "updated_at": "2026-12-16T21:16:27.140110Z",
+  "updated_at": "2026-12-17T13:20:45.211146Z",
   "titles": [
     {
       "id": "aftershock_2022",
@@ -1481,7 +1481,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:22:21.807055Z"
+      "scraped_at": "2026-12-17T13:17:34.035958Z"
     },
     {
       "id": "get_big_or_die_trying",
@@ -1534,10 +1534,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DC2V6KH1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:23:37.666375Z"
+      "scraped_at": "2026-12-17T13:18:51.535533Z"
     },
     {
       "id": "girl_rising",
@@ -1634,7 +1639,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:25:15.733640Z"
+      "scraped_at": "2026-12-17T13:20:32.736815Z"
     },
     {
       "id": "great_photo_lovely_life_facing_a_familys_secrets",

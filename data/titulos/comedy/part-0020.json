@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 20,
   "count": 60,
-  "updated_at": "2026-12-17T06:04:12.040403Z",
+  "updated_at": "2026-12-17T13:23:09.228189Z",
   "titles": [
     {
       "id": "10012141-kids_are_all_right",
@@ -2424,6 +2424,12 @@
           "name": "Kaitlin Doubleday",
           "character": "",
           "image": "https://resizing.flixster.com/m06EuDfbXUcAqkK995U2611Wbuo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/282650_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Bryce Johnson",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2432,10 +2438,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DWSNKMSH/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:23:04.527407Z"
+      "scraped_at": "2026-12-17T13:15:25.968832Z"
     },
     {
       "id": "good_girl",
@@ -2550,6 +2561,12 @@
           "name": "Zooey Deschanel",
           "character": "",
           "image": "https://resizing.flixster.com/zSH8rcXssrhQ2DwMRDemNjItdlg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0032GQM8.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Mike White",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2561,7 +2578,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:27:40.098513Z"
+      "scraped_at": "2026-12-17T13:22:58.296134Z"
     },
     {
       "id": "good_grief_2023",
@@ -2676,6 +2693,12 @@
           "name": "Celia Imrie",
           "character": "",
           "image": "https://resizing.flixster.com/BcPWSYPNv35foygrIDkVAWKqfkQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003C8ZVJ.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Arnaud Valois",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2696,7 +2719,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:27:42.081647Z"
+      "scraped_at": "2026-12-17T13:23:00.233709Z"
     },
     {
       "id": "hardball",

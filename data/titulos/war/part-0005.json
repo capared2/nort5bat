@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-17T06:06:13.181980Z",
+  "updated_at": "2026-12-17T13:16:38.350226Z",
   "titles": [
     {
       "id": "10010331-ascent",
@@ -2622,6 +2622,12 @@
           "name": "Farid Larbi",
           "character": "",
           "image": "https://resizing.flixster.com/5CEx9A4O0RMXJSwRGmID0CQpivM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/636844_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Stéphane Rideau",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2630,10 +2636,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0H4HL3JKY/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:22:20.188018Z"
+      "scraped_at": "2026-12-17T13:14:40.832583Z"
     },
     {
       "id": "indivisible_2018",

@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 24,
   "count": 60,
-  "updated_at": "2026-12-17T06:06:12.962045Z",
+  "updated_at": "2026-12-17T13:23:09.319988Z",
   "titles": [
     {
       "id": "10002008-charly",
@@ -3002,7 +3002,7 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 90,
-      "certificate": "Now Playing",
+      "certificate": null,
       "rating": 7.3,
       "votes": null,
       "tomatometer": null,
@@ -3066,10 +3066,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Good-Fairy/5348180?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:27:35.052599Z"
+      "scraped_at": "2026-12-17T13:22:53.130587Z"
     },
     {
       "id": "greenfingers",

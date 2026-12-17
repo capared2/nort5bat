@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 34,
   "count": 60,
-  "updated_at": "2026-12-17T06:06:12.619662Z",
+  "updated_at": "2026-12-17T13:22:45.736497Z",
   "titles": [
     {
       "id": "10009169-man_in_the_chair",
@@ -2651,6 +2651,12 @@
           "name": "Mira Sorvino",
           "character": "",
           "image": "https://resizing.flixster.com/HzLMA3wOOiSc5lBFxr1N_8-_KMk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/46723_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jean-Pierre Bergeron",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2659,10 +2665,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HNZM2BZ9/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:22:20.682080Z"
+      "scraped_at": "2026-12-17T13:14:41.458754Z"
     },
     {
       "id": "funny_bones",
@@ -2755,6 +2766,12 @@
           "name": "Jerry Lewis",
           "character": "",
           "image": "https://resizing.flixster.com/g7SLsfvf28g-cwfgWem_hh2SGVM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/31217_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Oliver Reed",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2771,7 +2788,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:21:33.812094Z"
+      "scraped_at": "2026-12-17T13:16:46.348192Z"
     },
     {
       "id": "go_fish",
@@ -2792,7 +2809,7 @@
       "rating": 6.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 70,
+      "tomatometer_count": 71,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -2864,6 +2881,12 @@
           "name": "Anastasia Sharp",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Betty Jeannie Pejko",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2880,7 +2903,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T19:26:04.681220Z"
+      "scraped_at": "2026-12-17T13:21:22.665110Z"
     },
     {
       "id": "gringa",

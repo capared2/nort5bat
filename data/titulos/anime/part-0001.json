@@ -2,7 +2,7 @@
   "genre": "anime",
   "part": 1,
   "count": 22,
-  "updated_at": "2026-12-14T14:18:46.807382Z",
+  "updated_at": "2026-12-17T13:16:39.555316Z",
   "titles": [
     {
       "id": "100_meters_2025",
@@ -655,6 +655,10 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0B65VYSYX/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "HBO Max",
           "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
         },
@@ -665,7 +669,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:23:53.768214Z"
+      "scraped_at": "2026-12-17T13:16:13.407818Z"
     },
     {
       "id": "grave_of_the_fireflies",
