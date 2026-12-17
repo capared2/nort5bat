@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-16T21:16:27.288089Z",
+  "updated_at": "2026-12-17T06:06:13.548744Z",
   "titles": [
     {
       "id": "1002531-black_widow",
@@ -2221,7 +2221,7 @@
         "Drama",
         "Comedy"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 114,
@@ -2303,6 +2303,12 @@
           "name": "Eva De Dominici",
           "character": "",
           "image": "https://resizing.flixster.com/hQ5k8d3hgb9T1PSQW1lyMRvktcQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00325C89.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "T.R. Knight",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2311,10 +2317,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GYK65DY7/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/forge/umc.cmc.5s5z59z57xmtvve45klep2mqq?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:20:41.629478Z"
+      "scraped_at": "2026-12-17T06:04:56.767041Z"
     },
     {
       "id": "gladbeck_the_hostage_crisis",

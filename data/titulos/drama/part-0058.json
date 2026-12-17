@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 58,
   "count": 60,
-  "updated_at": "2026-12-16T21:10:18.128105Z",
+  "updated_at": "2026-12-17T06:06:12.471384Z",
   "titles": [
     {
       "id": "10002519-breaking_point",
@@ -3424,6 +3424,12 @@
           "name": "Eugene Deckers",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Inga Tidblad",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3432,10 +3438,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DKVWVWMG/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:20:34.557875Z"
+      "scraped_at": "2026-12-17T06:04:49.464588Z"
     },
     {
       "id": "fountainhead",
@@ -3527,6 +3538,12 @@
           "name": "Robert Douglas",
           "character": "",
           "image": "https://resizing.flixster.com/El3CpRT3gpnLGte7GU2qtnT24fA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/164391_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Henry Hull",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3543,7 +3560,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:21:06.509871Z"
+      "scraped_at": "2026-12-17T06:05:21.190520Z"
     },
     {
       "id": "fugitive_kind",

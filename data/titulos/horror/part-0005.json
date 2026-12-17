@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-16T21:16:27.748753Z",
+  "updated_at": "2026-12-17T06:00:10.015380Z",
   "titles": [
     {
       "id": "10011388-blood_the_last_vampire",
@@ -2700,6 +2700,12 @@
           "name": "Iddo Goldberg",
           "character": "",
           "image": "https://resizing.flixster.com/S3UBJwJf5MBHU3x3BIIAzG28WLM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/200674_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Terrence Jenkins",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2712,11 +2718,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Fear/2270332?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HNMWYJ7R/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-20T20:34:35.244860Z"
+      "scraped_at": "2026-12-17T05:59:13.038565Z"
     },
     {
       "id": "get_away",

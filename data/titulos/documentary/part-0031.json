@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 31,
   "count": 60,
-  "updated_at": "2026-12-16T21:12:20.693044Z",
+  "updated_at": "2026-12-17T06:06:12.780796Z",
   "titles": [
     {
       "id": "262_to_life",
@@ -1340,7 +1340,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:16:26.209524Z"
+      "scraped_at": "2026-12-17T06:00:38.902180Z"
     },
     {
       "id": "flag_wars",
@@ -1404,7 +1404,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:18:30.761347Z"
+      "scraped_at": "2026-12-17T06:02:45.237177Z"
     },
     {
       "id": "follow_me_the_yoni_netanyahu_story",
@@ -1524,7 +1524,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:19:40.824053Z"
+      "scraped_at": "2026-12-17T06:03:54.227133Z"
     },
     {
       "id": "following_sean_2006",
@@ -1589,10 +1589,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0H5R3BXN8/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:19:45.626544Z"
+      "scraped_at": "2026-12-17T06:03:59.341333Z"
     },
     {
       "id": "four_horsemen_2012",
@@ -1678,6 +1683,12 @@
           "name": "David Morgan",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Max Keiser",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1694,7 +1705,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:21:11.938975Z"
+      "scraped_at": "2026-12-17T06:05:26.268478Z"
     },
     {
       "id": "frank_serpico",
@@ -1779,7 +1790,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-21T07:21:45.653076Z"
+      "scraped_at": "2026-12-17T06:05:59.377503Z"
     },
     {
       "id": "god_grew_tired_of_us",
