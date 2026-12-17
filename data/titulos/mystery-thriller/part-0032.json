@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-17T13:22:46.374832Z",
+  "updated_at": "2026-12-17T22:17:41.266450Z",
   "titles": [
     {
       "id": "014dffa4-331e-3390-bde9-ef4ed16ecde8",
@@ -1503,6 +1503,12 @@
           "name": "Gabriel Jarret",
           "character": "",
           "image": "https://resizing.flixster.com/3hlgx5vKQOE8Sr-gDFblKLTmH1U=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/274673_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Mike O'Hearn",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1513,13 +1519,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HB3FCWGN/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/gym-rat/umc.cmc.52gh9enn1mhg759awqxdi5rc3?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:58:11.927142Z"
+      "scraped_at": "2026-12-17T22:13:18.611942Z"
     },
     {
       "id": "hanging_by_a_wire",
@@ -1536,7 +1546,7 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 78,
-      "certificate": "Aug 2026",
+      "certificate": "PG-13",
       "rating": 7.2,
       "votes": null,
       "tomatometer": null,
@@ -1572,6 +1582,22 @@
         {
           "url": "https://resizing.flixster.com/jCfp7HLOs24QKkGwdlrGASOXkyM=/fit-in/705x460/v2/https://resizing.flixster.com/YSgyjGLatV30g465pbNaqH8dwBE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQzNjYzYmE5LWJmMTQtNDA4NC05MGFmLTlmZGNhM2EyNjA5ZC5wbmc=",
           "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/TDytFfCwDy24r_4QrX0kCfOZQ_k=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33617810_i_h9_ab.jpg",
+          "caption": "Hanging by a Wire (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/VK84NghyEk94zY7HAmTtfnF9MDs=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33617810_i_v9_ab.jpg",
+          "caption": "Hanging by a Wire (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/U4qrKoeXWRj-8k2Ne7uDQXBNy00=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33617810_i_v8_ab.jpg",
+          "caption": "Hanging by a Wire (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/a_tj9ARUsRs4SFJDjd4P57v02s0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33617810_i_h10_ab.jpg",
+          "caption": "Hanging by a Wire (2026)"
         }
       ],
       "trailer": null,
@@ -1601,7 +1627,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:18.144202Z"
+      "scraped_at": "2026-12-17T22:14:25.565233Z"
     },
     {
       "id": "hanna",
@@ -1711,6 +1737,12 @@
           "name": "Olivia Williams",
           "character": "",
           "image": "https://resizing.flixster.com/S_3LSS6-y5GxkJ45L22R347MVjc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/74151_v9_bd.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jason Flemyng",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1727,7 +1759,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:25.485298Z"
+      "scraped_at": "2026-12-17T22:14:31.223483Z"
     },
     {
       "id": "hannibal_rising",
@@ -1836,6 +1868,12 @@
           "name": "Kevin McKidd",
           "character": "",
           "image": "https://resizing.flixster.com/I1JimQPs3wqEm0UtsxFXyeKHDUU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/68925_v9_bd.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Martin Hub",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1850,17 +1888,13 @@
           "url": "https://athome.fandango.com/content/browse/details/Hannibal-Rising/145343?cmp=rt_where_to_watch"
         },
         {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0GQ3HCGNN/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
           "name": "Peacock",
           "url": "https://www.peacocktv.com/watch/playback/vod/GMO_00000000281347_01/1e60dccf-ed36-3c72-a8e3-bcccf36b87e9?cmp=rt_where_to_watch&cid=2401evgnbcrownedi11546&utm_campaign=2401evg&utm_source=rt_rt_st-sv&utm_medium=own_edi_awa_bttn&utm_term=rtsitevisitors&utm_content=wheretowatch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:32.208178Z"
+      "scraped_at": "2026-12-17T22:14:39.537101Z"
     },
     {
       "id": "heart_of_the_beast",
@@ -1883,7 +1917,7 @@
       "rating": 6.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 187,
+      "tomatometer_count": 189,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -1981,7 +2015,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T07:02:09.704091Z"
+      "scraped_at": "2026-12-17T22:17:17.539153Z"
     },
     {
       "id": "heartland_2026",
@@ -1999,10 +2033,10 @@
       "release_date": null,
       "runtime_minutes": 112,
       "certificate": null,
-      "rating": 5.1,
+      "rating": 5.2,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 34,
+      "tomatometer_count": 40,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2096,6 +2130,12 @@
           "name": "Paul Sparks",
           "character": "",
           "image": "https://resizing.flixster.com/3nIq6Wlnc8xGZFoeFgc8J-AFct8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/90475_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jennifer Nettles",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2112,7 +2152,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T07:02:18.664207Z"
+      "scraped_at": "2026-12-17T22:17:25.450087Z"
     },
     {
       "id": "high_forces",

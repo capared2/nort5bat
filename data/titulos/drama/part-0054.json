@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 54,
   "count": 60,
-  "updated_at": "2026-12-17T13:18:39.717824Z",
+  "updated_at": "2026-12-17T22:15:39.607228Z",
   "titles": [
     {
       "id": "1095795-fire",
@@ -2817,6 +2817,12 @@
           "name": "Hazuki Kikuchi",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Tsugumi Kugai",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2825,10 +2831,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Happy-Hour/5369048?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:55.212729Z"
+      "scraped_at": "2026-12-17T22:15:03.336361Z"
     },
     {
       "id": "iron_island",

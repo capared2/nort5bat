@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 20,
   "count": 60,
-  "updated_at": "2026-12-17T13:20:45.056697Z",
+  "updated_at": "2026-12-17T22:17:41.088473Z",
   "titles": [
     {
       "id": "10008706-house",
@@ -2933,7 +2933,7 @@
       "release_date": null,
       "runtime_minutes": 88,
       "certificate": "R",
-      "rating": 4.2,
+      "rating": 4.1,
       "votes": null,
       "tomatometer": null,
       "tomatometer_count": 143,
@@ -3024,6 +3024,12 @@
           "name": "Thomas Mann",
           "character": "",
           "image": "https://resizing.flixster.com/II867PUvN8YCM0JVHC0ncrvhSJA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/482392_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Derek Mears",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3044,7 +3050,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:36.269129Z"
+      "scraped_at": "2026-12-17T22:14:43.506285Z"
     },
     {
       "id": "happy_death_day",
@@ -3160,6 +3166,12 @@
           "name": "Charles Aitken",
           "character": "",
           "image": "https://resizing.flixster.com/bhHU7MpdcV63_eNzru_MZAG6XWk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/522208_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Jason Bayle",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3180,7 +3192,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:48.243351Z"
+      "scraped_at": "2026-12-17T22:14:55.548162Z"
     },
     {
       "id": "head_like_a_hole",
@@ -3208,7 +3220,16 @@
       "plot": "In financial dire straits, a man accepts a strange, high-paying job where he must take up residence in a home and measure a hole in the wall of the basement to determine whether it's growing in size.",
       "tagline": "",
       "poster": null,
-      "images": [],
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/B5sPNlCs7CCERpd4ra9nY09DvfE=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28981859_i_h10_aa.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/rIYgLUzqk-l7N6TwRoPBjTRE5cQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28981859_i_h10_aa.jpg",
+          "caption": "Head Like a Hole (2024)"
+        }
+      ],
       "trailer": null,
       "directors": [
         {
@@ -3247,6 +3268,12 @@
           "name": "James Llewellyn Evans",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Mitchell Brhelle",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3257,13 +3284,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HKD3C4MF/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/head-like-a-hole/umc.cmc.6e5fjj183fzinz90svtizlgla?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T07:01:48.074826Z"
+      "scraped_at": "2026-12-17T22:16:55.645826Z"
     },
     {
       "id": "hills_have_eyes_the_pt_2",

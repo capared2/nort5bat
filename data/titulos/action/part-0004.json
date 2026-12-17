@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-17T13:18:40.581703Z",
+  "updated_at": "2026-12-17T22:17:41.137206Z",
   "titles": [
     {
       "id": "1003060-breakout",
@@ -3020,6 +3020,12 @@
           "name": "Guy Flanagan",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Ivan Kaye",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3036,7 +3042,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:05.089547Z"
+      "scraped_at": "2026-12-17T22:14:12.521134Z"
     },
     {
       "id": "hazard_dubbed",
@@ -3064,7 +3070,16 @@
       "plot": "Noah really loves his girlfriend, his daughter, and his car, but when he accepts a dangerous driving job, he risks losing it all.",
       "tagline": "",
       "poster": null,
-      "images": [],
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/gSoGgiCx12DrPLkxAhvBjM3XLbE=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28086404_i_h10_aa.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/nY7Q4h33qoVOotwJTiPG7QHqkw0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28086404_i_h10_aa.jpg",
+          "caption": "Hazard (Dubbed) (2024)"
+        }
+      ],
       "trailer": null,
       "directors": [
         {
@@ -3102,7 +3117,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T07:01:30.005051Z"
+      "scraped_at": "2026-12-17T22:16:37.869899Z"
     },
     {
       "id": "hindustani_2",

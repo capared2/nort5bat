@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 37,
   "count": 60,
-  "updated_at": "2026-12-17T13:22:46.121289Z",
+  "updated_at": "2026-12-17T22:15:39.634157Z",
   "titles": [
     {
       "id": "1016760-prisoner",
@@ -2705,6 +2705,12 @@
           "name": "John Savage",
           "character": "",
           "image": "https://resizing.flixster.com/74Z_2y4wdp0EkasLrzGhtdf4--o=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/33391_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Campbell Scott",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2715,13 +2721,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HLD1ZYY4/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/handsome-harry/umc.cmc.2oh52cgdgq775mlqces1c24mw?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T06:59:14.624586Z"
+      "scraped_at": "2026-12-17T22:14:21.424565Z"
     },
     {
       "id": "la-lengua-de-las-mariposas-butterfly-butterfly-tongues",
