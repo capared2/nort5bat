@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-17T22:15:38.750579Z",
+  "updated_at": "2026-12-18T05:33:30.078104Z",
   "titles": [
     {
       "id": "10008748-saawariya",
@@ -3046,6 +3046,12 @@
           "name": "Pradeep Nagar",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Durgesh Kumar",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3054,10 +3060,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HS37Z813/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T19:45:48.778424Z"
+      "scraped_at": "2026-12-18T05:32:03.477384Z"
     },
     {
       "id": "im_in_love_with_a_church_girl",

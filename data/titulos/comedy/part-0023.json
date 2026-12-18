@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-17T22:15:39.332206Z",
+  "updated_at": "2026-12-18T05:37:31.244545Z",
   "titles": [
     {
       "id": "10008678-wild_child",
@@ -3155,10 +3155,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DH883WS2/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T19:50:13.982115Z"
+      "scraped_at": "2026-12-18T05:36:26.729092Z"
     },
     {
       "id": "how_to_make_millions_before_grandma_dies",
@@ -3273,6 +3278,12 @@
           "name": "Pongsatorn Jongwilas",
           "character": "",
           "image": "https://resizing.flixster.com/DAxQfzD5H3uvElBkPTeUEV9VgFc=/120x150/v2/https://resizing.flixster.com/s6PgsZctR-MbHki9ixS5h4OqAM4=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvN2I5ZjJhOWQtMzI3OS00Y2VlLTgwZjEtYTM3YjhjMGI4ZGYxLmpwZw=="
+        },
+        {
+          "id": "undefined",
+          "name": "Tontawan Tantivejakul",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3293,7 +3304,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T19:50:38.728501Z"
+      "scraped_at": "2026-12-18T05:36:50.433041Z"
     },
     {
       "id": "if_that_mockingbird_dont_sing",

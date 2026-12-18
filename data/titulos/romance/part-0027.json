@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 27,
   "count": 37,
-  "updated_at": "2026-12-17T22:13:38.175993Z",
+  "updated_at": "2026-12-18T05:31:29.571947Z",
   "titles": [
     {
       "id": "1040325-friends",
@@ -1569,6 +1569,12 @@
           "name": "Jennica Garcia",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Ruby Rodriguez",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1585,7 +1591,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T07:03:27.075753Z"
+      "scraped_at": "2026-12-18T05:30:02.866866Z"
     },
     {
       "id": "hershey",
@@ -1595,19 +1601,20 @@
       "title": "Hershey",
       "original_title": "Hershey",
       "genres": [
-        "Drama",
+        "Biography",
         "History",
+        "Drama",
         "Romance"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 108,
       "certificate": "PG",
-      "rating": null,
+      "rating": 4.5,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": 28,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1665,19 +1672,25 @@
           "image": "https://resizing.flixster.com/ks4yju38sr-X-pYFskfNC2MmebU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0035XJD2.jpg"
         },
         {
-          "id": "francesca_faridany",
-          "name": "Francesca Faridany",
+          "id": "richard_kind",
+          "name": "Richard Kind",
           "character": "",
-          "image": "https://resizing.flixster.com/I1QHGHrRSEDDVctgANFv3yQ4vAU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/158304_v9_bb.jpg"
+          "image": "https://resizing.flixster.com/wPGltn38NfNCcy-S7GK3VIxBotE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003C8W74.jpg"
         },
         {
-          "id": "dina_waters",
-          "name": "Dina Spybey-Waters",
+          "id": "alan_ruck",
+          "name": "Alan Ruck",
           "character": "",
-          "image": "https://resizing.flixster.com/6QaeLsANsW5kQcmrPhF0W6WE0MA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75457_v9_ba.jpg"
+          "image": "https://resizing.flixster.com/a9iZpuHE5FZV-AfOZF0XMSemNOE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/2899_v9_bc.jpg"
         },
         {
-          "id": "michael_moreland_milligan",
+          "id": "david_costabile",
+          "name": "David Costabile",
+          "character": "",
+          "image": "https://resizing.flixster.com/JU8gmHVMtFvnt2H9NX1NhW5UmsI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/353682_v9_bc.jpg"
+        },
+        {
+          "id": "undefined",
           "name": "Michael Moreland Milligan",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
@@ -1689,10 +1702,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Hershey/5381787?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T07:04:25.100987Z"
+      "scraped_at": "2026-12-18T05:31:00.127046Z"
     },
     {
       "id": "in_a_holidaze",

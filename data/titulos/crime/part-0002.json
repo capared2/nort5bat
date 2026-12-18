@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 2,
   "count": 60,
-  "updated_at": "2026-12-15T14:06:01.359754Z",
+  "updated_at": "2026-12-18T05:37:54.262476Z",
   "titles": [
     {
       "id": "1083481-negotiator",
@@ -2451,6 +2451,12 @@
           "name": "Jay Hindle",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Trevor Carroll",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2461,13 +2467,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Hunting-Matthew-Nichols/5489532?cmp=rt_where_to_watch"
+        },
+        {
           "name": "AMC+",
           "url": "https://www.amcplus.com/movies/hunting-matthew-nichols--1075989?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T19:51:33.791577Z"
+      "scraped_at": "2026-12-18T05:37:47.285727Z"
     },
     {
       "id": "hustle_and_flow",
