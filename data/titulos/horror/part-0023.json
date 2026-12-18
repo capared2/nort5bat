@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-18T05:35:30.526886Z",
+  "updated_at": "2026-12-18T13:01:20.241232Z",
   "titles": [
     {
       "id": "1001428-awakening",
@@ -2622,10 +2622,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DC97BTTW/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:47:39.510490Z"
+      "scraped_at": "2026-12-18T12:57:29.876610Z"
     },
     {
       "id": "infrared",
@@ -2737,6 +2742,18 @@
           "name": "Lori Richardson",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Ariel Ryan",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Randy Nundlall Jr.",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2753,7 +2770,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:50:24.125888Z"
+      "scraped_at": "2026-12-18T13:00:11.772169Z"
     },
     {
       "id": "island_of_the_dolls_2",

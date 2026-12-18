@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 12,
   "count": 60,
-  "updated_at": "2026-12-18T05:37:30.777364Z",
+  "updated_at": "2026-12-18T13:01:40.560552Z",
   "titles": [
     {
       "id": "1046076-home_of_our_own",
@@ -2726,10 +2726,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CVY5VYHB/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-22T19:52:10.000904Z"
+      "scraped_at": "2026-12-18T12:53:50.977706Z"
     },
     {
       "id": "intimate_strangers_2003",
@@ -2837,6 +2842,12 @@
           "name": "Gilbert Melki",
           "character": "",
           "image": "https://resizing.flixster.com/xURd_Xpq-Be-OGpILhuErIJWfCw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/168883_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Laurent Gamelon",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2853,7 +2864,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:51:38.140226Z"
+      "scraped_at": "2026-12-18T13:01:26.421181Z"
     },
     {
       "id": "jungleland",

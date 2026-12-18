@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 24,
   "count": 6,
-  "updated_at": "2026-12-17T06:06:35.662761Z",
+  "updated_at": "2026-12-18T12:55:17.453401Z",
   "titles": [
     {
       "id": "a_cop",
@@ -300,11 +300,11 @@
         "Mystery & Thriller",
         "Biography"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 96,
-      "certificate": "In Theaters Jan 8, 2027",
+      "certificate": "In Theaters Jan 8",
       "rating": null,
       "votes": null,
       "tomatometer": null,
@@ -322,6 +322,10 @@
           "caption": ""
         },
         {
+          "url": "https://resizing.flixster.com/7M6CeG0Qx2_ahl6GVaAjTgrSYOg=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/861/327/thumb_2DC2FAF7-35CD-4387-BA09-D2FD964194E2.jpg",
+          "caption": ""
+        },
+        {
           "url": "https://resizing.flixster.com/THZ9iScjspsGiNELxIk_1pPwWNY=/fit-in/705x460/v2/https://resizing.flixster.com/kLAMdji93rJCz2lcVtkKO89uG7Y=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE5NDJhYzM0LWQ4NmEtNDYzZS1iNDY2LWVhZGNkNzExMjA0Ni5qcGc=",
           "caption": ""
         },
@@ -330,7 +334,13 @@
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "zzQVtUFEDnK_",
+        "title": "Hurricanna: Exclusive Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/861/327/thumb_2DC2FAF7-35CD-4387-BA09-D2FD964194E2.jpg",
+        "seconds": 60,
+        "src": "https://link.theplatform.com/s/NGweTC/media/zzQVtUFEDnK_?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "francesca_gregorini",
@@ -385,7 +395,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-16T21:16:49.735008Z"
+      "scraped_at": "2026-12-18T12:53:19.202810Z"
     },
     {
       "id": "le_cercle_rouge",

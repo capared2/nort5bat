@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 47,
   "count": 60,
-  "updated_at": "2026-12-18T05:35:30.162794Z",
+  "updated_at": "2026-12-18T12:59:19.878498Z",
   "titles": [
     {
       "id": "10008667-black_irish",
@@ -3344,7 +3344,44 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "marina_de_van",
+          "name": "Marina de Van",
+          "character": "",
+          "image": "https://resizing.flixster.com/J9pJm-1i07TllqrnnZ_7HnE7lDE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/164010_v9_bb.jpg"
+        },
+        {
+          "id": "laurent_lucas",
+          "name": "Laurent Lucas",
+          "character": "",
+          "image": "https://resizing.flixster.com/UdEyHdsXFgMnzv7SBHd44xVcM1A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/185277_v9_bb.jpg"
+        },
+        {
+          "id": "lea_drucker",
+          "name": "Léa Drucker",
+          "character": "",
+          "image": "https://resizing.flixster.com/wltl35h03x0YgW9a50jVDV7eA6I=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/242013_v9_bd.jpg"
+        },
+        {
+          "id": "thibault_de_montalembert",
+          "name": "Thibault de Montalembert",
+          "character": "",
+          "image": "https://resizing.flixster.com/L7OARagjpBqT0Ae6hcg-zM814h4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/74887_v9_ba.jpg"
+        },
+        {
+          "id": "dominique_reymond",
+          "name": "Dominique Reymond",
+          "character": "",
+          "image": "https://resizing.flixster.com/8YI355bZ83chYKczIP92FxE0-6U=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/150705_v9_aa.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Bernard Alane",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -3355,15 +3392,11 @@
         {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0F32N6XVR/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "AMC+",
-          "url": "https://www.amcplus.com/movies/in-my-skin--1072519?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:47:49.315513Z"
+      "scraped_at": "2026-12-18T12:57:39.978360Z"
     },
     {
       "id": "jerichow",

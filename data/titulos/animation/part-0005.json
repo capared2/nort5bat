@@ -2,7 +2,7 @@
   "genre": "animation",
   "part": 5,
   "count": 29,
-  "updated_at": "2026-12-18T05:35:30.587002Z",
+  "updated_at": "2026-12-18T12:59:20.351694Z",
   "titles": [
     {
       "id": "a_cat_in_paris",
@@ -1056,16 +1056,16 @@
         "Animation",
         "Romance"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 91,
       "certificate": "PG-13",
-      "rating": 6.7,
+      "rating": 6.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 23,
-      "tomatometer_certified": false,
+      "tomatometer_count": 64,
+      "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1078,7 +1078,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/G73IhoDcGpT2SS7KbgCsRLVnhy8=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/35/531/thumb_7A689CA7-537C-4762-8FBD-65AA062D0E8E.jpg",
+          "url": "https://resizing.flixster.com/LVNfKAhC9z3QiQVRW55wGB6qXAo=/620x336/v2/https://resizing.flixster.com/8GAdswdRGoJPTPLXwePQVU10OBA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzk1ZmQ1OTEwLTliZjYtNGFiOC05YTdiLTJiNzJjMmVhMzUxZC5wbmc=",
           "caption": ""
         },
         {
@@ -1115,11 +1115,11 @@
         }
       ],
       "trailer": {
-        "id": "CIztJccfEzfx",
+        "id": "KcqRolqhDwLS",
         "title": "In Waves: Trailer 1",
-        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/35/531/thumb_7A689CA7-537C-4762-8FBD-65AA062D0E8E.jpg",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/64/455/thumb_7A689CA7-537C-4762-8FBD-65AA062D0E8E.jpg",
         "seconds": 109,
-        "src": "https://link.theplatform.com/s/NGweTC/media/CIztJccfEzfx?formats=M3U+none"
+        "src": "https://link.theplatform.com/s/NGweTC/media/KcqRolqhDwLS?formats=M3U+none"
       },
       "directors": [
         {
@@ -1135,10 +1135,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/82946622?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:49:29.484866Z"
+      "scraped_at": "2026-12-18T12:59:18.057990Z"
     },
     {
       "id": "justice_league_crisis_on_infinite_earths_part_one",

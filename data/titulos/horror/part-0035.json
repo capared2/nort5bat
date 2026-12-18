@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 35,
   "count": 59,
-  "updated_at": "2026-12-18T05:37:31.119103Z",
+  "updated_at": "2026-12-18T13:01:20.289412Z",
   "titles": [
     {
       "id": "1002448-birds",
@@ -4354,6 +4354,12 @@
           "name": "Cathryn Harrison",
           "character": "",
           "image": "https://resizing.flixster.com/rII3O5wk_OV1TZtDKAGc-XK8LQI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/164947_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "John Morley",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4362,10 +4368,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HM3QW21M/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:47:22.470035Z"
+      "scraped_at": "2026-12-18T12:57:12.105639Z"
     },
     {
       "id": "infirmary",
@@ -4386,7 +4397,7 @@
       "rating": 5.8,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 20,
+      "tomatometer_count": 21,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -4464,15 +4475,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Infirmary/5377430?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "AMC+",
-          "url": "https://www.amcplus.com/movies/infirmary--1075800?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:50:19.173430Z"
+      "scraped_at": "2026-12-18T13:00:06.864648Z"
     },
     {
       "id": "ken_russells_the_devils",

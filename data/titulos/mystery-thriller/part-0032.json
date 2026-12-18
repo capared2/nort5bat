@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-18T05:37:54.011985Z",
+  "updated_at": "2026-12-18T13:01:20.540027Z",
   "titles": [
     {
       "id": "014dffa4-331e-3390-bde9-ef4ed16ecde8",
@@ -2532,6 +2532,12 @@
           "name": "Fisher Stevens",
           "character": "",
           "image": "https://resizing.flixster.com/NHXrAcXDmm7VpsLdJKtJQfkDj3g=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1704_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Rosamund Pike",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2552,7 +2558,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:48:53.412340Z"
+      "scraped_at": "2026-12-18T12:58:46.283734Z"
     },
     {
       "id": "in_the_mouth",
@@ -2565,7 +2571,7 @@
         "Comedy",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 83,
@@ -2573,7 +2579,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 2,
+      "tomatometer_count": 6,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2643,6 +2649,12 @@
           "name": "Earl Fechter",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Edward Green",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2651,10 +2663,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/In-the-Mouth/5434224?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-23T07:49:03.379187Z"
+      "scraped_at": "2026-12-18T12:58:55.811361Z"
     },
     {
       "id": "ink_2026",
@@ -2668,7 +2685,7 @@
         "Biography",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 116,
@@ -2676,7 +2693,7 @@
       "rating": 6.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 68,
+      "tomatometer_count": 120,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -2770,6 +2787,12 @@
           "name": "Brian Gleeson",
           "character": "",
           "image": "https://resizing.flixster.com/rXkNHRn1dmWs-I8IGdweqAajsIA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/614815_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Lucy Russell",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2781,7 +2804,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:25:46.334391Z"
+      "scraped_at": "2026-12-18T13:00:21.571646Z"
     },
     {
       "id": "kahaani",
