@@ -1,8 +1,8 @@
 {
   "genre": "sci-fi",
   "part": 15,
-  "count": 2,
-  "updated_at": "2026-12-17T06:02:11.640641Z",
+  "count": 3,
+  "updated_at": "2026-12-18T22:12:25.285050Z",
   "titles": [
     {
       "id": "allen",
@@ -129,6 +129,82 @@
       "similar": [],
       "source": "rottentomatoes.com",
       "scraped_at": "2026-12-10T03:18:49.984485Z"
+    },
+    {
+      "id": "dear_astronaut",
+      "url": "https://www.rottentomatoes.com/m/dear_astronaut",
+      "category": "sci-fi",
+      "type": "movie",
+      "title": "Dear Astronaut",
+      "original_title": "Dear Astronaut",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "year": null,
+      "end_year": null,
+      "release_date": null,
+      "runtime_minutes": null,
+      "certificate": null,
+      "rating": null,
+      "votes": null,
+      "tomatometer": null,
+      "tomatometer_count": 0,
+      "tomatometer_certified": false,
+      "audience_score": null,
+      "audience_count": null,
+      "metascore": null,
+      "plot": "",
+      "tagline": "",
+      "poster": "https://resizing.flixster.com/TDLGz2ro4apsvJA_JxJNIVlLStE=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34737356_p_v8_aa.jpg",
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/TDLGz2ro4apsvJA_JxJNIVlLStE=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34737356_p_v8_aa.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/CtmTqhE1i9bhbx548Cp8pbRdcfQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34737356_p_v8_aa.jpg",
+          "caption": "Dear Astronaut (2026)"
+        }
+      ],
+      "trailer": null,
+      "directors": [
+        {
+          "id": "karthik_bhagyaraja",
+          "name": "Karthik Bhagyaraja"
+        }
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "id": "sowmith_poladi",
+          "name": "Sowmith Poladi",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "shreyasi_sen",
+          "name": "Shreyasi Sen",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "geetha_bhascker",
+          "name": "Geetha Bhascker",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
+      "keywords": [],
+      "countries": [],
+      "languages": [],
+      "companies": [],
+      "budget": null,
+      "gross_worldwide": null,
+      "streaming": [],
+      "similar": [],
+      "source": "rottentomatoes.com",
+      "scraped_at": "2026-12-18T22:12:24.894548Z"
     },
     {
       "id": "fing",
