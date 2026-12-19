@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 24,
   "count": 60,
-  "updated_at": "2026-12-18T22:06:01.540581Z",
+  "updated_at": "2026-12-19T05:25:42.895196Z",
   "titles": [
     {
       "id": "0878835",
@@ -3938,6 +3938,12 @@
           "name": "James Coburn",
           "character": "",
           "image": "https://resizing.flixster.com/y9cOLNXxpc4C2NnhKRoSPqaUdSo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/29022_v9_ba.jpg"
+        },
+        {
+          "id": "deborah_kara_unger",
+          "name": "Deborah Kara Unger",
+          "character": "",
+          "image": "https://resizing.flixster.com/a7z37A8yZT8vEbM8jxa_fWDmNxA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/16093_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -3946,10 +3952,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GM8F1BFW/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T00:05:25.995736Z"
+      "scraped_at": "2026-12-19T05:21:03.983581Z"
     },
     {
       "id": "kolya",
@@ -4042,6 +4053,12 @@
           "name": "Stella Zazvorkova",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "ladislav_smoljak",
+          "name": "Ladislav Smoljak",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4062,7 +4079,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:01:07.810099Z"
+      "scraped_at": "2026-12-19T05:23:56.963150Z"
     },
     {
       "id": "krystal",
@@ -4177,6 +4194,12 @@
           "name": "Grant Gustin",
           "character": "",
           "image": "https://resizing.flixster.com/eyfOlFSn93SpM90M3AGyqyhEwmM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/646895_v9_bc.jpg"
+        },
+        {
+          "id": "william_h_macy",
+          "name": "William H. Macy",
+          "character": "",
+          "image": "https://resizing.flixster.com/ERpyRjdnYYcP_0AK347bqKTXsug=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/66104_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -4197,7 +4220,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:01:28.797466Z"
+      "scraped_at": "2026-12-19T05:24:18.202647Z"
     },
     {
       "id": "men_dont_leave",

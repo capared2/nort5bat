@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 22,
   "count": 60,
-  "updated_at": "2026-12-18T22:10:02.879444Z",
+  "updated_at": "2026-12-19T05:25:42.871202Z",
   "titles": [
     {
       "id": "10007947-ten",
@@ -4179,6 +4179,12 @@
           "name": "Regina Hall",
           "character": "",
           "image": "https://resizing.flixster.com/lOmFuSfXw0p7EpGKKnq3-aItW74=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/167728_v9_bc.jpg"
+        },
+        {
+          "id": "loretta_devine",
+          "name": "Loretta Devine",
+          "character": "",
+          "image": "https://resizing.flixster.com/q7dRURF4OHBAnb04ubXTRxlpwE0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00348Q7M.jpg"
         }
       ],
       "keywords": [],
@@ -4189,13 +4195,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0FSQDFTXW/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/kings-ransom/umc.cmc.4mgqqm4yx04c0q2fueyhy59sq?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:00:02.796404Z"
+      "scraped_at": "2026-12-19T05:22:51.315716Z"
     },
     {
       "id": "krippendorfs_tribe",
@@ -4291,6 +4301,12 @@
           "name": "Carl Michael Lindner",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "stephen-root",
+          "name": "Stephen Root",
+          "character": "",
+          "image": "https://resizing.flixster.com/eFTxDaoCBTgxXrCxah1itS8hGBI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/60230_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -4307,7 +4323,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:01:21.908013Z"
+      "scraped_at": "2026-12-19T05:24:11.072448Z"
     },
     {
       "id": "ladron_que_roba_a_ladron_2007",
@@ -4417,6 +4433,12 @@
           "name": "Ivonne Montero",
           "character": "",
           "image": "https://resizing.flixster.com/XQFoQJKW-9TAAZ_JP7apFlvsNAQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0028WKNT.jpg"
+        },
+        {
+          "id": "saul_lisazo",
+          "name": "Saúl Lisazo",
+          "character": "",
+          "image": "https://resizing.flixster.com/of_XuLjGzWP3BfY1lYZ4L0NkEvo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/391899_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4427,17 +4449,13 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0FTFF55DW/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "Apple TV",
-          "url": "https://tv.apple.com/us/movie/ladron-que-roba-a-ladron/umc.cmc.60tcznc9cso33v8ospjq0p3my?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Ladron-Que-Roba-a-Ladron-To-Rob-a-Thief/130416?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:02:47.894243Z"
+      "scraped_at": "2026-12-19T05:25:38.033409Z"
     },
     {
       "id": "love_guru",

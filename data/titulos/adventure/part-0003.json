@@ -2,7 +2,7 @@
   "genre": "adventure",
   "part": 3,
   "count": 31,
-  "updated_at": "2026-12-18T12:57:19.314046Z",
+  "updated_at": "2026-12-19T05:27:44.310602Z",
   "titles": [
     {
       "id": "1017238-razors_edge",
@@ -1123,6 +1123,12 @@
           "name": "Luca Bercovici",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "patricia_charbonneau",
+          "name": "Patricia Charbonneau",
+          "character": "",
+          "image": "https://resizing.flixster.com/rPp4rsMKVaidfsxoURITdXLY85s=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151865_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1139,7 +1145,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T00:04:08.547194Z"
+      "scraped_at": "2026-12-19T05:19:45.365994Z"
     },
     {
       "id": "kim",
@@ -1228,6 +1234,12 @@
           "name": "Thomas Gomez",
           "character": "",
           "image": "https://resizing.flixster.com/cEBGgrq_SXyHQMu30KNLcW8Jw3g=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/174188_v9_ba.jpg"
+        },
+        {
+          "id": "cecil_kellaway",
+          "name": "Cecil Kellaway",
+          "character": "",
+          "image": "https://resizing.flixster.com/ag2K8W9vcwUrBjEKmBrn8Zt3qzY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/11187_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1244,7 +1256,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T09:59:28.693638Z"
+      "scraped_at": "2026-12-19T05:22:16.220018Z"
     },
     {
       "id": "lassiter",
@@ -1332,6 +1344,12 @@
           "name": "Joe Regalbuto",
           "character": "",
           "image": "https://resizing.flixster.com/XU10p8y-2gvNMmmJ_MoANHpD4HM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1445_v9_ba.jpg"
+        },
+        {
+          "id": "ed_lauter",
+          "name": "Ed Lauter",
+          "character": "",
+          "image": "https://resizing.flixster.com/caeOAK1pFu4dgYGqNXQHqpttk6M=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72515_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1340,10 +1358,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0B3XH49HL/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:04:04.712550Z"
+      "scraped_at": "2026-12-19T05:26:56.103957Z"
     },
     {
       "id": "midnight_crossing",

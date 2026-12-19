@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 27,
   "count": 37,
-  "updated_at": "2026-12-18T12:59:19.616129Z",
+  "updated_at": "2026-12-19T05:25:42.182128Z",
   "titles": [
     {
       "id": "1040325-friends",
@@ -1967,7 +1967,7 @@
       "rating": 8.3,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 172,
+      "tomatometer_count": 216,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -2005,16 +2005,16 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/W2zliUXSIYP4OoSTbGCMtmNsw1U=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32963327_i_h9_ab.jpg",
-          "caption": "The Black Ball (2026)"
+          "url": "https://resizing.flixster.com/8qYwP7RSvN19SdP4iMe-oHSPHnk=/fit-in/705x460/v2/https://resizing.flixster.com/wHzqNn2gDxpXa5kwn9VssaFelQ8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzczNmI2OGE2LTUyOWEtNDc1Yy1hYzg0LTNkNmIyOWJmMWIzYy5qcGc=",
+          "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/QSZUY0PPFM-jwHQfHjvDTHT7K4c=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32963327_i_v9_ab.jpg",
-          "caption": "The Black Ball (2026)"
+          "url": "https://resizing.flixster.com/d0wd4NuCnJeLImeZe6_PT9Uiyw8=/fit-in/705x460/v2/https://resizing.flixster.com/NBZgz7fjvOaTrJzr7t3MtMibO0U=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzAxMDk1NWY4LTBiYjYtNDA2Yy04ZWU5LTU5MWYzMjZjZGU1OS5qcGc=",
+          "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/mIdiQw_TRIeHXrt69Z88dc_iF_M=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p32963327_i_v11_ab.jpg",
-          "caption": "The Black Ball (2026)"
+          "url": "https://resizing.flixster.com/NPvjb-RowcX64faiJjqyQaHWWO4=/fit-in/705x460/v2/https://resizing.flixster.com/kWhipGcaT6pJSbwSvMtZyrXCc4o=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzk4OTA3YjRkLWIyYWMtNGYyNC04MDBhLWFhY2ZiMjBjMzFjNi5qcGc=",
+          "caption": ""
         }
       ],
       "trailer": {
@@ -2059,6 +2059,18 @@
           "name": "Glenn Close",
           "character": "",
           "image": "https://resizing.flixster.com/A-ZqXYk0nogufeGFI_sTOvSeGug=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/337_v9_bc.jpg"
+        },
+        {
+          "id": "carlos_gonzalez_11",
+          "name": "Carlos González",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "milo_quifes",
+          "name": "Milo Quifes",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2067,10 +2079,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/82964412?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:01:57.568184Z"
+      "scraped_at": "2026-12-19T05:24:47.596549Z"
     },
     {
       "id": "lax_holiday_in_new_york",

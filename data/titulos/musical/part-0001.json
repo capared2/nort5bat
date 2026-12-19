@@ -2,7 +2,7 @@
   "genre": "musical",
   "part": 1,
   "count": 59,
-  "updated_at": "2026-12-18T22:12:04.379700Z",
+  "updated_at": "2026-12-19T05:25:43.319065Z",
   "titles": [
     {
       "id": "1036999-shout",
@@ -3159,7 +3159,7 @@
       "rating": 8.7,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 472,
+      "tomatometer_count": 473,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -3253,6 +3253,12 @@
           "name": "J.K. Simmons",
           "character": "",
           "image": "https://resizing.flixster.com/G1XpYFIEfw4ByBqKNx15aW89jgg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72076_v9_bc.jpg"
+        },
+        {
+          "id": "finn-wittrock",
+          "name": "Finn Wittrock",
+          "character": "",
+          "image": "https://resizing.flixster.com/qxx4FLM34BJlOUgTteO_LKT_Awk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/276756_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -3265,11 +3271,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/La-La-Land/821932?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/80095365?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:02:12.583197Z"
+      "scraped_at": "2026-12-19T05:25:03.711965Z"
     },
     {
       "id": "mack_the_knife",

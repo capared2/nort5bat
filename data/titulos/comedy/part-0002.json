@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 2,
   "count": 60,
-  "updated_at": "2026-12-18T22:10:02.938199Z",
+  "updated_at": "2026-12-19T05:21:40.936860Z",
   "titles": [
     {
       "id": "1000581-alfie",
@@ -3493,6 +3493,12 @@
           "name": "Patton Oswalt",
           "character": "",
           "image": "https://resizing.flixster.com/ALOfx97oBN6kZ5kiiV9sj25M0CA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00337RD0.jpg"
+        },
+        {
+          "id": "ming_zhao",
+          "name": "Ming Zhao",
+          "character": "",
+          "image": "https://resizing.flixster.com/oK430a9HkG5qbaj1uGxUXiFsigc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/733820_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -3507,13 +3513,17 @@
           "url": "https://athome.fandango.com/content/browse/details/Keeping-Up-With-the-Joneses/803084?cmp=rt_where_to_watch"
         },
         {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/80082849?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B08HLM31Z1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T00:05:08.032675Z"
+      "scraped_at": "2026-12-19T05:20:45.464832Z"
     },
     {
       "id": "love_with_the_proper_stranger",
