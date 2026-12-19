@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-19T12:26:46.408454Z",
+  "updated_at": "2026-12-19T17:17:53.697263Z",
   "titles": [
     {
       "id": "1006250-dragnet",
@@ -4336,6 +4336,12 @@
           "name": "Lio Tipton",
           "character": "",
           "image": "https://resizing.flixster.com/gcfbk2cTySAGLmMsc59Q4dODLTY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/531679_v9_bc.jpg"
+        },
+        {
+          "id": "cam_gigandet",
+          "name": "Cam Gigandet",
+          "character": "",
+          "image": "https://resizing.flixster.com/ObIH4E-HoOPBqybZ72GOsqRRUeg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/317181_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4360,7 +4366,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T22:38:09.867437Z"
+      "scraped_at": "2026-12-19T17:13:28.393173Z"
     },
     {
       "id": "major_league_back_to_the_minors",
@@ -4448,6 +4454,12 @@
           "name": "Jensen Daggett",
           "character": "",
           "image": "https://resizing.flixster.com/G4po4frRWN8fQTXQBi1chr7IAAs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/86576_v9_ba.jpg"
+        },
+        {
+          "id": "eric_bruskotter",
+          "name": "Eric Bruskotter",
+          "character": "",
+          "image": "https://resizing.flixster.com/rIm_c777RzJt7PA1FeWx9DFBlpU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/150676_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4458,13 +4470,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/Major-League-Back-to-the-Minors/9337?cmp=rt_where_to_watch"
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GZD72HLC/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/major-league-back-to-the-minors/umc.cmc.52xbvtaps9fgytooqjau8d6zk?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:45:37.896000Z"
+      "scraped_at": "2026-12-19T17:17:33.927201Z"
     },
     {
       "id": "me_and_you_and_everyone_we_know",

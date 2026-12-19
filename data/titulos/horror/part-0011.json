@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-19T12:22:44.402946Z",
+  "updated_at": "2026-12-19T17:19:54.744309Z",
   "titles": [
     {
       "id": "10008606-eye",
@@ -4254,7 +4254,7 @@
       "rating": 5.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 65,
+      "tomatometer_count": 66,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -4342,6 +4342,12 @@
           "name": "Edwin Hodge",
           "character": "",
           "image": "https://resizing.flixster.com/JedVW9VP5zIwmbC0Z6BrWvBzHko=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003FH1PQ.jpg"
+        },
+        {
+          "id": "aaron-himelstein",
+          "name": "Aaron Himelstein",
+          "character": "",
+          "image": "https://resizing.flixster.com/d8QWdMQsF5luTz4CYbWL8aEDT3M=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/315650_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4354,15 +4360,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/All-the-Boys-Love-Mandy-Lane/456139?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0GYLKY6Q8/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:47:12.212341Z"
+      "scraped_at": "2026-12-19T17:19:07.864193Z"
     },
     {
       "id": "marrowbone",

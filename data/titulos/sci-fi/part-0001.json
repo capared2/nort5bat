@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-19T12:26:47.324088Z",
+  "updated_at": "2026-12-19T17:17:54.074172Z",
   "titles": [
     {
       "id": "1200731-robocop",
@@ -4477,6 +4477,12 @@
           "name": "Josh Helman",
           "character": "",
           "image": "https://resizing.flixster.com/Ow-fjNFpJ3KOWsXXjG198J5_rWk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/693613_v9_bb.jpg"
+        },
+        {
+          "id": "nathan_jones",
+          "name": "Nathan Jones",
+          "character": "",
+          "image": "https://resizing.flixster.com/dhxkFSlRoBGrLs-ph75SVo5qafI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/308491_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4489,11 +4495,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Mad-Max-Fury-Road/658400?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/80025919?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:44:05.852820Z"
+      "scraped_at": "2026-12-19T17:16:02.245159Z"
     },
     {
       "id": "matrix",

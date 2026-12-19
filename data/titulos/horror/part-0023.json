@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-19T12:22:44.389375Z",
+  "updated_at": "2026-12-19T17:19:54.726794Z",
   "titles": [
     {
       "id": "1001428-awakening",
@@ -3414,6 +3414,18 @@
           "name": "Bobby Cleveland",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "rianne_delahunt",
+          "name": "Rianne Delahunt",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "zamira_beckford",
+          "name": "Zamira Beckford",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3424,13 +3436,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HLSVCG5Q/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/lucid/umc.cmc.3fsycl13gkhqjr39nxlo38jvd?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:42:47.405408Z"
+      "scraped_at": "2026-12-19T17:14:43.093470Z"
     },
     {
       "id": "madres_2021",
@@ -3538,6 +3554,12 @@
           "name": "Elpidia Carrillo",
           "character": "",
           "image": "https://resizing.flixster.com/40rFI5Y9Fp6l3wFb0QN3VOOyEo4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/19400_v9_bg.jpg"
+        },
+        {
+          "id": "rene_mena",
+          "name": "René Mena",
+          "character": "",
+          "image": "https://resizing.flixster.com/fthZuusMo94tcB-gTzOBTxalM3k=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/808086_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -3554,7 +3576,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:44:46.896180Z"
+      "scraped_at": "2026-12-19T17:16:42.923996Z"
     },
     {
       "id": "mama_bear",
@@ -3658,7 +3680,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:46:10.725034Z"
+      "scraped_at": "2026-12-19T17:18:06.131417Z"
     },
     {
       "id": "migraine_2024",

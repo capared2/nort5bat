@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-12-18T22:12:26.905722Z",
+  "generated_at": "2026-12-19T17:20:18.958352Z",
   "total_titles": 21098,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3540,
+      "titles": 3539,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -243,14 +243,14 @@
         },
         {
           "file": "titulos/drama/part-0059.json",
-          "count": 59
+          "count": 58
         },
         {
           "file": "titulos/drama/part-0060.json",
           "count": 3
         }
       ],
-      "tagged": 9501
+      "tagged": 9500
     },
     {
       "genre": "comedy",
@@ -619,7 +619,7 @@
     {
       "genre": "documentary",
       "name": "Documentary",
-      "titles": 2628,
+      "titles": 2629,
       "files": [
         {
           "file": "titulos/documentary/part-0001.json",
@@ -795,7 +795,7 @@
         },
         {
           "file": "titulos/documentary/part-0044.json",
-          "count": 51
+          "count": 52
         }
       ],
       "tagged": 3598
