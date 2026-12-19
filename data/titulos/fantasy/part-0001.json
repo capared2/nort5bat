@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-19T17:13:51.342881Z",
+  "updated_at": "2026-12-19T21:26:29.651150Z",
   "titles": [
     {
       "id": "all_of_us_strangers",
@@ -4082,6 +4082,12 @@
           "name": "Morena Baccarin",
           "character": "",
           "image": "https://resizing.flixster.com/G0Q4_ok6ZmvY413cAFnACErqpb4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/249332_v9_bb.jpg"
+        },
+        {
+          "id": "johannes_johannesson",
+          "name": "Jóhannes Haukur Jóhannesson",
+          "character": "",
+          "image": "https://resizing.flixster.com/8RD9demuhiatyUcmgI4PztjycmU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/697508_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -4092,13 +4098,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Masters-of-the-Universe/5339943?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0GZJBMH7Y/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:49:43.850009Z"
+      "scraped_at": "2026-12-19T21:25:51.842682Z"
     },
     {
       "id": "mortal_kombat_2021",

@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 54,
   "count": 60,
-  "updated_at": "2026-12-19T17:19:54.624565Z",
+  "updated_at": "2026-12-19T21:30:30.623132Z",
   "titles": [
     {
       "id": "1095795-fire",
@@ -4067,6 +4067,12 @@
           "name": "Gisela Salcher",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "mika_sakurai",
+          "name": "Mika Sakurai",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4075,19 +4081,10 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0FXV6KVJN/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "Apple TV",
-          "url": "https://tv.apple.com/us/movie/michael/umc.cmc.697pj5nugnsl24i8izamxh88w?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
-        }
-      ],
+      "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:48:19.153376Z"
+      "scraped_at": "2026-12-19T21:29:33.306600Z"
     },
     {
       "id": "my_house_in_umbria",

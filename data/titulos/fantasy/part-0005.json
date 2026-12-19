@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-19T17:17:53.002109Z",
+  "updated_at": "2026-12-19T21:32:33.040448Z",
   "titles": [
     {
       "id": "1009518-hercules",
@@ -3412,6 +3412,12 @@
           "name": "Mare Winningham",
           "character": "",
           "image": "https://resizing.flixster.com/xDL86XGdJwrioxewjwnaK6JK5LI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0032GLTY.jpg"
+        },
+        {
+          "id": "sean_bean",
+          "name": "Sean Bean",
+          "character": "",
+          "image": "https://resizing.flixster.com/skKxew7ObM9s8Re541jegSoiRbs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002G28WT.jpg"
         }
       ],
       "keywords": [],
@@ -3424,11 +3430,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Mirror-Mirror/315116?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GWH71W7G/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:50:15.244783Z"
+      "scraped_at": "2026-12-19T21:31:34.479471Z"
     },
     {
       "id": "mummy_returns",

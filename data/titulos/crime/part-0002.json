@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 2,
   "count": 60,
-  "updated_at": "2026-12-19T17:19:54.360417Z",
+  "updated_at": "2026-12-19T21:32:32.824163Z",
   "titles": [
     {
       "id": "1083481-negotiator",
@@ -3301,6 +3301,12 @@
           "name": "Machine Gun Kelly",
           "character": "",
           "image": "https://resizing.flixster.com/UDoOgkYEqLT8SFwgeOFoduZ02oA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0024P4CX.jpg"
+        },
+        {
+          "id": "caitlin_carmichael",
+          "name": "Caitlin Carmichael",
+          "character": "",
+          "image": "https://resizing.flixster.com/BDNFFb7DlZBMeHDOOaAmqq7oPgc=/120x150/v2/https://resizing.flixster.com/6IgsTchk8Ql3uYK9r4TE-_JMW8I=/ems.ZW1zLXByZC1hc3NldHMvY2VsZWJyaXRpZXMvMmQwYjExMzItZjllYi00MjliLTkwZmUtOTkzZjNiODg4ZTU4LnBuZw=="
         }
       ],
       "keywords": [],
@@ -3313,11 +3319,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Midnight-in-the-Switchgrass/1771668?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0G4ZVYLSP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:48:43.141871Z"
+      "scraped_at": "2026-12-19T21:29:59.244672Z"
     },
     {
       "id": "mindcage",
@@ -3433,6 +3443,12 @@
           "name": "Jacob Grodnik",
           "character": "",
           "image": "https://resizing.flixster.com/awE1NyjkV8qSzlfvYqicsqzHi5U=/120x150/v2/https://resizing.flixster.com/IyHw6jU8urxlfyoy_MQta0wx2W4=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvZTllMDMxNGYtOGU5Yi00YjhlLWJkOGItZjBhNzQxYTM5ZDZhLmpwZw=="
+        },
+        {
+          "id": "aiden_turner",
+          "name": "Aiden Turner",
+          "character": "",
+          "image": "https://resizing.flixster.com/0MdqZpNwzPpcUjC1SJCi0ZHbDnU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/433478_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -3447,13 +3463,17 @@
           "url": "https://athome.fandango.com/content/browse/details/Mindcage/2032390?cmp=rt_where_to_watch"
         },
         {
+          "name": "Starz",
+          "url": "https://www.starz.com/us/en/play/71581?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Peacock",
           "url": "https://www.peacocktv.com/watch/playback/vod/GMO_00000001052346_01/70c80d3c-5c01-3732-b394-8ad932b24ce1?cmp=rt_where_to_watch&cid=2401evgnbcrownedi11546&utm_campaign=2401evg&utm_source=rt_rt_st-sv&utm_medium=own_edi_awa_bttn&utm_term=rtsitevisitors&utm_content=wheretowatch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:49:48.910113Z"
+      "scraped_at": "2026-12-19T21:31:05.294770Z"
     },
     {
       "id": "missing_from_fire_trail_road",
@@ -3551,7 +3571,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:50:48.335268Z"
+      "scraped_at": "2026-12-19T21:32:04.565291Z"
     },
     {
       "id": "motherless_brooklyn",

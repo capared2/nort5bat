@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 40,
   "count": 60,
-  "updated_at": "2026-12-19T17:17:53.733168Z",
+  "updated_at": "2026-12-19T21:30:31.327158Z",
   "titles": [
     {
       "id": "1059858-man_of_the_house",
@@ -3774,7 +3774,7 @@
       "genres": [
         "Comedy"
       ],
-      "year": null,
+      "year": 1996,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 103,
@@ -3782,21 +3782,25 @@
       "rating": 6.4,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 96,
+      "tomatometer_count": 191,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
       "plot": "A fleet of Martian spacecraft surrounds the world's major cities and all of humanity waits to see if the extraterrestrial visitors have, as they claim, \"come in peace.\" U.S. President James Dale (Jack Nicholson) receives assurance from science professor Donald Kessler (Pierce Brosnan) that the Martians' mission is a friendly one. But when a peaceful exchange ends in the total annihilation of the U.S. Congress, military men call for a full-scale nuclear retaliation.",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/V5SRJrDdQGfJMBubVtJgl-XjIf8=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18776_p_v8_ag.jpg",
+      "poster": "https://resizing.flixster.com/MnS51fp5O6qgEfWa-PhnwggXhaI=/300x450/v2/https://resizing.flixster.com/dBP1KMkkSc9y2SUmyy4CmoVfb2o=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJhYTZmYTc2LTUxYjMtNDQ2MS04YTc5LTczMWQwZmU1YTgyYi5qcGc=",
       "images": [
         {
-          "url": "https://resizing.flixster.com/V5SRJrDdQGfJMBubVtJgl-XjIf8=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18776_p_v8_ag.jpg",
+          "url": "https://resizing.flixster.com/MnS51fp5O6qgEfWa-PhnwggXhaI=/300x450/v2/https://resizing.flixster.com/dBP1KMkkSc9y2SUmyy4CmoVfb2o=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJhYTZmYTc2LTUxYjMtNDQ2MS04YTc5LTczMWQwZmU1YTgyYi5qcGc=",
           "caption": ""
         },
         {
           "url": "https://resizing.flixster.com/LF5QgcdntWYNtLCX1HZqBZOGssI=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18776_i_h10_aa.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/gyVY0ajqXmrua5_GFBpx_ZpwTMU=/fit-in/705x460/v2/https://resizing.flixster.com/dBP1KMkkSc9y2SUmyy4CmoVfb2o=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzJhYTZmYTc2LTUxYjMtNDQ2MS04YTc5LTczMWQwZmU1YTgyYi5qcGc=",
           "caption": ""
         },
         {
@@ -3813,10 +3817,6 @@
         },
         {
           "url": "https://resizing.flixster.com/OcvyBOwAJlCWzM_8HGfsi3Mex_g=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18776_i_h10_aa.jpg",
-          "caption": "Mars Attacks! (1996)"
-        },
-        {
-          "url": "https://resizing.flixster.com/fw-PdZi03HMsJeHV7LRSFiBXb0E=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p18776_p_v8_ag.jpg",
           "caption": "Mars Attacks! (1996)"
         }
       ],
@@ -3858,6 +3858,12 @@
           "name": "Danny DeVito",
           "character": "",
           "image": "https://resizing.flixster.com/NMR0yD5l-y9fiGZbm4vSjd-BheQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/426_v9_bc.jpg"
+        },
+        {
+          "id": "martin_short",
+          "name": "Martin Short",
+          "character": "",
+          "image": "https://resizing.flixster.com/Nbo9E-Jbo0BFClLYo04zkU0aPYo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1617_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -3866,10 +3872,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Mars-Attacks/9039?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "HBO Max",
+          "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T08:48:55.249814Z"
+      "scraped_at": "2026-12-19T21:25:06.811493Z"
     },
     {
       "id": "mighty_ducks",
@@ -3978,6 +3993,12 @@
           "name": "Josef Sommer",
           "character": "",
           "image": "https://resizing.flixster.com/5UPWbBbGxGHbRDIsybzCcG36Pe0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/34191_v9_ba.jpg"
+        },
+        {
+          "id": "josh_jackson",
+          "name": "Joshua Jackson",
+          "character": "",
+          "image": "https://resizing.flixster.com/KmqpS0ovBC8KCL8FEWr_As8s6Xc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00268SS5.jpg"
         }
       ],
       "keywords": [],
@@ -3998,7 +4019,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:48:56.888090Z"
+      "scraped_at": "2026-12-19T21:30:13.002979Z"
     },
     {
       "id": "mr_accident",
