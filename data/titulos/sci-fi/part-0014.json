@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-19T05:23:42.016865Z",
+  "updated_at": "2026-12-19T12:24:46.547417Z",
   "titles": [
     {
       "id": "1017991-runaway",
@@ -2872,6 +2872,12 @@
           "name": "Christiane Krüger",
           "character": "",
           "image": "https://resizing.flixster.com/6e55fZfjTJEVkHpzxYkv_SURD3s=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/221903_v9_ba.jpg"
+        },
+        {
+          "id": "maurice_lamy",
+          "name": "Maurice Lamy",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2888,7 +2894,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T10:05:51.200311Z"
+      "scraped_at": "2026-12-19T12:19:19.357320Z"
     },
     {
       "id": "life_tracker",
@@ -2996,6 +3002,12 @@
           "name": "Jay Gillespie",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "norma_maldonado",
+          "name": "Norma Maldonado",
+          "character": "",
+          "image": "https://resizing.flixster.com/hHMa69DnLIqVj_YnvbdeGdgm_Ls=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/394839_v9_ab.jpg"
         }
       ],
       "keywords": [],
@@ -3007,7 +3019,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T22:32:05.721285Z"
+      "scraped_at": "2026-12-19T12:22:38.221605Z"
     },
     {
       "id": "light_pillar",
@@ -3022,11 +3034,11 @@
         "Animation",
         "Sci-Fi"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 90,
-      "certificate": "In Theaters Jan 8, 2027",
+      "certificate": "In Theaters Jan 8",
       "rating": null,
       "votes": null,
       "tomatometer": null,
@@ -3044,7 +3056,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/74MXYPDkjgsdW1xb9wWlHLtg8G8=/620x336/v2/https://resizing.flixster.com/nxke-p5ikt_lIJj4CCb6W4d8OHo=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQ5MjQ0ODNkLWY2MmUtNGFhNy1hZDZjLTdlZGI3ZTYxYjM4YS5wbmc=",
+          "url": "https://resizing.flixster.com/iw0CsAuhRphwFd8y6x273X8a7-k=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/183/599/thumb_4CB4390B-B445-445D-87D4-9C5BB640BE58.jpg",
           "caption": ""
         },
         {
@@ -3076,7 +3088,13 @@
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "UKH4yjZ0h8rL",
+        "title": "Light Pillar: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/183/599/thumb_4CB4390B-B445-445D-87D4-9C5BB640BE58.jpg",
+        "seconds": 129,
+        "src": "https://link.theplatform.com/s/NGweTC/media/UKH4yjZ0h8rL?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "xu_zao_2",
@@ -3094,7 +3112,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T02:16:31.399203Z"
+      "scraped_at": "2026-12-19T12:22:56.032672Z"
     },
     {
       "id": "littermates",
@@ -3114,10 +3132,10 @@
       "release_date": null,
       "runtime_minutes": 87,
       "certificate": "Nov 2026",
-      "rating": 6.6,
+      "rating": 6.7,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 13,
+      "tomatometer_count": 15,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -3220,7 +3238,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T22:33:32.223815Z"
+      "scraped_at": "2026-12-19T12:24:05.885949Z"
     },
     {
       "id": "marjorie_prime",

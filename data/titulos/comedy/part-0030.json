@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 30,
   "count": 60,
-  "updated_at": "2026-12-18T12:57:18.988808Z",
+  "updated_at": "2026-12-19T12:22:45.320712Z",
   "titles": [
     {
       "id": "10005178-saint_ralph",
@@ -3507,7 +3507,7 @@
       "release_date": null,
       "runtime_minutes": 89,
       "certificate": "R",
-      "rating": 3.4,
+      "rating": 3.3,
       "votes": null,
       "tomatometer": null,
       "tomatometer_count": 40,
@@ -3598,6 +3598,12 @@
           "name": "David Koechner",
           "character": "",
           "image": "https://resizing.flixster.com/Y85T0D_uMUKXJxI6HVY7XBezCPU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/182259_v9_bd.jpg"
+        },
+        {
+          "id": "mike_shannon",
+          "name": "Michael Shannon",
+          "character": "",
+          "image": "https://resizing.flixster.com/Aj-wbMXZQLjKjGzMYNlGfKApnog=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/225797_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -3609,7 +3615,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T22:30:51.958367Z"
+      "scraped_at": "2026-12-19T12:21:23.810555Z"
     },
     {
       "id": "life_or_something_like_it",
@@ -3717,6 +3723,12 @@
           "name": "Melissa Errico",
           "character": "",
           "image": "https://resizing.flixster.com/2oZfP9f-DiqoNL66TSgBtJ5AIG4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/170715_v9_ba.jpg"
+        },
+        {
+          "id": "james_gammon",
+          "name": "James Gammon",
+          "character": "",
+          "image": "https://resizing.flixster.com/72H-3W7BkwDy4uLow49fQuyxTdE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75222_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -3729,15 +3741,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Life-or-Something-Like-It/7987?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0DGWMLPR8/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-24T22:32:01.848437Z"
+      "scraped_at": "2026-12-19T12:22:34.252419Z"
     },
     {
       "id": "man_with_one_red_shoe",
