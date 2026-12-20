@@ -2,7 +2,7 @@
   "genre": "lgbtq",
   "part": 4,
   "count": 35,
-  "updated_at": "2026-12-19T21:26:29.005761Z",
+  "updated_at": "2026-12-20T05:15:19.474059Z",
   "titles": [
     {
       "id": "1005155-damned",
@@ -1836,6 +1836,12 @@
           "name": "Kenneth Colley",
           "character": "",
           "image": "https://resizing.flixster.com/jmGoEi6wPT-G5iYYkGfQPq3cgLM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/36649_v9_ba.jpg"
+        },
+        {
+          "id": "izabella_telezynska",
+          "name": "Izabella Telezynska",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1844,10 +1850,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DBHK8NM6/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:29:48.205593Z"
+      "scraped_at": "2026-12-20T05:14:31.460395Z"
     },
     {
       "id": "north_by_current",

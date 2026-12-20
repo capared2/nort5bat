@@ -2,7 +2,7 @@
   "genre": "musical",
   "part": 2,
   "count": 60,
-  "updated_at": "2026-12-19T21:28:30.719956Z",
+  "updated_at": "2026-12-20T05:13:18.248162Z",
   "titles": [
     {
       "id": "1006080-don_giovanni",
@@ -4087,6 +4087,12 @@
           "name": "Adam Scott",
           "character": "",
           "image": "https://resizing.flixster.com/ZxAoAaq53gFAalVmshhleJtbJgM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00330VL7.jpg"
+        },
+        {
+          "id": "monet_mazur",
+          "name": "Monet Mazur",
+          "character": "",
+          "image": "https://resizing.flixster.com/Wt6eS2KjeAJLh6lk2e8MNtWOeaI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/267437_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -4103,7 +4109,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:52:45.337327Z"
+      "scraped_at": "2026-12-20T05:10:21.881349Z"
     },
     {
       "id": "moulin_rouge_2001",
@@ -4117,25 +4123,25 @@
         "Drama",
         "Romance"
       ],
-      "year": null,
+      "year": 2001,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 127,
       "certificate": "PG-13",
-      "rating": 7.5,
+      "rating": 7.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 259,
+      "tomatometer_count": 261,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
       "plot": "A celebration of love and creative inspiration takes place in the infamous, gaudy and glamorous Parisian nightclub, at the cusp of the 20th century. A young poet (Ewan McGregor), who is plunged into the heady world of Moulin Rouge, begins a passionate affair with the club's most notorious and beautiful star (Nicole Kidman).",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/VDdOEYFVl75bANiDuOrrfQ_rizY=/300x450/v2/https://resizing.flixster.com/kzChGzGwY-apVFVczknOumDNODY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzYwZmM5MzE1LWIyOWQtNGNiNC1iNDg4LTE2NDRjMTM2MzA2NC53ZWJw",
+      "poster": "https://resizing.flixster.com/cWPLsw1tvlJC7dDDCt1mi-7T5pA=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27775_p_v11_at.jpg",
       "images": [
         {
-          "url": "https://resizing.flixster.com/VDdOEYFVl75bANiDuOrrfQ_rizY=/300x450/v2/https://resizing.flixster.com/kzChGzGwY-apVFVczknOumDNODY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzYwZmM5MzE1LWIyOWQtNGNiNC1iNDg4LTE2NDRjMTM2MzA2NC53ZWJw",
+          "url": "https://resizing.flixster.com/cWPLsw1tvlJC7dDDCt1mi-7T5pA=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p27775_p_v11_at.jpg",
           "caption": ""
         },
         {
@@ -4219,6 +4225,12 @@
           "name": "Richard Roxburgh",
           "character": "",
           "image": "https://resizing.flixster.com/sZW_QWzsCOSWx8nlcPzY45sarIs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/54445_v9_bb.jpg"
+        },
+        {
+          "id": "garry_mcdonald",
+          "name": "Garry McDonald",
+          "character": "",
+          "image": "https://resizing.flixster.com/vLZ6JUCwfQN4ect11dsao9Yixuk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/218729_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -4227,10 +4239,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Moulin-Rouge/7871?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/60021659?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:27:22.752385Z"
+      "scraped_at": "2026-12-20T05:12:03.524213Z"
     },
     {
       "id": "nashville",

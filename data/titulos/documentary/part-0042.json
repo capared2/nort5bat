@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 42,
   "count": 60,
-  "updated_at": "2026-12-19T21:26:28.830679Z",
+  "updated_at": "2026-12-20T05:15:18.843296Z",
   "titles": [
     {
       "id": "10008660-price_of_sugar",
@@ -3153,7 +3153,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-25T21:53:30.048562Z"
+      "scraped_at": "2026-12-20T05:11:04.917636Z"
     },
     {
       "id": "my_architect",
@@ -3231,7 +3231,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "priscilla_pattison",
+          "name": "Priscilla Pattison",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -3241,7 +3248,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:30:05.248085Z"
+      "scraped_at": "2026-12-20T05:14:48.172804Z"
     },
     {
       "id": "old-partner",

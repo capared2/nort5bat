@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-19T21:30:31.251521Z",
+  "updated_at": "2026-12-20T05:13:17.864720Z",
   "titles": [
     {
       "id": "10008830-bill",
@@ -4127,7 +4127,7 @@
       "release_date": null,
       "runtime_minutes": 94,
       "certificate": "R",
-      "rating": 2.8,
+      "rating": 2.7,
       "votes": null,
       "tomatometer": null,
       "tomatometer_count": 86,
@@ -4200,7 +4200,44 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "elizabeth_banks",
+          "name": "Elizabeth Banks",
+          "character": "",
+          "image": "https://resizing.flixster.com/ow6Ci-X6p-YMB7hrdsOvL47bHrw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/274897_v9_bd.jpg"
+        },
+        {
+          "id": "kristen_bell",
+          "name": "Kristen Bell",
+          "character": "",
+          "image": "https://resizing.flixster.com/qU3i8jDx8X9PS3iQ7Ory9DU_2s0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002GB4Z1.jpg"
+        },
+        {
+          "id": "halle_berry",
+          "name": "Halle Berry",
+          "character": "",
+          "image": "https://resizing.flixster.com/HKgrPBn3GeLHZxm6W2OeLNxV2hw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/153_v9_bc.jpg"
+        },
+        {
+          "id": "leslie_bibb",
+          "name": "Leslie Bibb",
+          "character": "",
+          "image": "https://resizing.flixster.com/BpwUpLD93dY5DUyOpfoBIYcTU_Q=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/174914_v9_bd.jpg"
+        },
+        {
+          "id": "kate_bosworth",
+          "name": "Kate Bosworth",
+          "character": "",
+          "image": "https://resizing.flixster.com/cq5Ytd94E3_du7ji7yS5g1MWypk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0036PHVT.jpg"
+        },
+        {
+          "id": "gerard_butler",
+          "name": "Gerard Butler",
+          "character": "",
+          "image": "https://resizing.flixster.com/cXMTcJ3HAasIVyd9AIV7U1CZmOY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/198908_v9_bc.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -4211,11 +4248,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Movie-43/416326?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DWFJ63NZ/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:27:34.710663Z"
+      "scraped_at": "2026-12-20T05:12:15.820391Z"
     },
     {
       "id": "national_lampoons_blackball",
