@@ -2,7 +2,7 @@
   "genre": "music",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-19T21:32:53.114769Z",
+  "updated_at": "2026-12-20T12:32:48.388230Z",
   "titles": [
     {
       "id": "10006490",
@@ -3389,10 +3389,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/New-Worlds-The-Cradle-of-Civilization/5413610?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:34:48.259573Z"
+      "scraped_at": "2026-12-20T12:28:36.687173Z"
     },
     {
       "id": "no_ordinary_man",
@@ -3476,7 +3481,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:40:27.716560Z"
+      "scraped_at": "2026-12-20T12:31:06.084250Z"
     },
     {
       "id": "peter_case_a_million_miles_away",

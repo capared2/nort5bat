@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 33,
   "count": 60,
-  "updated_at": "2026-12-19T21:28:29.534090Z",
+  "updated_at": "2026-12-20T12:34:48.715183Z",
   "titles": [
     {
       "id": "10006940-silk",
@@ -4362,6 +4362,12 @@
           "name": "Thomas Robie",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "noen_perez",
+          "name": "Noen Perez",
+          "character": "",
+          "image": "https://resizing.flixster.com/aoLJ1t2jL7BlW2GhoF_xY1Dh2bc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1169776_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -4382,7 +4388,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:33:31.859212Z"
+      "scraped_at": "2026-12-20T12:27:21.823361Z"
     },
     {
       "id": "night_of_the_zoopocalypse",
@@ -4470,7 +4476,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "gabriella_kosmidis",
+          "name": "Gabriella Kosmidis",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -4493,7 +4506,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:39:08.106276Z"
+      "scraped_at": "2026-12-20T12:29:45.751717Z"
     },
     {
       "id": "nyctophobia_2024",
@@ -4585,6 +4598,12 @@
           "name": "Sean O'Bryan",
           "character": "",
           "image": "https://resizing.flixster.com/xXoh-tYspdzmDUb5Z5IpycLodUA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/68828_v9_bb.jpg"
+        },
+        {
+          "id": "dean_mcdermott",
+          "name": "Dean McDermott",
+          "character": "",
+          "image": "https://resizing.flixster.com/1h7a61ffFaghxKpgQJOEY1qSn4Q=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/85334_v9_bd.jpg"
         }
       ],
       "keywords": [],
@@ -4601,7 +4620,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:42:56.333940Z"
+      "scraped_at": "2026-12-20T12:33:38.232002Z"
     },
     {
       "id": "red_christmas",

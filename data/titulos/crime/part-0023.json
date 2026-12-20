@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 23,
   "count": 59,
-  "updated_at": "2026-12-20T05:17:20.441785Z",
+  "updated_at": "2026-12-20T12:34:49.501879Z",
   "titles": [
     {
       "id": "10003184-turning_point",
@@ -4108,6 +4108,12 @@
           "name": "Sultan Hamonangan",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "dennis_adhiswara",
+          "name": "Dennis Adhiswara",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4124,7 +4130,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:34:26.223268Z"
+      "scraped_at": "2026-12-20T12:28:16.456123Z"
     },
     {
       "id": "november_1963",
@@ -4142,10 +4148,10 @@
       "release_date": null,
       "runtime_minutes": 120,
       "certificate": "R",
-      "rating": null,
+      "rating": 5.4,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": 26,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -4163,12 +4169,36 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/rRKZiHg28ccZap5bS_hoD7DmN_c=/fit-in/705x460/v2/https://resizing.flixster.com/DzLt3ErIoPFmd-RIzDT_QnHxesA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzRhNjQ3YzFhLWQ4OTYtNDU0MC05OWMwLTRjYTg5YWIyNThiYy5qcGc=",
+          "url": "https://resizing.flixster.com/icisNnct5U1smB0hcAj1a7CfkRs=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_v_h9_ac.jpg",
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/epCtYysVHCC6M_svnTOUDZ5as7Q=/fit-in/705x460/v2/https://resizing.flixster.com/oBxa9qOM4tIPw3aB2lUPQw4O0HY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzdiZTM3NDg5LTE4OTAtNDFjMS04OTFhLTQ4ODI2N2IwNWEwNi5qcGc=",
+          "url": "https://resizing.flixster.com/yIAYFkQ1WQj5HtyREISet6GLdlU=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_v_v10_ac.jpg",
           "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/oFdBi3VLrpn4jQ6IZAVROxQI_UM=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_v_v11_ac.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/IZEg7QWCdr78X2oZicoJzxRBvJ0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_v_h8_ac.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/TOUgWXdotX4RnbvjoZiwWInUMtg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_i_h9_ab.jpg",
+          "caption": "November 1963 (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/DYt4b6qYSOAwmVP-DnFu-R8vxhI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_i_v10_ab.jpg",
+          "caption": "November 1963 (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/IVKuh6WuVKQ9uqDSjWvDSvXzzbM=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_i_v11_ab.jpg",
+          "caption": "November 1963 (2026)"
+        },
+        {
+          "url": "https://resizing.flixster.com/Fm5mXA4gC_x5HvrEfmr6Il4lSog=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p33146872_i_h8_ab.jpg",
+          "caption": "November 1963 (2026)"
         }
       ],
       "trailer": {
@@ -4205,16 +4235,22 @@
           "image": "https://resizing.flixster.com/8XKifuoflmEqXwiG2POmqdpmsBg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/16541_v9_bc.jpg"
         },
         {
+          "id": "mandy_patinkin",
+          "name": "Mandy Patinkin",
+          "character": "",
+          "image": "https://resizing.flixster.com/dkZ3Lko894EpKEmqbLX3oFXxcc0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1320_v9_bc.jpg"
+        },
+        {
           "id": "jefferson_white",
           "name": "Jefferson White",
           "character": "",
           "image": "https://resizing.flixster.com/UBAQAjl6UWRDMXtcPmFSKAPolgs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/918735_v9_bb.jpg"
         },
         {
-          "id": "mandy_patinkin",
-          "name": "Mandy Patinkin",
+          "id": "thomas_fiscella",
+          "name": "Thomas Fiscella",
           "character": "",
-          "image": "https://resizing.flixster.com/dkZ3Lko894EpKEmqbLX3oFXxcc0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1320_v9_bc.jpg"
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4226,7 +4262,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:42:14.324266Z"
+      "scraped_at": "2026-12-20T12:32:55.970005Z"
     },
     {
       "id": "paper_tiger",

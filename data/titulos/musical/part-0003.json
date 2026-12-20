@@ -2,7 +2,7 @@
   "genre": "musical",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-20T05:17:19.004473Z",
+  "updated_at": "2026-12-20T12:35:10.383971Z",
   "titles": [
     {
       "id": "1011605-king_and_i",
@@ -4601,7 +4601,7 @@
       "rating": 6.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 52,
+      "tomatometer_count": 53,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -4669,6 +4669,12 @@
           "name": "Mary Kay Place",
           "character": "",
           "image": "https://resizing.flixster.com/CqZwz0WG5mW5si580OUXR1OE_Xs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43970_v9_bb.jpg"
+        },
+        {
+          "id": "georgie_auld",
+          "name": "Georgie Auld",
+          "character": "",
+          "image": "https://resizing.flixster.com/J8ziMRaCAycoB8p3zyQpYxhQxC4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/79986_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -4680,7 +4686,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:34:52.532714Z"
+      "scraped_at": "2026-12-20T12:28:40.678762Z"
     },
     {
       "id": "night_they_raided_minskys",
@@ -4773,6 +4779,12 @@
           "name": "Forrest Tucker",
           "character": "",
           "image": "https://resizing.flixster.com/NCWL68KfZIjzAOmY4i5wyXpG1Wo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/21240_v9_ba.jpg"
+        },
+        {
+          "id": "harry_andrews",
+          "name": "Harry Andrews",
+          "character": "",
+          "image": "https://resizing.flixster.com/LzcCYA98NilXS43-1kN0L-jvnVs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/79482_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4781,10 +4793,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DV4S8HDK/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:39:17.893548Z"
+      "scraped_at": "2026-12-20T12:29:55.733911Z"
     },
     {
       "id": "oklahoma",
@@ -4876,6 +4893,12 @@
           "name": "Gene Nelson",
           "character": "",
           "image": "https://resizing.flixster.com/2J8Sk9Nq3tZEsCnSMYQ9MAa_1YA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/164631_v9_bb.jpg"
+        },
+        {
+          "id": "charlotte_greenwood",
+          "name": "Charlotte Greenwood",
+          "character": "",
+          "image": "https://resizing.flixster.com/exw_B4pSPkR_rinaAt5MZ204A0M=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72965_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4896,7 +4919,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:44:21.283022Z"
+      "scraped_at": "2026-12-20T12:35:03.671113Z"
     },
     {
       "id": "power_ballad",

@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-20T05:13:17.374219Z",
+  "updated_at": "2026-12-20T12:32:48.623758Z",
   "titles": [
     {
       "id": "1001428-awakening",
@@ -3980,6 +3980,12 @@
           "name": "Eddie Davenport",
           "character": "",
           "image": "https://resizing.flixster.com/PqDfmFgxvbTTonlwARZIHwK_EvI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/577448_v9_aa.jpg"
+        },
+        {
+          "id": "jason_francisco_blue",
+          "name": "Jason Francisco Blue",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -3996,7 +4002,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:39:14.619127Z"
+      "scraped_at": "2026-12-20T12:29:52.940604Z"
     },
     {
       "id": "no_voltees",
@@ -4080,10 +4086,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/no-voltees/umc.cmc.3mvu07vuqsrbte4jcqjoawnae?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:40:46.696070Z"
+      "scraped_at": "2026-12-20T12:31:24.975350Z"
     },
     {
       "id": "perpetrator",

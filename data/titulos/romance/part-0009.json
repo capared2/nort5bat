@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 9,
   "count": 60,
-  "updated_at": "2026-12-20T05:17:19.107437Z",
+  "updated_at": "2026-12-20T12:34:49.081457Z",
   "titles": [
     {
       "id": "10008621-run_fat_boy_run",
@@ -4037,6 +4037,12 @@
           "name": "John C. Reilly",
           "character": "",
           "image": "https://resizing.flixster.com/UUUcKHpAfsxrUP2Onc2OpOeSvqc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00329PE6.jpg"
+        },
+        {
+          "id": "gary_marshall",
+          "name": "Garry Marshall",
+          "character": "",
+          "image": "https://resizing.flixster.com/Hb7-pe46Zhe1xeV_NTYlavK-4kU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/22702_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4053,11 +4059,15 @@
         {
           "name": "Disney+",
           "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Paramount+",
+          "url": "https://paramountplus.qflm.net/c/3465016/175360/3065?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T08:34:16.584702Z"
+      "scraped_at": "2026-12-20T12:28:06.432879Z"
     },
     {
       "id": "notting_hill",
@@ -4158,6 +4168,12 @@
           "name": "James Dreyfus",
           "character": "",
           "image": "https://resizing.flixster.com/VwOJylFclvAKxRVlN7TgvzoTSw8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/166847_v9_bc.jpg"
+        },
+        {
+          "id": "rhys_ifans",
+          "name": "Rhys Ifans",
+          "character": "",
+          "image": "https://resizing.flixster.com/QkfcMGh6T09RGWTym9XdXZcDuCw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75711_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -4172,17 +4188,13 @@
           "url": "https://athome.fandango.com/content/browse/details/Notting-Hill/5098?cmp=rt_where_to_watch"
         },
         {
-          "name": "Peacock",
-          "url": "https://www.peacocktv.com/watch/playback/vod/GMO_00000000003242_01/e189107c-ae66-3c92-95ff-112fea68c490?cmp=rt_where_to_watch&cid=2401evgnbcrownedi11546&utm_campaign=2401evg&utm_source=rt_rt_st-sv&utm_medium=own_edi_awa_bttn&utm_term=rtsitevisitors&utm_content=wheretowatch"
-        },
-        {
-          "name": "Paramount+",
-          "url": "https://paramountplus.qflm.net/c/3465016/175360/3065?cmp=rt_where_to_watch"
+          "name": "AMC+",
+          "url": "https://www.amcplus.com/movies/notting-hill--1076334?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:42:10.748306Z"
+      "scraped_at": "2026-12-20T12:32:52.084219Z"
     },
     {
       "id": "only_the_lonely",
