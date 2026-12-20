@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-20T12:30:46.578708Z",
+  "updated_at": "2026-12-20T21:44:20.488679Z",
   "titles": [
     {
       "id": "014dffa4-331e-3390-bde9-ef4ed16ecde8",
@@ -3949,7 +3949,7 @@
         "Mystery & Thriller",
         "Romance"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 93,
@@ -3957,7 +3957,7 @@
       "rating": 6.5,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 12,
+      "tomatometer_count": 13,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -4041,10 +4041,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HT3QCR7Y/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/on-the-road/umc.cmc.7359iw7utiti0zyrki3jkqjct?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-26T21:45:13.101451Z"
+      "scraped_at": "2026-12-20T21:41:04.320861Z"
     },
     {
       "id": "operation_endgame",
@@ -4135,6 +4144,12 @@
           "name": "Maggie Q",
           "character": "",
           "image": "https://resizing.flixster.com/WEcnALRtRfaD_ZBYAn43PPzcqds=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002JQRE7.jpg"
+        },
+        {
+          "id": "zach_galifianakis",
+          "name": "Zach Galifianakis",
+          "character": "",
+          "image": "https://resizing.flixster.com/_KWLroOC3EJFnR0ZcU9w0PEBYUs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002F7ZQJ.jpg"
         }
       ],
       "keywords": [],
@@ -4155,7 +4170,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T08:41:37.429327Z"
+      "scraped_at": "2026-12-20T21:42:58.617202Z"
     },
     {
       "id": "plucked",
