@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-20T21:46:22.177535Z",
+  "updated_at": "2026-12-21T05:55:18.749077Z",
   "titles": [
     {
       "id": "1200731-robocop",
@@ -5170,7 +5170,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:26:39.060142Z"
+      "scraped_at": "2026-12-21T05:53:13.040750Z"
     },
     {
       "id": "project_hail_mary",
@@ -5183,7 +5183,7 @@
         "Sci-Fi",
         "Adventure"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 156,
@@ -5198,10 +5198,10 @@
       "metascore": null,
       "plot": "Science teacher Ryland Grace (Ryan Gosling) wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction... but an unexpected friendship means he may not have to do it alone.",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/-PgYgC_eSVoNTI8xWPma0W4RDbY=/300x450/v2/https://resizing.flixster.com/6EeDwgqrKFi1ADO4k4VzZtrOVhM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2NlNDNmOTM0LTc3NDctNDcxNi05ZWY1LTQ3NzI0OWIxYTlhNC5qcGc=",
+      "poster": "https://resizing.flixster.com/JqNXd-QK_bzrYUhEORkOfR-q4Wo=/300x450/v2/https://resizing.flixster.com/YQZycsC9dUJMNkchTU5ktE3tHQM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I3ZTViY2RiLWUxYmQtNDY2ZS1hN2NhLTViOTQ4NGEyNDdmZS5qcGc=",
       "images": [
         {
-          "url": "https://resizing.flixster.com/-PgYgC_eSVoNTI8xWPma0W4RDbY=/300x450/v2/https://resizing.flixster.com/6EeDwgqrKFi1ADO4k4VzZtrOVhM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2NlNDNmOTM0LTc3NDctNDcxNi05ZWY1LTQ3NzI0OWIxYTlhNC5qcGc=",
+          "url": "https://resizing.flixster.com/JqNXd-QK_bzrYUhEORkOfR-q4Wo=/300x450/v2/https://resizing.flixster.com/YQZycsC9dUJMNkchTU5ktE3tHQM=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I3ZTViY2RiLWUxYmQtNDY2ZS1hN2NhLTViOTQ4NGEyNDdmZS5qcGc=",
           "caption": ""
         },
         {
@@ -5273,16 +5273,28 @@
           "image": "https://resizing.flixster.com/re6TdNZZ4wfIAD_Is9gOLtS4l8E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003BL5RL.jpg"
         },
         {
-          "id": "james_ortiz",
+          "id": "undefined",
           "name": "James Ortiz",
           "character": "",
-          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+          "image": "https://resizing.flixster.com/Kr_wCPydvmVXuejBJnmwfy4jhc0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0034TQ0E.jpg"
         },
         {
           "id": "lionel_boyce",
           "name": "Lionel Boyce",
           "character": "",
           "image": "https://resizing.flixster.com/Wr0DyFUdVEMt4Rj2aInJCThw-4E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1094028_v9_ba.jpg"
+        },
+        {
+          "id": "ken-leung",
+          "name": "Ken Leung",
+          "character": "",
+          "image": "https://resizing.flixster.com/UU1Kpp_WOHCzmo4hfzPLroXvcR8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/229622_v9_bd.jpg"
+        },
+        {
+          "id": "milana_vayntrub",
+          "name": "Milana Vayntrub",
+          "character": "",
+          "image": "https://resizing.flixster.com/vInPtJ6n7O80moTsUqh0Y0W5EX4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/434900_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -5291,10 +5303,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Project-Hail-Mary/4929485?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GHYGK71K/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:28:14.824914Z"
+      "scraped_at": "2026-12-21T05:54:50.120089Z"
     },
     {
       "id": "prospect_2018",
@@ -5408,6 +5429,18 @@
           "name": "Andre Royo",
           "character": "",
           "image": "https://resizing.flixster.com/45BzOTITX3BPgRuRUXnx7mp1mgs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/219645_v9_bc.jpg"
+        },
+        {
+          "id": "sheila_vand",
+          "name": "Sheila Vand",
+          "character": "",
+          "image": "https://resizing.flixster.com/nQsztHiR4ASw2QHuz1HM1PCPuh0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/582177_v9_bb.jpg"
+        },
+        {
+          "id": "anwan_glover",
+          "name": "Anwan Glover",
+          "character": "",
+          "image": "https://resizing.flixster.com/nH4tda4Mm11kngJ7csEry7CT-u8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/699415_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -5432,7 +5465,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:28:33.239166Z"
+      "scraped_at": "2026-12-21T05:55:08.621451Z"
     },
     {
       "id": "replicant",

@@ -2,7 +2,7 @@
   "genre": "animation",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-20T05:15:19.004763Z",
+  "updated_at": "2026-12-21T05:52:57.401290Z",
   "titles": [
     {
       "id": "1153951-curious_george",
@@ -3762,7 +3762,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:23:08.433566Z"
+      "scraped_at": "2026-12-21T05:49:43.254628Z"
     },
     {
       "id": "pocahontas",
@@ -3852,7 +3852,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "jon_kassir",
+          "name": "John Kassir",
+          "character": "",
+          "image": "https://resizing.flixster.com/DPYyYR1Oz70_2huhT8pVepc3U7U=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00376QHF.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -3871,7 +3878,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:24:51.034814Z"
+      "scraped_at": "2026-12-21T05:51:27.538095Z"
     },
     {
       "id": "poohs_heffalump_movie",
@@ -3970,7 +3977,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:25:31.209473Z"
+      "scraped_at": "2026-12-21T05:52:06.924862Z"
     },
     {
       "id": "rescuers_down_under",
