@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-21T05:50:55.839039Z",
+  "updated_at": "2026-12-21T15:40:57.782070Z",
   "titles": [
     {
       "id": "1017991-runaway",
@@ -4318,15 +4318,15 @@
         "Sci-Fi",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 119,
       "certificate": "PG",
-      "rating": 7.7,
+      "rating": 7.4,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 57,
+      "tomatometer_count": 161,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -4397,10 +4397,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/title/81756797?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T07:56:54.604137Z"
+      "scraped_at": "2026-12-21T15:37:02.012259Z"
     },
     {
       "id": "return_of_the_killer_tomatoes_the_sequel",
@@ -4488,6 +4493,12 @@
           "name": "Harvey Weber",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "steve_peace_19",
+          "name": "J. Stephen Peace",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4508,7 +4519,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T08:00:25.995604Z"
+      "scraped_at": "2026-12-21T15:40:33.464773Z"
     },
     {
       "id": "robocop_3",

@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 13,
   "count": 13,
-  "updated_at": "2026-12-18T22:12:04.316165Z",
+  "updated_at": "2026-12-21T15:34:54.551708Z",
   "titles": [
     {
       "id": "big_fish_and_begonia",
@@ -916,7 +916,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/jmqaS9XwBxOFbvICPB2ZldlHA4o=/620x336/v2/https://resizing.flixster.com/8QLuiduqaZ3nNlcyjvHDG-MyF9o=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U1ZmQ0NzhjLWJkMTAtNGYwOC1hYWI4LTE4MjQ3MDU4MjEwMi5wbmc=",
+          "url": "https://resizing.flixster.com/ouz86q7sKuoJOJG5jk9wPU067lc=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/907/722/thumb_9760D148-CE35-403B-8C20-1C85A538281E.jpg",
           "caption": ""
         },
         {
@@ -952,7 +952,13 @@
           "caption": "Puella Magi Madoka Magica the Movie: Rebellion (2013)"
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "IX_PN0FInUWF",
+        "title": "Puella Magi Madoka Magica the Movie: Rebellion: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/907/722/thumb_9760D148-CE35-403B-8C20-1C85A538281E.jpg",
+        "seconds": 93,
+        "src": "https://link.theplatform.com/s/NGweTC/media/IX_PN0FInUWF?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "yukihiro_miyamoto",
@@ -974,7 +980,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-16T21:16:48.842410Z"
+      "scraped_at": "2026-12-21T15:33:12.209590Z"
     },
     {
       "id": "steps_2026",

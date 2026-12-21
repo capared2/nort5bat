@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 44,
   "count": 52,
-  "updated_at": "2026-12-21T05:52:56.878031Z",
+  "updated_at": "2026-12-21T15:41:18.327529Z",
   "titles": [
     {
       "id": "14th",
@@ -2929,7 +2929,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 2,
+      "tomatometer_count": 3,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2943,7 +2943,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/Q-shjc-e20p2Kq-4TwTfn8n5RuY=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p96563_i_h10_ab.jpg",
+          "url": "https://resizing.flixster.com/HXlhriksQ5jpoHfZwGV5VSai2gM=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p96563_i_h10_aa.jpg",
           "caption": ""
         },
         {
@@ -2951,7 +2951,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/2Vo9f5UXOpixdluQ93kQNjRs61w=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p96563_i_h10_ab.jpg",
+          "url": "https://resizing.flixster.com/Dof4IubYlsz8duYWri8ge-Qg4Xg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p96563_i_h10_aa.jpg",
           "caption": "Rate It X (1986)"
         }
       ],
@@ -2974,10 +2974,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Rate-It-X/5402002?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T07:56:43.726333Z"
+      "scraped_at": "2026-12-21T15:36:50.648535Z"
     },
     {
       "id": "rich_hill",
@@ -3094,7 +3099,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T08:01:09.112843Z"
+      "scraped_at": "2026-12-21T15:41:17.916043Z"
     },
     {
       "id": "robert_richardson_the_white_devil",

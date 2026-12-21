@@ -2,7 +2,7 @@
   "genre": "music",
   "part": 6,
   "count": 46,
-  "updated_at": "2026-12-21T05:54:58.967202Z",
+  "updated_at": "2026-12-21T15:36:55.292462Z",
   "titles": [
     {
       "id": "1215016-anita_oday_the_life_of_a_jazz_singer",
@@ -2830,15 +2830,11 @@
         {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0GWKS8QPY/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "Apple TV",
-          "url": "https://tv.apple.com/us/movie/queen-budapest/umc.cmc.meqq5735hcuo6ojt4uw6h33z?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-27T21:30:13.405651Z"
+      "scraped_at": "2026-12-21T15:34:25.239820Z"
     },
     {
       "id": "queen_hungarian_rhapsody_live_in_budapest_86",
@@ -2939,8 +2935,8 @@
       "title": "Rammstein - Live in Mexico City",
       "original_title": "Rammstein - Live in Mexico City",
       "genres": [
-        "Documentary",
-        "Music"
+        "Music",
+        "Documentary"
       ],
       "year": null,
       "end_year": null,
@@ -2968,14 +2964,6 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/rF2ZI9HLajOP5mKM7i5z4eRsH4M=/fit-in/705x460/v2/https://resizing.flixster.com/yFr2EkxWL81VCa95DKfkCgJhw9k=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzQ1MjI3NzJiLWVkMmUtNDgxOC05NDhmLThhNWJkMTM4Mzk4MS5qcGc=",
-          "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/ijRb-gNgmwBwV_lDfYXA4yD6z6Q=/fit-in/705x460/v2/https://resizing.flixster.com/TveiTsUMPj_U9VSRjC7LllRhKXA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2JhNDFjOTE5LWE5NjYtNGUzMS05MjcxLTE4MDAxZDc2MjVlNy5qcGc=",
-          "caption": ""
-        },
-        {
           "url": "https://resizing.flixster.com/116HNKD3K9C03FFGCHSoREYze18=/fit-in/705x460/v2/https://resizing.flixster.com/IsXJ4Nu3IrOMxfbAufVxHsQ3_74=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzg5MDA0MjNkLTJhYWYtNGM4Ni1iM2JkLTFhNjU0ZmI0NmUxOC5qcGc=",
           "caption": ""
         },
@@ -2997,6 +2985,14 @@
         },
         {
           "url": "https://resizing.flixster.com/ePcfDvtIqlYkigYgooJpT-7vXP0=/fit-in/705x460/v2/https://resizing.flixster.com/jOjLTM-x3WaurVf3QLLDD6VYkGY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2RkOGFjYzA2LTZhYmYtNDMxOS1iMzE1LWVmNTI0YTIyNWIyMC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/cIWuHpGQTbJ1udZ6bt8avryiBKE=/fit-in/705x460/v2/https://resizing.flixster.com/Ojl1Qcan7NQICzWBrhIG4gIsdU0=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2MxMzcyODdmLWZlZGItNDY3MC05N2FkLTViNjE1MTg2MTBkYi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/Dd0n1Qnl4MQgxEvXMEf6nGbcmFs=/fit-in/705x460/v2/https://resizing.flixster.com/Q-EknADQmzgsMGG0wcWfIVHLb7s=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ExZmEzNzU0LTY4NTUtNDcxNS1iYmIyLTZjYzJhY2JmM2Q1OC5qcGc=",
           "caption": ""
         }
       ],
@@ -3021,10 +3017,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HPSKWJ34/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/rammstein-live-in-mexico-city/umc.cmc.6ixjekn52l5x7rbqs4f32yzmd?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T07:56:16.847663Z"
+      "scraped_at": "2026-12-21T15:36:23.247919Z"
     },
     {
       "id": "riize_fan_con_tour_riizing_day_finale_in_cinemas",

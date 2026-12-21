@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 36,
   "count": 29,
-  "updated_at": "2026-12-21T05:52:57.525168Z",
+  "updated_at": "2026-12-21T15:38:55.944233Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -1627,7 +1627,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 1,
+      "tomatometer_count": 2,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1717,6 +1717,24 @@
           "name": "Jill Schoelen",
           "character": "",
           "image": "https://resizing.flixster.com/SAh4V90DYnDJ0IZlt4dbjgPxOAg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1561_v9_ba.jpg"
+        },
+        {
+          "id": "casey_burke",
+          "name": "Casey Burke",
+          "character": "",
+          "image": "https://resizing.flixster.com/WCqiVRujLTgZSP5hghjk0mIC-tg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/813146_v9_bb.jpg"
+        },
+        {
+          "id": "landon_gimenez",
+          "name": "Landon Gimenez",
+          "character": "",
+          "image": "https://resizing.flixster.com/yU1Agbf_UNv7Bj4nCwG6Yu1KTxs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/717208_v9_aa.jpg"
+        },
+        {
+          "id": "lynda_day_george",
+          "name": "Lynda Day George",
+          "character": "",
+          "image": "https://resizing.flixster.com/YYCwqVmy-XMSWvDptSfti0w8bUU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/225912_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1729,11 +1747,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Ralphs-Perfekt-Christmas/5294500?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HH14KM3J/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T07:56:07.793323Z"
+      "scraped_at": "2026-12-21T15:36:14.204849Z"
     },
     {
       "id": "red_snow_2026",
@@ -1751,11 +1773,11 @@
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 92,
-      "certificate": null,
-      "rating": null,
+      "certificate": "Dec 2026",
+      "rating": 5.2,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 2,
+      "tomatometer_count": 19,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1827,6 +1849,12 @@
           "name": "Krista Kosonen",
           "character": "",
           "image": "https://resizing.flixster.com/2LTAreM1Iq988D1LRHLFR19K0eo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002GYKC7.jpg"
+        },
+        {
+          "id": "marja_liisa_nguyen",
+          "name": "Marja-Liisa Nguyen",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1838,7 +1866,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T08:07:14.187196Z"
+      "scraped_at": "2026-12-21T15:38:24.919408Z"
     },
     {
       "id": "river_2026",
