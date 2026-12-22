@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 7,
   "count": 59,
-  "updated_at": "2026-12-21T15:41:18.152463Z",
+  "updated_at": "2026-12-22T00:47:50.600943Z",
   "titles": [
     {
       "id": "1058517-little_women",
@@ -3646,6 +3646,12 @@
           "name": "Olivia Wilde",
           "character": "",
           "image": "https://resizing.flixster.com/LRRwJpK6sAqIlm_i-u53BbnT4Yc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/310071_v9_ba.jpg"
+        },
+        {
+          "id": "nina_arianda",
+          "name": "Nina Arianda",
+          "character": "",
+          "image": "https://resizing.flixster.com/Tz2WzJEtiRn2FhFCptttkWJDQJI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/609484_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -3666,7 +3672,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T08:01:13.132995Z"
+      "scraped_at": "2026-12-22T00:41:50.474864Z"
     },
     {
       "id": "river_runs_through_it",
@@ -3764,6 +3770,12 @@
           "name": "Emily Lloyd",
           "character": "",
           "image": "https://resizing.flixster.com/gc1DPImFqsJfTgEYO1oFOL0wHtY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/19559_v9_bb.jpg"
+        },
+        {
+          "id": "edie_mcclurg",
+          "name": "Edie McClurg",
+          "character": "",
+          "image": "https://resizing.flixster.com/VIVJlOYshLnmbgHJ8XgV4OHsBvs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/150566_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -3780,7 +3792,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T08:02:25.939242Z"
+      "scraped_at": "2026-12-22T00:43:03.201538Z"
     },
     {
       "id": "rudy",
@@ -3878,6 +3890,12 @@
           "name": "Lili Taylor",
           "character": "",
           "image": "https://resizing.flixster.com/y6QhF-Rp0LWF1CKE0XJU24rykJ8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG003FH2P2.jpg"
+        },
+        {
+          "id": "jon_favreau_2",
+          "name": "Jon Favreau",
+          "character": "",
+          "image": "https://resizing.flixster.com/a9cH_r71geuSWzqq3lpG4SR-IP8=/120x150/v2/https://resizing.flixster.com/VyJnH9kszxrjx69i9o61sqK-sIQ=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvYWI2OTMyMDEtMWMzNy00NDM4LThmMTgtZmMwZjFiMWNiMzhlLmpwZw=="
         }
       ],
       "keywords": [],
@@ -3894,7 +3912,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T20:12:28.012468Z"
+      "scraped_at": "2026-12-22T00:46:01.329603Z"
     },
     {
       "id": "run_the_tide_2016",
@@ -4008,6 +4026,12 @@
           "name": "Nico Christou",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "kc_clyde",
+          "name": "K.C. Clyde",
+          "character": "",
+          "image": "https://resizing.flixster.com/1Etl12dWT8enNDyRSGoyw1wKJHM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0028WKHX.jpg"
         }
       ],
       "keywords": [],
@@ -4016,10 +4040,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GW77329W/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T20:12:57.065263Z"
+      "scraped_at": "2026-12-22T00:46:29.165031Z"
     },
     {
       "id": "shayda",

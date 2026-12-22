@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-20T21:48:22.565072Z",
+  "updated_at": "2026-12-22T00:47:50.760613Z",
   "titles": [
     {
       "id": "1017502-revenge",
@@ -5231,6 +5231,12 @@
           "name": "Bob Gunton",
           "character": "",
           "image": "https://resizing.flixster.com/KuF8llairjlmsK2wP4_m_Y_qf1E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71567_v9_bc.jpg"
+        },
+        {
+          "id": "macon-mccalman",
+          "name": "Macon McCalman",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -5247,7 +5253,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T20:11:14.247382Z"
+      "scraped_at": "2026-12-22T00:44:45.106156Z"
     },
     {
       "id": "runaway_jury",
@@ -5356,6 +5362,12 @@
           "name": "Bruce Davison",
           "character": "",
           "image": "https://resizing.flixster.com/VHixu2MKJ2tbDMCcItTpUqQrOAg=/120x150/v2/https://resizing.flixster.com/08lVCMAldyRV3Z79lsXCTHr77hA=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvZTdmYzFlMmYtNzAwMS00Y2I4LWE0MDYtNDk0MGFiMDdlYzFhLmpwZw=="
+        },
+        {
+          "id": "bruce_mcgill",
+          "name": "Bruce McGill",
+          "character": "",
+          "image": "https://resizing.flixster.com/ALsFW2dMqtH_Pt4rtRqf9FyRw14=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/9616_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -5366,13 +5378,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0DJ9MRGTS/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/runaway-jury/umc.cmc.334wafcd1lobrtr65vl77bx9i?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T20:13:00.942832Z"
+      "scraped_at": "2026-12-22T00:46:33.247588Z"
     },
     {
       "id": "sea_of_love",

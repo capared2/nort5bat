@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-12-20T05:17:42.771172Z",
+  "generated_at": "2026-12-22T00:50:17.789245Z",
   "total_titles": 21098,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3539,
+      "titles": 3538,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -183,7 +183,7 @@
         },
         {
           "file": "titulos/drama/part-0044.json",
-          "count": 60
+          "count": 59
         },
         {
           "file": "titulos/drama/part-0045.json",
@@ -1419,7 +1419,7 @@
     {
       "genre": "history",
       "name": "History",
-      "titles": 329,
+      "titles": 330,
       "files": [
         {
           "file": "titulos/history/part-0001.json",
@@ -1443,10 +1443,10 @@
         },
         {
           "file": "titulos/history/part-0006.json",
-          "count": 29
+          "count": 30
         }
       ],
-      "tagged": 586
+      "tagged": 587
     },
     {
       "genre": "music",
@@ -1502,7 +1502,7 @@
           "count": 35
         }
       ],
-      "tagged": 512
+      "tagged": 513
     },
     {
       "genre": "animation",
