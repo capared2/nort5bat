@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 55,
   "count": 60,
-  "updated_at": "2026-12-21T15:40:57.600097Z",
+  "updated_at": "2026-12-22T14:18:04.797695Z",
   "titles": [
     {
       "id": "10012426-lottery",
@@ -5689,6 +5689,12 @@
           "name": "Baek Seung-hwan",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "gwang_jang",
+          "name": "Jang Gwang",
+          "character": "",
+          "image": "https://resizing.flixster.com/yfO-8_DCFgC_wJhFT6klc2hV4dI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/725317_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -5697,10 +5703,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/70241118?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T07:39:01.097816Z"
+      "scraped_at": "2026-12-22T14:16:56.247590Z"
     },
     {
       "id": "summer_rain_2024",

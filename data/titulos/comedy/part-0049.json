@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 49,
   "count": 60,
-  "updated_at": "2026-12-21T15:36:54.395732Z",
+  "updated_at": "2026-12-22T14:12:00.956367Z",
   "titles": [
     {
       "id": "1015944-parent_trap",
@@ -5602,6 +5602,12 @@
           "name": "John Pankow",
           "character": "",
           "image": "https://resizing.flixster.com/9aoyfO8MFWXhnSkenf2K6yHUjSQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75469_v9_bc.jpg"
+        },
+        {
+          "id": "fred_gwynne",
+          "name": "Fred Gwynne",
+          "character": "",
+          "image": "https://resizing.flixster.com/k1D2Qu45DBsEmWb7Ty0Y2x0T9cc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/702_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -5618,11 +5624,15 @@
         {
           "name": "Netflix",
           "url": "https://www.netflix.com/watch/15821067?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "AMC+",
+          "url": "https://www.amcplus.com/movies/the-secret-of-my-success--1073088?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-28T20:17:41.005998Z"
+      "scraped_at": "2026-12-22T14:11:02.145002Z"
     },
     {
       "id": "spinster",
