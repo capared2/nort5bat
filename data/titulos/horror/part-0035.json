@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 35,
   "count": 59,
-  "updated_at": "2026-12-21T05:48:54.965415Z",
+  "updated_at": "2026-12-22T23:18:28.369322Z",
   "titles": [
     {
       "id": "1002448-birds",
@@ -5382,6 +5382,12 @@
           "name": "Frank Craven",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "1020022-j_edward_bromberg",
+          "name": "J. Edward Bromberg",
+          "character": "",
+          "image": "https://resizing.flixster.com/mcD9lEB43QKehdofhuwgSXoZCwA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71192_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -5394,11 +5400,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Son-of-Dracula/95541?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0FP9CQQ7T/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T20:38:41.551829Z"
+      "scraped_at": "2026-12-22T23:16:35.489766Z"
     },
     {
       "id": "son_of_frankenstein",
@@ -5418,7 +5428,7 @@
       "rating": 7.1,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 38,
+      "tomatometer_count": 39,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -5490,6 +5500,12 @@
           "name": "Josephine Hutchinson",
           "character": "",
           "image": "https://resizing.flixster.com/ShZ_JAo5VqTmwL7U98xtGpOf2A0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71178_v9_ba.jpg"
+        },
+        {
+          "id": "donnie-dunagan",
+          "name": "Donnie Dunagan",
+          "character": "",
+          "image": "https://resizing.flixster.com/STox4SMeWw0eU5Hww1pttBFH15A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/103855_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -5506,7 +5522,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T20:38:43.354348Z"
+      "scraped_at": "2026-12-22T23:16:37.207226Z"
     },
     {
       "id": "strippers_vs_werewolves",

@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-22T14:18:04.581202Z",
+  "updated_at": "2026-12-22T23:14:26.271874Z",
   "titles": [
     {
       "id": "10012256-predators",
@@ -5415,6 +5415,12 @@
           "name": "Jack Donnelly",
           "character": "",
           "image": "https://resizing.flixster.com/7Jn7hCX8DC2LGJT0b1zPQP5ePHc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0022942K.jpg"
+        },
+        {
+          "id": "lydia-hearst",
+          "name": "Lydia Hearst",
+          "character": "",
+          "image": "https://resizing.flixster.com/Q6T0osoauiR7jdMPtegE8cwhHMc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/519466_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -5423,10 +5429,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Slayers/2108631?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T07:41:26.959457Z"
+      "scraped_at": "2026-12-22T23:13:22.177475Z"
     },
     {
       "id": "stree",
