@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 36,
   "count": 29,
-  "updated_at": "2026-12-23T06:11:06.726777Z",
+  "updated_at": "2026-12-23T23:11:06.293125Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -2235,7 +2235,7 @@
       "genres": [
         "Horror"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 106,
@@ -2243,7 +2243,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": 1,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2309,6 +2309,12 @@
           "name": "Callen Carter",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "virge_gilchrist",
+          "name": "Virge Gilchrist",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -2317,10 +2323,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Caged/5498398?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-02T02:45:23.393005Z"
+      "scraped_at": "2026-12-23T23:08:15.738997Z"
     },
     {
       "id": "the_canvas",
@@ -2420,7 +2431,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-02T02:45:38.315333Z"
+      "scraped_at": "2026-12-23T23:08:30.899091Z"
     },
     {
       "id": "the_cycle_2026",
@@ -2441,7 +2452,7 @@
       "rating": 7.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 45,
+      "tomatometer_count": 48,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -2505,6 +2516,12 @@
           "name": "Carl W. Crudup",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "jeb_berrier",
+          "name": "Jeb Berrier",
+          "character": "",
+          "image": "https://resizing.flixster.com/qPgdbZg8zu662pI5iRTssEL7ymw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/585070_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -2525,7 +2542,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-02T02:47:56.735161Z"
+      "scraped_at": "2026-12-23T23:10:49.948876Z"
     },
     {
       "id": "the_devils",

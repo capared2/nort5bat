@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-23T06:13:07.317872Z",
+  "updated_at": "2026-12-23T23:11:26.113396Z",
   "titles": [
     {
       "id": "1077027-batman_and_robin",
@@ -5701,7 +5701,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-02T02:45:37.580622Z"
+      "scraped_at": "2026-12-23T23:08:29.989792Z"
     },
     {
       "id": "the_dark_knight",
@@ -5817,6 +5817,12 @@
           "name": "Maggie Gyllenhaal",
           "character": "",
           "image": "https://resizing.flixster.com/q303G87oCPGMtN_lW-EVn7V_Fts=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/182077_v9_bb.jpg"
+        },
+        {
+          "id": "gary_oldman",
+          "name": "Gary Oldman",
+          "character": "",
+          "image": "https://resizing.flixster.com/Z75ckY2Hc6QeGqSocOygQZJN7mo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/22806_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -5837,7 +5843,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-02T02:48:11.753154Z"
+      "scraped_at": "2026-12-23T23:11:04.963541Z"
     },
     {
       "id": "the_dark_knight_rises",
@@ -5874,7 +5880,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/pGPCMzixL4B0Hn51y4573Bc6sSA=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8757074_i_h10_ah.jpg",
+          "url": "https://resizing.flixster.com/Z3txNDt8eg7Vt17JpPZ-TzRqNeA=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/458/575/thumb_94F93DD6-7633-4BF4-8109-5889E2E1718D.jpg",
           "caption": ""
         },
         {
@@ -5910,7 +5916,13 @@
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "GXofdctuwQEU",
+        "title": "The Dark Knight Rises: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/458/575/thumb_94F93DD6-7633-4BF4-8109-5889E2E1718D.jpg",
+        "seconds": 125,
+        "src": "https://link.theplatform.com/s/NGweTC/media/GXofdctuwQEU?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "christopher_nolan",
@@ -5948,6 +5960,12 @@
           "name": "Joseph Gordon-Levitt",
           "character": "",
           "image": "https://resizing.flixster.com/nDuspvnmKFfMVw9Vc-2YqzxVYl4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0031CGY4.jpg"
+        },
+        {
+          "id": "michael_caine",
+          "name": "Michael Caine",
+          "character": "",
+          "image": "https://resizing.flixster.com/ZO7oU6vTb1a5BQyJzkUput-O-MQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/259_v9_bd.jpg"
         }
       ],
       "keywords": [],
@@ -5968,7 +5986,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-02T02:48:12.728053Z"
+      "scraped_at": "2026-12-23T23:11:08.110619Z"
     },
     {
       "id": "the_frighteners",

@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 9,
   "count": 60,
-  "updated_at": "2026-12-23T14:03:20.723542Z",
+  "updated_at": "2026-12-23T23:07:04.023722Z",
   "titles": [
     {
       "id": "10010329-splinter",
@@ -5785,6 +5785,12 @@
           "name": "Yaiza Esteve",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "andrs-gertrdix",
+          "name": "Andrés Gertrúdix",
+          "character": "",
+          "image": "https://resizing.flixster.com/R1pcV8qKqQs2w3XcMp8jJYxFDbw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/189604_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -5801,7 +5807,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:22:31.657797Z"
+      "scraped_at": "2026-12-23T23:04:54.924756Z"
     },
     {
       "id": "the_blackcoats_daughter",
@@ -5822,7 +5828,7 @@
       "rating": 6.8,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 78,
+      "tomatometer_count": 79,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -5916,6 +5922,12 @@
           "name": "Lauren Holly",
           "character": "",
           "image": "https://resizing.flixster.com/Cp6igJduScbORU2H5xnKkmN4Zgg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/38203_v9_bc.jpg"
+        },
+        {
+          "id": "greg_ellwand",
+          "name": "Greg Ellwand",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -5928,15 +5940,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/The-Blackcoats-Daughter/841181?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0FKVR6JHS/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:24:17.681870Z"
+      "scraped_at": "2026-12-23T23:06:43.688459Z"
     },
     {
       "id": "the_forest_2016",
