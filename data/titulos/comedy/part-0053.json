@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 53,
   "count": 59,
-  "updated_at": "2026-12-23T06:13:07.539241Z",
+  "updated_at": "2026-12-23T14:03:21.437828Z",
   "titles": [
     {
       "id": "a_dogs_perfect_christmas",
@@ -5048,7 +5048,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-30T08:38:16.219534Z"
+      "scraped_at": "2026-12-23T13:58:47.519955Z"
     },
     {
       "id": "tender_loving_care_2026",
@@ -5061,15 +5061,15 @@
         "Comedy",
         "Drama"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 107,
       "certificate": "R",
-      "rating": 8.5,
+      "rating": 8.3,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 51,
+      "tomatometer_count": 83,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -5147,10 +5147,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Tender-Loving-Care/5496178?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:18:20.401445Z"
+      "scraped_at": "2026-12-23T14:01:19.411917Z"
     },
     {
       "id": "tere_bin_laden_dead_or_alive",
@@ -5259,6 +5264,12 @@
           "name": "Chirag Vora",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "shivam_pradhan",
+          "name": "Shivam Pradhan",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -5270,7 +5281,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:18:26.676094Z"
+      "scraped_at": "2026-12-23T14:01:26.535008Z"
     },
     {
       "id": "the_adults",

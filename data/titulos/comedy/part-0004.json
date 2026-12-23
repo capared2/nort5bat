@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-23T06:13:07.515094Z",
+  "updated_at": "2026-12-23T14:03:21.382803Z",
   "titles": [
     {
       "id": "1012370-lilies_of_the_field",
@@ -5580,6 +5580,12 @@
           "name": "Henry Simmons",
           "character": "",
           "image": "https://resizing.flixster.com/X_RHesfUytobdCJcwn5A6zwgPy4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/201837_v9_ba.jpg"
+        },
+        {
+          "id": "christian_kane",
+          "name": "Christian Kane",
+          "character": "",
+          "image": "https://resizing.flixster.com/QuG2YPS93zgEVP7yMDRRVZ_LM7c=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/157586_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -5592,11 +5598,19 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Taxi/8479?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/70002005?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Starz",
+          "url": "https://www.starz.com/us/en/play/23862?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-30T08:39:31.633865Z"
+      "scraped_at": "2026-12-23T14:00:04.729229Z"
     },
     {
       "id": "that_man_from_rio",
@@ -5685,6 +5699,12 @@
           "name": "Simone Renant",
           "character": "",
           "image": "https://resizing.flixster.com/NxwDUloD5y0v1rYrhYydBsNpk1w=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/59439_v9_ba.jpg"
+        },
+        {
+          "id": "milton_ribeiro",
+          "name": "Milton Ribeiro",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -5696,7 +5716,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-01T02:19:22.548331Z"
+      "scraped_at": "2026-12-23T14:02:22.576428Z"
     },
     {
       "id": "the_book_of_love",
