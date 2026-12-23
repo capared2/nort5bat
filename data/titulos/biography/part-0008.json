@@ -1,8 +1,8 @@
 {
   "genre": "biography",
   "part": 8,
-  "count": 51,
-  "updated_at": "2026-12-22T23:20:50.285418Z",
+  "count": 52,
+  "updated_at": "2026-12-23T06:18:52.255529Z",
   "titles": [
     {
       "id": "1041055-ned_kelly",
@@ -1191,6 +1191,112 @@
       "similar": [],
       "source": "rottentomatoes.com",
       "scraped_at": "2026-12-16T21:08:39.500809Z"
+    },
+    {
+      "id": "enigma_of_kaspar_hauser",
+      "url": "https://www.rottentomatoes.com/m/enigma_of_kaspar_hauser",
+      "category": "biography",
+      "type": "movie",
+      "title": "Every Man for Himself and God Against All",
+      "original_title": "Every Man for Himself and God Against All",
+      "genres": [
+        "Biography"
+      ],
+      "year": 1974,
+      "end_year": null,
+      "release_date": null,
+      "runtime_minutes": 110,
+      "certificate": null,
+      "rating": 8.4,
+      "votes": null,
+      "tomatometer": null,
+      "tomatometer_count": 23,
+      "tomatometer_certified": false,
+      "audience_score": null,
+      "audience_count": null,
+      "metascore": null,
+      "plot": "When Kaspar Hauser (Bruno S.), a young German man, is suddenly released from an existence of inexplicable confinement, he is forced into regular society. Barely capable of communicating, Hauser is exploited in a circus sideshow until he is taken under the wing of the kindhearted Professor Daumer (Walter Ladengast), who slowly helps him acclimate to conventional life, even teaching him to read and write. Despite his best efforts, however, Hauser may not be able to escape the horrors of his past.",
+      "tagline": "",
+      "poster": null,
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/t_88FAojzuGQc4TUAiSaFNbT4Y0=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8191_i_h10_ac.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/jgqZLvKQukq-fh1i8CXtnRyEFB0=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8191_i_h10_ad.jpg",
+          "caption": "Every Man for Himself and God Against All (1974)"
+        },
+        {
+          "url": "https://resizing.flixster.com/MucwTRVeAzSHUw8TlOj02KMXRcI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8191_i_h10_ac.jpg",
+          "caption": "Every Man for Himself and God Against All (1974)"
+        }
+      ],
+      "trailer": null,
+      "directors": [
+        {
+          "id": "werner_herzog",
+          "name": "Werner Herzog"
+        }
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "id": "bruno_s",
+          "name": "Bruno S.",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "brigitte_mira",
+          "name": "Brigitte Mira",
+          "character": "",
+          "image": "https://resizing.flixster.com/fpM_-TgMYaxewDlM0T8_NiPmNjk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/86954_v9_ba.jpg"
+        },
+        {
+          "id": "walter-ladengast",
+          "name": "Walter Ladengast",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "hans_musaus",
+          "name": "Hans Musaus",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "willy_semmelrogge",
+          "name": "Willy Semmelrogge",
+          "character": "",
+          "image": "https://resizing.flixster.com/U0YMQnWmLjlnEDpYaxR1F6gM0gA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/170762_v9_ba.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Michael Kroecher",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
+      "keywords": [],
+      "countries": [],
+      "languages": [],
+      "companies": [],
+      "budget": null,
+      "gross_worldwide": null,
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GWWPBMVD/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/werner-herzog-film-collection-the-enigma-of-kasper-hauser/umc.cmc.acja7rt9orgcaka1f0c2m78g?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
+      "similar": [],
+      "source": "rottentomatoes.com",
+      "scraped_at": "2026-12-23T06:18:19.444240Z"
     },
     {
       "id": "everest_the_other_side_2026",
@@ -4328,6 +4434,12 @@
           "name": "Michaël Lonsdale",
           "character": "",
           "image": "https://resizing.flixster.com/Wt0mg9gcUtF7CdA_TvuuSeWmKOU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/76516_v9_ba.jpg"
+        },
+        {
+          "id": "roberto_bisacco",
+          "name": "Roberto Bisacco",
+          "character": "",
+          "image": "https://resizing.flixster.com/yv7ktY0yO4VmUd3409inHKGGQbs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/313195_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -4339,7 +4451,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T20:43:59.504568Z"
+      "scraped_at": "2026-12-23T06:08:10.897510Z"
     },
     {
       "id": "the_eyes_of_ghana",

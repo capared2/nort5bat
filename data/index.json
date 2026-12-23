@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-12-22T23:20:52.784710Z",
-  "total_titles": 21099,
+  "generated_at": "2026-12-23T06:18:54.374307Z",
+  "total_titles": 21302,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3539,
+      "titles": 3734,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -247,10 +247,22 @@
         },
         {
           "file": "titulos/drama/part-0060.json",
-          "count": 4
+          "count": 60
+        },
+        {
+          "file": "titulos/drama/part-0061.json",
+          "count": 60
+        },
+        {
+          "file": "titulos/drama/part-0062.json",
+          "count": 60
+        },
+        {
+          "file": "titulos/drama/part-0063.json",
+          "count": 19
         }
       ],
-      "tagged": 9501
+      "tagged": 9702
     },
     {
       "genre": "comedy",
@@ -479,7 +491,7 @@
     {
       "genre": "mystery-thriller",
       "name": "Mystery & Thriller",
-      "titles": 1920,
+      "titles": 1921,
       "files": [
         {
           "file": "titulos/mystery-thriller/part-0001.json",
@@ -611,10 +623,10 @@
         },
         {
           "file": "titulos/mystery-thriller/part-0033.json",
-          "count": 3
+          "count": 4
         }
       ],
-      "tagged": 4084
+      "tagged": 4086
     },
     {
       "genre": "documentary",
@@ -999,7 +1011,7 @@
     {
       "genre": "romance",
       "name": "Romance",
-      "titles": 1597,
+      "titles": 1599,
       "files": [
         {
           "file": "titulos/romance/part-0001.json",
@@ -1107,10 +1119,10 @@
         },
         {
           "file": "titulos/romance/part-0027.json",
-          "count": 37
+          "count": 39
         }
       ],
-      "tagged": 1871
+      "tagged": 1874
     },
     {
       "genre": "adventure",
@@ -1135,7 +1147,7 @@
     {
       "genre": "crime",
       "name": "Crime",
-      "titles": 1385,
+      "titles": 1387,
       "files": [
         {
           "file": "titulos/crime/part-0001.json",
@@ -1231,10 +1243,10 @@
         },
         {
           "file": "titulos/crime/part-0024.json",
-          "count": 6
+          "count": 8
         }
       ],
-      "tagged": 1444
+      "tagged": 1446
     },
     {
       "genre": "fantasy",
@@ -1379,7 +1391,7 @@
     {
       "genre": "biography",
       "name": "Biography",
-      "titles": 470,
+      "titles": 471,
       "files": [
         {
           "file": "titulos/biography/part-0001.json",
@@ -1411,10 +1423,10 @@
         },
         {
           "file": "titulos/biography/part-0008.json",
-          "count": 51
+          "count": 52
         }
       ],
-      "tagged": 768
+      "tagged": 769
     },
     {
       "genre": "history",
@@ -1623,14 +1635,14 @@
     {
       "genre": "sports",
       "name": "Sports",
-      "titles": 40,
+      "titles": 41,
       "files": [
         {
           "file": "titulos/sports/part-0001.json",
-          "count": 40
+          "count": 41
         }
       ],
-      "tagged": 72
+      "tagged": 73
     },
     {
       "genre": "stand-up",
@@ -1666,11 +1678,11 @@
     {
       "genre": "other",
       "name": "Other",
-      "titles": 1,
+      "titles": 2,
       "files": [
         {
           "file": "titulos/other/part-0001.json",
-          "count": 1
+          "count": 2
         }
       ],
       "tagged": 21

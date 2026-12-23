@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-22T23:18:27.979387Z",
+  "updated_at": "2026-12-23T06:15:08.605917Z",
   "titles": [
     {
       "id": "1143937-best_thief_in_the_world",
@@ -4866,10 +4866,10 @@
       "release_date": null,
       "runtime_minutes": 75,
       "certificate": null,
-      "rating": 7.7,
+      "rating": 7.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 17,
+      "tomatometer_count": 18,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -4933,7 +4933,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "fang_du",
+          "name": "Fang Du",
+          "character": "",
+          "image": "https://resizing.flixster.com/roSAPXLVoT5s2HF4lDaUKFJdiuk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1194100_v9_aa.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -4948,7 +4955,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T20:43:31.640860Z"
+      "scraped_at": "2026-12-23T06:07:42.548239Z"
     },
     {
       "id": "step_mother",
@@ -5004,7 +5011,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T20:44:32.561172Z"
+      "scraped_at": "2026-12-23T06:08:43.548883Z"
     },
     {
       "id": "superior_2022",
@@ -5118,6 +5125,12 @@
           "name": "Stanley Simons",
           "character": "",
           "image": "https://resizing.flixster.com/MSuUBnDe-omP9v1VHer5QrZ_IJ0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1273857_v9_aa.jpg"
+        },
+        {
+          "id": "brendan_abbott",
+          "name": "Brendan Abbott",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -5134,7 +5147,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-30T08:35:45.104970Z"
+      "scraped_at": "2026-12-23T06:13:45.282835Z"
     },
     {
       "id": "the_big_bend",

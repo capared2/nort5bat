@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 46,
   "count": 60,
-  "updated_at": "2026-12-22T23:20:28.563675Z",
+  "updated_at": "2026-12-23T06:09:04.976445Z",
   "titles": [
     {
       "id": "1004151-christmas_story",
@@ -6065,6 +6065,12 @@
           "name": "Heather McComb",
           "character": "",
           "image": "https://resizing.flixster.com/k4on75xjAeVHrpvHlxB_MtpzGeU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/157218_v9_bb.jpg"
+        },
+        {
+          "id": "bob_dishy",
+          "name": "Bob Dishy",
+          "character": "",
+          "image": "https://resizing.flixster.com/YTfqnkA-yJuMkbtd-SaZTvrMjBY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/152876_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -6075,13 +6081,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/Stay-Tuned/9344?cmp=rt_where_to_watch"
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0CKLXSD4L/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/stay-tuned/umc.cmc.3dx7i9xs8hlsaplrrpb7sjtlu?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-11-29T20:44:09.042946Z"
+      "scraped_at": "2026-12-23T06:08:19.638141Z"
     },
     {
       "id": "the-bed-sitting-room",
