@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 13,
   "count": 14,
-  "updated_at": "2026-12-24T06:19:36.161826Z",
+  "updated_at": "2026-12-24T14:07:04.162787Z",
   "titles": [
     {
       "id": "big_fish_and_begonia",
@@ -1309,10 +1309,10 @@
       "release_date": null,
       "runtime_minutes": 111,
       "certificate": "PG",
-      "rating": 5.2,
+      "rating": 5.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 18,
+      "tomatometer_count": 41,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1406,6 +1406,12 @@
           "name": "Ken Jeong",
           "character": "",
           "image": "https://resizing.flixster.com/CHLSXaIQsHzE6jnEDAs-38m9N7E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/313030_v9_bc.jpg"
+        },
+        {
+          "id": "roger_bart",
+          "name": "Roger Bart",
+          "character": "",
+          "image": "https://resizing.flixster.com/KJbceFy8lBL10ARBNygDGTIdDlk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/82638_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1422,7 +1428,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T08:00:37.020238Z"
+      "scraped_at": "2026-12-24T14:05:22.940080Z"
     },
     {
       "id": "weathering_with_you",

@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 13,
   "count": 60,
-  "updated_at": "2026-12-23T23:11:06.467994Z",
+  "updated_at": "2026-12-24T14:05:02.288777Z",
   "titles": [
     {
       "id": "1011319-juggernaut",
@@ -6393,6 +6393,12 @@
           "name": "Chris Evans",
           "character": "",
           "image": "https://resizing.flixster.com/m1W5hUE3Oz48UiCcprRD9SDP-8E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/173489_v9_bc.jpg"
+        },
+        {
+          "id": "david_schwimmer",
+          "name": "David Schwimmer",
+          "character": "",
+          "image": "https://resizing.flixster.com/lDTiHYM6MqQ35koKaFvixRfP25E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00268T1P.jpg"
         }
       ],
       "keywords": [],
@@ -6407,13 +6413,17 @@
           "url": "https://athome.fandango.com/content/browse/details/The-Iceman/434745?cmp=rt_where_to_watch"
         },
         {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/70241593?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0HCC8YHG8/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-03T07:36:58.885460Z"
+      "scraped_at": "2026-12-24T13:59:22.684809Z"
     },
     {
       "id": "the_lives_of_others",
@@ -6529,6 +6539,12 @@
           "name": "Thomas Thieme",
           "character": "",
           "image": "https://resizing.flixster.com/Tfi84UlFbQSGzNIzDAvXvluz-MY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/167685_v9_ba.jpg"
+        },
+        {
+          "id": "hansuwe_bauer",
+          "name": "Hans-Uwe Bauer",
+          "character": "",
+          "image": "https://resizing.flixster.com/2j_6t9s_CNZ91ISFf7bWYFn821M=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/232051_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -6545,7 +6561,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T07:59:22.199902Z"
+      "scraped_at": "2026-12-24T14:04:08.095151Z"
     },
     {
       "id": "the_rover",

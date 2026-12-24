@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 27,
   "count": 39,
-  "updated_at": "2026-12-23T23:11:05.756380Z",
+  "updated_at": "2026-12-24T14:05:01.859900Z",
   "titles": [
     {
       "id": "1040325-friends",
@@ -4125,25 +4125,25 @@
         "Drama",
         "Romance"
       ],
-      "year": null,
+      "year": 1979,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 112,
       "certificate": "R",
-      "rating": 7.8,
+      "rating": 8.2,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 20,
+      "tomatometer_count": 25,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
       "plot": "Based on the novel by Gabriele d'Annunzio, this final film by revered director Luchino Visconti follows arrogant Roman aristocrat Tullio Hermil (Giancarlo Giannini) as he openly cheats on his wife, Giuliana (Laura Antonelli). Carrying on an affair with his scheming mistress, Teresa Raffo (Jennifer O'Neill), without any concern for his spouse, Tullio becomes jealous when he suspects Giuliana is having an affair of her own, leading to conflict and, ultimately, tragedy.",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/3FqCQ_M0iiLplKNNU5dzFU108qM=/300x450/v2/https://resizing.flixster.com/MfRLJR004uQWZsQwPWe5atfqpEw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFhNjEzY2E4LWY2Y2MtNDBlMi05ZThhLWY2MTIzNzlmODE1ZC5qcGc=",
+      "poster": "https://resizing.flixster.com/YvXvofMWN1LEeDYveD4I4j93UaM=/300x450/v2/https://resizing.flixster.com/kYKIJQkpNXLxCyT1kI-Uk2gD1h4=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I2Mzc0MTUwLTFmYmEtNGEyNS1iNjRlLWNmNzQyOWM5MDg1NC53ZWJw",
       "images": [
         {
-          "url": "https://resizing.flixster.com/3FqCQ_M0iiLplKNNU5dzFU108qM=/300x450/v2/https://resizing.flixster.com/MfRLJR004uQWZsQwPWe5atfqpEw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFhNjEzY2E4LWY2Y2MtNDBlMi05ZThhLWY2MTIzNzlmODE1ZC5qcGc=",
+          "url": "https://resizing.flixster.com/YvXvofMWN1LEeDYveD4I4j93UaM=/300x450/v2/https://resizing.flixster.com/kYKIJQkpNXLxCyT1kI-Uk2gD1h4=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I2Mzc0MTUwLTFmYmEtNGEyNS1iNjRlLWNmNzQyOWM5MDg1NC53ZWJw",
           "caption": ""
         },
         {
@@ -4179,7 +4179,7 @@
           "caption": "The Innocent (1976)"
         },
         {
-          "url": "https://resizing.flixster.com/sjDgjayCsbCDssNesZZ1YxgKwlk=/fit-in/705x460/v2/https://resizing.flixster.com/MfRLJR004uQWZsQwPWe5atfqpEw=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFhNjEzY2E4LWY2Y2MtNDBlMi05ZThhLWY2MTIzNzlmODE1ZC5qcGc=",
+          "url": "https://resizing.flixster.com/qp8VL1xIltINvumQmIJS_peEg1Q=/fit-in/705x460/v2/https://resizing.flixster.com/kYKIJQkpNXLxCyT1kI-Uk2gD1h4=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2I2Mzc0MTUwLTFmYmEtNGEyNS1iNjRlLWNmNzQyOWM5MDg1NC53ZWJw",
           "caption": ""
         }
       ],
@@ -4227,6 +4227,12 @@
           "name": "Massimo Girotti",
           "character": "",
           "image": "https://resizing.flixster.com/OR3Lzx70eIc9kkliMzYOAxCbMk8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/84934_v9_ba.jpg"
+        },
+        {
+          "id": "didier_haudepin",
+          "name": "Didier Haudepin",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -4235,10 +4241,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Linnocente/1428749?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-03T07:37:39.828603Z"
+      "scraped_at": "2026-12-24T14:00:00.164707Z"
     },
     {
       "id": "the_love_hypothesis",
@@ -4353,6 +4364,12 @@
           "name": "Jaboukie Young-White",
           "character": "",
           "image": "https://resizing.flixster.com/Y9aoPf9YWcnNIDwFcMZJv25RMv0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1112187_v9_bc.jpg"
+        },
+        {
+          "id": "arty_froushan",
+          "name": "Arty Froushan",
+          "character": "",
+          "image": "https://resizing.flixster.com/Jt4nAbDsxoIeOIrKR4YycyRtV7w=/120x150/v2/https://resizing.flixster.com/kIGiSt2NFJiD1eJhwj_N6OSnSR0=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvMmZhNzU1MGEtNzY4Ni00YTQzLWFmZjQtOWI1ZDkxYTdkYjlkLmpwZw=="
         }
       ],
       "keywords": [],
@@ -4369,7 +4386,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T07:59:59.361652Z"
+      "scraped_at": "2026-12-24T14:04:43.847294Z"
     },
     {
       "id": "why_did_i_get_married_again",
