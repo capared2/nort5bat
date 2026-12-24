@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 59,
   "count": 58,
-  "updated_at": "2026-12-23T23:11:26.693455Z",
+  "updated_at": "2026-12-24T06:19:36.664547Z",
   "titles": [
     {
       "id": "10007169-pied_piper",
@@ -5618,15 +5618,15 @@
       "genres": [
         "Drama"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 97,
-      "certificate": "In Theaters Dec 4",
-      "rating": 8.2,
+      "certificate": "Now Playing",
+      "rating": 7.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 24,
+      "tomatometer_count": 31,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -5726,10 +5726,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Friends-House-Is-Here/5469120?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-03T07:32:54.933724Z"
+      "scraped_at": "2026-12-24T06:18:15.724882Z"
     },
     {
       "id": "the_intruder_1962",
