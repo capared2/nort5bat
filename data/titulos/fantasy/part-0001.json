@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-24T14:07:04.132985Z",
+  "updated_at": "2026-12-24T23:01:41.129514Z",
   "titles": [
     {
       "id": "all_of_us_strangers",
@@ -6997,7 +6997,7 @@
         "Action",
         "Fantasy"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 172,
@@ -7005,7 +7005,7 @@
       "rating": 8.7,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 519,
+      "tomatometer_count": 521,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -7098,7 +7098,13 @@
           "id": "lupita_nyongo",
           "name": "Lupita Nyong'o",
           "character": "",
-          "image": "https://resizing.flixster.com/ZWjWLtV2DfTcr3lXrH0dD78FS-A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0026P53C.jpg"
+          "image": "https://resizing.flixster.com/ZnFBvQVfCDoJz75zfKWA4qKER90=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/724494_v9_bb.jpg"
+        },
+        {
+          "id": "zendaya",
+          "name": "Zendaya",
+          "character": "",
+          "image": "https://resizing.flixster.com/nxnRfgsfqhjmRTp1AQL6B3LjH9g=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/591658_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -7107,10 +7113,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Odyssey/5278771?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T08:03:28.283891Z"
+      "scraped_at": "2026-12-24T23:00:31.252474Z"
     },
     {
       "id": "thor",

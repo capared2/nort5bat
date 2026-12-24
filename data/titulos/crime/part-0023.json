@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 23,
   "count": 59,
-  "updated_at": "2026-12-24T14:07:04.426988Z",
+  "updated_at": "2026-12-24T23:01:41.826049Z",
   "titles": [
     {
       "id": "10003184-turning_point",
@@ -5550,7 +5550,7 @@
       "rating": 7.9,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 145,
+      "tomatometer_count": 158,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -5644,6 +5644,12 @@
           "name": "Victoria Moroles",
           "character": "",
           "image": "https://resizing.flixster.com/lRUSAX2u72TbbFRRgcg63e4xec0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00268RLN.jpg"
+        },
+        {
+          "id": "steve_buscemi",
+          "name": "Steve Buscemi",
+          "character": "",
+          "image": "https://resizing.flixster.com/-uTPLmcBFAd5Y23uM1IKPE6tYFg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002HJV12.jpg"
         }
       ],
       "keywords": [],
@@ -5652,10 +5658,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Only-Living-Pickpocket-in-New-York/5453717?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T08:03:44.227365Z"
+      "scraped_at": "2026-12-24T23:00:47.332003Z"
     },
     {
       "id": "the_organizer",
@@ -5744,6 +5755,12 @@
           "name": "Bernard Blier",
           "character": "",
           "image": "https://resizing.flixster.com/HAxpfh2qd7aTs46Tp8g2c6R1h_o=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72357_v9_ba.jpg"
+        },
+        {
+          "id": "raffaella_carra",
+          "name": "Raffaella Carrà",
+          "character": "",
+          "image": "https://resizing.flixster.com/u201HZ5Lti6wC_BBC6Jy-B1_bWI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/233794_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -5755,7 +5772,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T08:03:53.653290Z"
+      "scraped_at": "2026-12-24T23:00:56.802816Z"
     },
     {
       "id": "too_late_for_tears",

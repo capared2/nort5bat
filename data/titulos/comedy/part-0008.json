@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 8,
   "count": 60,
-  "updated_at": "2026-12-24T14:07:03.862457Z",
+  "updated_at": "2026-12-24T23:08:07.957509Z",
   "titles": [
     {
       "id": "10008587-beverly_hills_chihuahua",
@@ -7108,7 +7108,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "antonio_banderas",
+          "name": "Antonio Banderas",
+          "character": "",
+          "image": "https://resizing.flixster.com/uJfXZek3jss5etuCgXy67CKVtEs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0039YQJN.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -7127,7 +7134,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T20:58:27.378894Z"
+      "scraped_at": "2026-12-24T23:07:54.219396Z"
     },
     {
       "id": "the_way_way_back",

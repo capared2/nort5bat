@@ -2,7 +2,7 @@
   "genre": "biography",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-24T14:05:02.689592Z",
+  "updated_at": "2026-12-24T23:07:47.428230Z",
   "titles": [
     {
       "id": "1032970-awakenings",
@@ -5914,10 +5914,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/The-Rose-Come-Back-to-Me/5503091?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T20:55:59.897189Z"
+      "scraped_at": "2026-12-24T23:05:25.586933Z"
     },
     {
       "id": "the_seven_five",
@@ -6019,7 +6024,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T20:57:11.467038Z"
+      "scraped_at": "2026-12-24T23:06:38.971702Z"
     },
     {
       "id": "the_swimmers_2022",
