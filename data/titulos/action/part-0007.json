@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-24T23:03:42.745868Z",
+  "updated_at": "2026-12-25T14:03:50.669024Z",
   "titles": [
     {
       "id": "1008085-game_of_death",
@@ -6689,6 +6689,12 @@
           "name": "Murli Sharma",
           "character": "",
           "image": "https://resizing.flixster.com/Qc8AFaJIkjk_zvV67pmMmOhcBMc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/423095_v9_aa.jpg"
+        },
+        {
+          "id": "suhasini_maniratnam",
+          "name": "Suhasini Maniratnam",
+          "character": "",
+          "image": "https://resizing.flixster.com/L0Zc_kj36aMnKCn-mrm_rJdDm6A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/613677_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -6699,13 +6705,17 @@
       "gross_worldwide": null,
       "streaming": [
         {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/83345051?cmp=rt_where_to_watch"
+        },
+        {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0GW7D716L/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-05T08:02:28.780625Z"
+      "scraped_at": "2026-12-25T14:00:04.071134Z"
     },
     {
       "id": "turbulence_2_fear_of_flying",
@@ -6801,6 +6811,12 @@
           "name": "Peter Kelamis",
           "character": "",
           "image": "https://resizing.flixster.com/hlZWgGA369ttb7pFsvfPsSiHxE4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/171777_v9_ba.jpg"
+        },
+        {
+          "id": "jay_brazeau",
+          "name": "Jay Brazeau",
+          "character": "",
+          "image": "https://resizing.flixster.com/4rF83zo7Jmrszu4TGAK90YMPcnA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75275_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -6812,7 +6828,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-05T20:37:47.574953Z"
+      "scraped_at": "2026-12-25T14:03:47.807843Z"
     },
     {
       "id": "under_siege",
