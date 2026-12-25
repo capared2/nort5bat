@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-25T14:04:13.895582Z",
+  "updated_at": "2026-12-25T23:07:39.901945Z",
   "titles": [
     {
       "id": "10004697-eternal",
@@ -6883,6 +6883,12 @@
           "name": "Pippa Steel",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "dawn_addams",
+          "name": "Dawn Addams",
+          "character": "",
+          "image": "https://resizing.flixster.com/i5MzPMDSzv4_XAUxvlmyoSHeb-w=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/82398_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -6899,7 +6905,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:40:59.544405Z"
+      "scraped_at": "2026-12-25T23:05:02.819688Z"
     },
     {
       "id": "vampires_assistant",
@@ -7010,6 +7016,12 @@
           "name": "Ray Stevenson",
           "character": "",
           "image": "https://resizing.flixster.com/tG-K9D0wt9PZQD6AYSdSho2TxmQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/77693_v9_bb.jpg"
+        },
+        {
+          "id": "patrick_fugit",
+          "name": "Patrick Fugit",
+          "character": "",
+          "image": "https://resizing.flixster.com/aq7eRHIYzh0M-cEoJCBM4ipDoh8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/192194_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -7026,7 +7038,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:41:00.557978Z"
+      "scraped_at": "2026-12-25T23:05:03.632203Z"
     },
     {
       "id": "veronica",
@@ -7134,6 +7146,12 @@
           "name": "Ana Torrent",
           "character": "",
           "image": "https://resizing.flixster.com/bKiqHX-jpWN2UvyZPABzn4t0vy0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1786_v9_bb.jpg"
+        },
+        {
+          "id": "sonia_almarcha",
+          "name": "Sonia Almarcha",
+          "character": "",
+          "image": "https://resizing.flixster.com/GWQp1F2fcZDoXCnNPeQilSuPKeM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/494588_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -7158,7 +7176,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:41:42.593790Z"
+      "scraped_at": "2026-12-25T23:05:46.817798Z"
     },
     {
       "id": "vhs99",
@@ -7248,7 +7266,44 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "kim_abunuwara",
+          "name": "Kim Abunuwara",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "duncan_anderson",
+          "name": "Duncan Anderson",
+          "character": "",
+          "image": "https://resizing.flixster.com/L1UC154vB_WJVMgiPce66T3owBI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1891937_v9_aa.jpg"
+        },
+        {
+          "id": "kyle_bales",
+          "name": "Kyle Bales",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "verona_blue",
+          "name": "Verona Blue",
+          "character": "",
+          "image": "https://resizing.flixster.com/QWXQ2Y2dsL3E5Mc4IPIJJbQzzy0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/803282_v9_ba.jpg"
+        },
+        {
+          "id": "janna_bossier",
+          "name": "Janna Bossier",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "archeleus_crisanto",
+          "name": "Archeleus Crisanto",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -7263,7 +7318,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:42:03.617857Z"
+      "scraped_at": "2026-12-25T23:06:06.660445Z"
     },
     {
       "id": "were_all_going_to_the_worlds_fair",

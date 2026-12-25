@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-25T14:03:51.422371Z",
+  "updated_at": "2026-12-25T23:07:39.446292Z",
   "titles": [
     {
       "id": "10004275-army_of_one",
@@ -4619,7 +4619,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-05T20:39:55.198050Z"
+      "scraped_at": "2026-12-25T23:01:23.580954Z"
     },
     {
       "id": "viewer_discretion_advised_the_story_of_onlyfans_and_courtney_clenney",
@@ -4680,10 +4680,19 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0HVJS44MK/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        },
+        {
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/viewer-discretion-advised-the-story-of-onlyfans-and-courtney-clenney/umc.cmc.4whx2si3coz0g4ma2fgqc96v1?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:42:28.616482Z"
+      "scraped_at": "2026-12-25T23:06:31.915282Z"
     },
     {
       "id": "war_tapes",

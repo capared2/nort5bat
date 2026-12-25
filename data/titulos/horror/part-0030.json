@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 30,
   "count": 60,
-  "updated_at": "2026-12-25T14:03:50.624223Z",
+  "updated_at": "2026-12-25T23:07:39.868707Z",
   "titles": [
     {
       "id": "1003217-bug",
@@ -6981,6 +6981,12 @@
           "name": "Anthony Higgins",
           "character": "",
           "image": "https://resizing.flixster.com/0LN5cHoY6E1vGvOxrqEV_E6ERQA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151352_v9_ba.jpg"
+        },
+        {
+          "id": "richard-owens",
+          "name": "Richard Owens",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -7001,7 +7007,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:40:56.568318Z"
+      "scraped_at": "2026-12-25T23:04:59.528194Z"
     },
     {
       "id": "vhs94",
@@ -7097,7 +7103,44 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "anna_hopkins",
+          "name": "Anna Hopkins",
+          "character": "",
+          "image": "https://resizing.flixster.com/W_7vRAOd_xFviDXhK2KFyWXZanY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/696890_v9_ba.jpg"
+        },
+        {
+          "id": "christian_potenza",
+          "name": "Christian Potenza",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "kyal_legend",
+          "name": "Kyal Legend",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "devin_chin_cheong",
+          "name": "Devin Chin-Cheong",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "christian_lloyd",
+          "name": "Christian Lloyd",
+          "character": "",
+          "image": "https://resizing.flixster.com/_hJooohJlKo16d7nGltDClFsJec=/120x150/v2/https://resizing.flixster.com/40ffIE-AUbc1IFDWBPEPk0EGDgA=/ems.ZW1zLXByZC1hc3NldHMvY2VsZWJyaXRpZXMvN2NhYmZhOGMtMmYxMS00NGVkLWJhY2EtYTk3NzZlNWRlOWUxLmpwZw=="
+        },
+        {
+          "id": "thomas_mitchell_barnet",
+          "name": "Thomas Mitchell Barnet",
+          "character": "",
+          "image": "https://resizing.flixster.com/bJNl8ayL9le86f5TgR1IiJ3Illg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1304443_v9_aa.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -7112,7 +7155,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:42:02.524980Z"
+      "scraped_at": "2026-12-25T23:06:05.715398Z"
     },
     {
       "id": "wolves_at_the_door",

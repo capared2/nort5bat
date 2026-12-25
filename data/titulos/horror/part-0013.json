@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 13,
   "count": 60,
-  "updated_at": "2026-12-25T14:04:13.887730Z",
+  "updated_at": "2026-12-25T23:07:39.863188Z",
   "titles": [
     {
       "id": "10010785-grace",
@@ -6598,6 +6598,12 @@
           "name": "Lillith Fields",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "nancy_everhard",
+          "name": "Nancy Everhard",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -6614,7 +6620,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-05T20:42:42.106488Z"
+      "scraped_at": "2026-12-25T23:04:11.382580Z"
     },
     {
       "id": "vhs_viral",
@@ -6702,7 +6708,44 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "patrick_lawrie",
+          "name": "Patrick Lawrie",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "emilia_ares",
+          "name": "Emilia Ares",
+          "character": "",
+          "image": "https://resizing.flixster.com/1r2_H7_xOsNoH52p07emjl5OdrY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1408950_v9_aa.jpg"
+        },
+        {
+          "id": "emmy_argo",
+          "name": "Emmy Argo",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "heather_hayes",
+          "name": "Heather Hayes",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "jessica_luza",
+          "name": "Jessica Luza",
+          "character": "",
+          "image": "https://resizing.flixster.com/9aaWj_OOzjVoLZovRiJaUyuqKXM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/652946_v9_bb.jpg"
+        },
+        {
+          "id": "john_curran_2",
+          "name": "John Curran",
+          "character": "",
+          "image": "https://resizing.flixster.com/f2u_IdB-YQvVUaaxT6AWDoK-SgA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/483243_v9_ba.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -6721,7 +6764,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T07:42:04.026472Z"
+      "scraped_at": "2026-12-25T23:06:07.869034Z"
     },
     {
       "id": "wes_craven_presents_carnival_of_souls",
