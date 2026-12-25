@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 6,
   "count": 60,
-  "updated_at": "2026-12-24T23:01:40.492902Z",
+  "updated_at": "2026-12-25T06:15:19.809515Z",
   "titles": [
     {
       "id": "1046129-fugitive",
@@ -6925,6 +6925,12 @@
           "name": "Corey Hawkins",
           "character": "",
           "image": "https://resizing.flixster.com/KeEJr7xNsb5IMBjzO9YxxoT6jUw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/702699_v9_bc.jpg"
+        },
+        {
+          "id": "harry_melling",
+          "name": "Harry Melling",
+          "character": "",
+          "image": "https://resizing.flixster.com/6OCKAy1YXHzuBAIt_nhrBg41KlI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/399654_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -6935,8 +6941,12 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/The-Tragedy-of-Macbeth-2021/4416548?cmp=rt_where_to_watch"
+          "name": "Apple TV",
+          "url": "https://tv.apple.com/us/movie/the-tragedy-of-macbeth/umc.cmc.4wpfk1xmi22h3zyv4a10lj1tw?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0FBBHXG7H/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         },
         {
           "name": "Apple TV",
@@ -6945,7 +6955,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-04T21:00:43.263694Z"
+      "scraped_at": "2026-12-25T06:13:27.755471Z"
     },
     {
       "id": "thr3e",
