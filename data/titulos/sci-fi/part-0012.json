@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 12,
   "count": 60,
-  "updated_at": "2026-12-25T23:07:40.152734Z",
+  "updated_at": "2026-12-26T13:18:40.998935Z",
   "titles": [
     {
       "id": "12-to-the-moon",
@@ -7106,6 +7106,12 @@
           "name": "Don Rickles",
           "character": "",
           "image": "https://resizing.flixster.com/fZ3eZgC0DnYXIXygdU-9Hl7_oag=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/17355_v9_ba.jpg"
+        },
+        {
+          "id": "morris_ankrum",
+          "name": "Morris Ankrum",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -7116,17 +7122,13 @@
       "gross_worldwide": null,
       "streaming": [
         {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0GG5HG5ZD/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
           "name": "Apple TV",
           "url": "https://tv.apple.com/us/movie/x-the-man-with-the-x-ray-eyes/umc.cmc.5dad1rva4yxkovnhq2ghqpcsv?action=play&cmp=rt_where_to_watch&itsct=RT&itscg=30200&at=10l9IP"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T20:43:17.898012Z"
+      "scraped_at": "2026-12-26T13:18:14.526895Z"
     }
   ]
 }

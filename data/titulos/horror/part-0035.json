@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 35,
   "count": 59,
-  "updated_at": "2026-12-26T06:07:53.710194Z",
+  "updated_at": "2026-12-26T13:16:39.170051Z",
   "titles": [
     {
       "id": "1002448-birds",
@@ -6651,10 +6651,10 @@
       "release_date": null,
       "runtime_minutes": 70,
       "certificate": null,
-      "rating": 8.1,
+      "rating": 8.0,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 51,
+      "tomatometer_count": 83,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -6722,6 +6722,12 @@
           "name": "Warren William",
           "character": "",
           "image": "https://resizing.flixster.com/SLOnbKdZ7LCgXFPV0RNMIFmZWac=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/65599_v9_ba.jpg"
+        },
+        {
+          "id": "patric_knowles",
+          "name": "Patric Knowles",
+          "character": "",
+          "image": "https://resizing.flixster.com/tSsLLFSkC9Kp3sBdaP106dspjSs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/49913_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -6738,7 +6744,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T20:41:27.954203Z"
+      "scraped_at": "2026-12-26T13:16:18.974653Z"
     }
   ]
 }
