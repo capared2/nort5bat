@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-25T23:07:39.873937Z",
+  "updated_at": "2026-12-26T06:07:53.702156Z",
   "titles": [
     {
       "id": "1001428-awakening",
@@ -6580,6 +6580,12 @@
           "name": "Lionel Jeffries",
           "character": "",
           "image": "https://resizing.flixster.com/exJI7RWp26wPGzDk0wFZElH2Z_A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151445_v9_ba.jpg"
+        },
+        {
+          "id": "hugh_griffith",
+          "name": "Hugh Griffith",
+          "character": "",
+          "image": "https://resizing.flixster.com/dpOJ3HzJVavh_dnPaZcRhZDf2r0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/85580_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -6588,15 +6594,10 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0CBHBVWXP/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        }
-      ],
+      "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-06T20:38:31.886120Z"
+      "scraped_at": "2026-12-26T06:06:56.591632Z"
     },
     {
       "id": "wind_chill",
