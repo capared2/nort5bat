@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 33,
   "count": 60,
-  "updated_at": "2026-12-26T13:22:43.573633Z",
+  "updated_at": "2026-12-26T21:59:59.343172Z",
   "titles": [
     {
       "id": "10009419-mommas_man",
@@ -110,6 +110,12 @@
           "name": "Richard Edson",
           "character": "",
           "image": "https://resizing.flixster.com/0r1ZOWglr9Nug-oT1ewd7YWvjB8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/73115_v9_ba.jpg"
+        },
+        {
+          "id": "piero-arcilesi",
+          "name": "Piero Arcilesi",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -130,7 +136,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-07T08:25:47.681017Z"
+      "scraped_at": "2026-12-26T21:56:58.180837Z"
     },
     {
       "id": "1003707-casablanca",
@@ -142,7 +148,7 @@
       "genres": [
         "Drama"
       ],
-      "year": 1943,
+      "year": null,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 102,
@@ -244,6 +250,12 @@
           "name": "Conrad Veidt",
           "character": "",
           "image": "https://resizing.flixster.com/pJ3YHW6w116I_kT1xNMGrZ4OCAA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/13731_v9_ba.jpg"
+        },
+        {
+          "id": "peter_lorre",
+          "name": "Peter Lorre",
+          "character": "",
+          "image": "https://resizing.flixster.com/jk6Y3So1UOJf6TIAkJ1xl3CUGcg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/81626_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -252,19 +264,10 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [
-        {
-          "name": "Stream",
-          "url": "https://athome.fandango.com/content/browse/details/Casablanca/10969?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "HBO Max",
-          "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
-        }
-      ],
+      "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-07T08:28:03.238134Z"
+      "scraped_at": "2026-12-26T21:59:12.236888Z"
     },
     {
       "id": "1003854-champ",
@@ -352,6 +355,12 @@
           "name": "Arthur Hill",
           "character": "",
           "image": "https://resizing.flixster.com/r1bGx44v4MXQG0GzuFL-x6XRGPs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/79685_v9_bb.jpg"
+        },
+        {
+          "id": "strother_martin",
+          "name": "Strother Martin",
+          "character": "",
+          "image": "https://resizing.flixster.com/FvtdmbK7ukA1rYP4kExF2TvOo4M=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/60612_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -368,7 +377,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-07T08:28:06.715591Z"
+      "scraped_at": "2026-12-26T21:59:15.585441Z"
     },
     {
       "id": "1055873-browning_version",

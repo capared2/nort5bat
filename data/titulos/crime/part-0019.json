@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 19,
   "count": 60,
-  "updated_at": "2026-12-25T23:07:40.009177Z",
+  "updated_at": "2026-12-26T21:57:56.941970Z",
   "titles": [
     {
       "id": "10008754-flawless",
@@ -111,6 +111,12 @@
           "name": "Jonathan Aris",
           "character": "",
           "image": "https://resizing.flixster.com/hTy7Ed5x4h9y0QVBlkVEfVDcz7o=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/164623_v9_bb.jpg"
+        },
+        {
+          "id": "constantine_gregory",
+          "name": "Constantine Gregory",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -123,11 +129,19 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Flawless/141612?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/70077540?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GX3S8KPD/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-07T08:25:22.412627Z"
+      "scraped_at": "2026-12-26T21:56:34.359859Z"
     },
     {
       "id": "1044858-crime_of_passion",
