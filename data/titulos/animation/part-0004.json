@@ -2,7 +2,7 @@
   "genre": "animation",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-26T22:04:20.842127Z",
+  "updated_at": "2026-12-27T06:00:29.416696Z",
   "titles": [
     {
       "id": "1017699-robin_hood",
@@ -389,7 +389,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T02:11:53.937320Z"
+      "scraped_at": "2026-12-27T05:53:33.255685Z"
     },
     {
       "id": "1097822-running_free",
@@ -469,7 +469,14 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "robin_smith",
+          "name": "Robin Smith",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -484,7 +491,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T18:38:54.519575Z"
+      "scraped_at": "2026-12-27T06:00:16.320145Z"
     },
     {
       "id": "1195801-space_chimps",

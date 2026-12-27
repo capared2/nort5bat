@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-26T21:59:59.473493Z",
+  "updated_at": "2026-12-27T06:00:28.784363Z",
   "titles": [
     {
       "id": "10011774-chloe",
@@ -379,10 +379,16 @@
           "image": "https://resizing.flixster.com/xmh9DV4C7WR3PqjzCG4LExeuKFI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151168_v9_ba.jpg"
         },
         {
-          "id": "nathan-bexton",
+          "id": "nathan_bexton",
           "name": "Nathan Bexton",
           "character": "",
           "image": "https://resizing.flixster.com/PAeaLxfmF_S2gbq1maDFYCH-5Ew=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/76532_v9_bb.jpg"
+        },
+        {
+          "id": "laurie-fortier",
+          "name": "Laurie Fortier",
+          "character": "",
+          "image": "https://resizing.flixster.com/_BDlUY1X4RFNH7uaEzK7ym84dUI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/198386_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -395,15 +401,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/The-In-Crowd/9428?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B09VKGVHZ1/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T18:38:57.466322Z"
+      "scraped_at": "2026-12-27T06:00:19.324440Z"
     },
     {
       "id": "1116741-derailed",

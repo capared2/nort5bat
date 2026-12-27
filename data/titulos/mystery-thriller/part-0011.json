@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-26T22:04:00.508589Z",
+  "updated_at": "2026-12-27T06:00:28.828677Z",
   "titles": [
     {
       "id": "1015218-no_way_out",
@@ -328,6 +328,12 @@
           "name": "Zach English",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "raynor_scheine",
+          "name": "Raynor Scheine",
+          "character": "",
+          "image": "https://resizing.flixster.com/1fUs0s_oQUt7Wyj2CKMqU1vjMDI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/53354_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -344,7 +350,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T02:13:42.030168Z"
+      "scraped_at": "2026-12-27T05:55:22.280419Z"
     },
     {
       "id": "1052838-blown_away",
@@ -379,7 +385,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/tb66BeA3AE_GKyrckuYJKkSiQYI=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p15785_i_h10_ad.jpg",
+          "url": "https://resizing.flixster.com/izFPaOyo58vzbfjdLaqqTPc1B4w=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/177/243/thumb_39569A2C-3AB1-476A-9677-D80EBD439E46.jpg",
           "caption": ""
         },
         {
@@ -399,7 +405,13 @@
           "caption": "Blown Away (1994)"
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "wUOt9AbLOYdN",
+        "title": "Blown Away: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/177/243/thumb_39569A2C-3AB1-476A-9677-D80EBD439E46.jpg",
+        "seconds": 110,
+        "src": "https://link.theplatform.com/s/NGweTC/media/wUOt9AbLOYdN?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "stephen_hopkins",
@@ -437,6 +449,12 @@
           "name": "Suzy Amis",
           "character": "",
           "image": "https://resizing.flixster.com/td0bYhtnlZ72kNP4VA83UzKGezs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/79157_v9_ba.jpg"
+        },
+        {
+          "id": "stephi_lineburg",
+          "name": "Stephi Lineburg",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -457,7 +475,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T02:14:14.415274Z"
+      "scraped_at": "2026-12-27T05:55:54.310386Z"
     },
     {
       "id": "1081200-great_expectations",
@@ -551,6 +569,12 @@
           "name": "Anne Bancroft",
           "character": "",
           "image": "https://resizing.flixster.com/S4DBEOfYXQ0FVrOx9wf5opk66wo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/93_v9_bb.jpg"
+        },
+        {
+          "id": "robert_de_niro",
+          "name": "Robert De Niro",
+          "character": "",
+          "image": "https://resizing.flixster.com/C7n6hOb1bGNvM-VU26qEbVSMSCY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/55052_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -567,7 +591,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T18:37:17.521017Z"
+      "scraped_at": "2026-12-27T05:58:39.227226Z"
     },
     {
       "id": "abduction_2011",
