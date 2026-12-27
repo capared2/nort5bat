@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 35,
   "count": 60,
-  "updated_at": "2026-12-26T13:20:42.664996Z",
+  "updated_at": "2026-12-27T13:30:51.948719Z",
   "titles": [
     {
       "id": "11816",
@@ -98,7 +98,26 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "abby_linne",
+          "name": "Abby Linne",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "dave_davies",
+          "name": "Dave Davies",
+          "character": "",
+          "image": "https://resizing.flixster.com/cnCAOmRC7snd2H2U9U25pQRM0VE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/475220_v9_ba.jpg"
+        },
+        {
+          "id": "christina_bellantoni",
+          "name": "Christina Bellantoni",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -113,7 +132,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-08T18:43:15.370252Z"
+      "scraped_at": "2026-12-27T13:30:42.540497Z"
     },
     {
       "id": "barbara_rubin_and_the_exploding_ny_underground",
