@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-27T13:34:55.214870Z",
+  "updated_at": "2026-12-27T22:27:32.542604Z",
   "titles": [
     {
       "id": "1001428-awakening",
@@ -485,6 +485,12 @@
           "name": "Ashley B. Smith",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "rob_zabrecky",
+          "name": "Rob Zabrecky",
+          "character": "",
+          "image": "https://resizing.flixster.com/4mJgx7-M6ErfiWT-bYUr_Wl2NrA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/504815_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -501,7 +507,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-09T11:38:02.147261Z"
+      "scraped_at": "2026-12-27T22:24:43.072331Z"
     },
     {
       "id": "a_mothers_embrace",
@@ -519,10 +525,10 @@
       "release_date": null,
       "runtime_minutes": 91,
       "certificate": null,
-      "rating": null,
+      "rating": 6.4,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 9,
+      "tomatometer_count": 10,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -558,10 +564,6 @@
         {
           "url": "https://resizing.flixster.com/rvJB2MWOnw9Jka2076Kgc1MY0ZQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28598237_v_v8_ae.jpg",
           "caption": ""
-        },
-        {
-          "url": "https://resizing.flixster.com/fveAHH-Ly1ODkUs1seYNNpjpCAk=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28598237_i_h8_ac.jpg",
-          "caption": "A Mother's Embrace (2024)"
         }
       ],
       "trailer": null,
@@ -602,6 +604,12 @@
           "name": "Val Perré",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "angela_rabello",
+          "name": "Angela Rabello",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -622,7 +630,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-09T11:39:50.449251Z"
+      "scraped_at": "2026-12-27T22:26:31.984724Z"
     },
     {
       "id": "aphasia",
