@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-27T22:27:33.045695Z",
+  "updated_at": "2026-12-28T06:51:41.363069Z",
   "titles": [
     {
       "id": "1002939-boston_strangler",
@@ -910,6 +910,12 @@
           "name": "Mickey Rourke",
           "character": "",
           "image": "https://resizing.flixster.com/yI5AwqhrwR8R1WvWgGrCXJNf_VU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1505_v9_be.jpg"
+        },
+        {
+          "id": "andrew_keegan",
+          "name": "Andrew Keegan",
+          "character": "",
+          "image": "https://resizing.flixster.com/dge06Dw-6X3sxR5ZiieDhTIsBv8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/84607_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -922,15 +928,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Adverse/1670046?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Prime Video",
-          "url": "http://www.amazon.com/gp/product/B0FMD1H35G/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T03:14:32.303204Z"
+      "scraped_at": "2026-12-28T06:46:26.857540Z"
     },
     {
       "id": "all_the_money_in_the_world_2017",
@@ -1046,6 +1048,12 @@
           "name": "Timothy Hutton",
           "character": "",
           "image": "https://resizing.flixster.com/NQXbqqqsZFIJnoMrmbtAz9RjsAg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/62639_v9_bc.jpg"
+        },
+        {
+          "id": "charlie_plummer",
+          "name": "Charlie Plummer",
+          "character": "",
+          "image": "https://resizing.flixster.com/FZuX6iT_1Y2lX_AIlWTfwGuaLdI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/663324_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1058,11 +1066,15 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/All-the-Money-in-the-World/906833?cmp=rt_where_to_watch"
+        },
+        {
+          "name": "Netflix",
+          "url": "https://www.netflix.com/watch/80201987?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T03:18:18.012209Z"
+      "scraped_at": "2026-12-28T06:50:13.887786Z"
     },
     {
       "id": "bad_times_at_the_el_royale",

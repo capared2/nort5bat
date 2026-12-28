@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 42,
   "count": 60,
-  "updated_at": "2026-12-27T13:28:51.649845Z",
+  "updated_at": "2026-12-28T06:53:44.549403Z",
   "titles": [
     {
       "id": "10008660-price_of_sugar",
@@ -485,10 +485,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0H2Q5QJ9K/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T03:14:51.304734Z"
+      "scraped_at": "2026-12-28T06:46:47.108055Z"
     },
     {
       "id": "aggie",
@@ -575,7 +580,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T03:15:34.016377Z"
+      "scraped_at": "2026-12-28T06:47:29.048058Z"
     },
     {
       "id": "american_casino",
@@ -647,7 +652,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:54:39.804296Z"
+      "scraped_at": "2026-12-28T06:52:12.275748Z"
     },
     {
       "id": "antonio_lopez_1970_sex_fashion_and_disco",
