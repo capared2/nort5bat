@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 48,
   "count": 60,
-  "updated_at": "2026-12-27T22:27:32.125444Z",
+  "updated_at": "2026-12-28T23:09:07.972797Z",
   "titles": [
     {
       "id": "1096098-la_cucaracha",
@@ -361,10 +361,10 @@
       "release_date": null,
       "runtime_minutes": 102,
       "certificate": "PG-13",
-      "rating": 3.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 50,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -452,6 +452,12 @@
           "name": "Matthew Marsden",
           "character": "",
           "image": "https://resizing.flixster.com/eFBTiCXDFRyQ25yJIwMg0wiujg0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/256362_v9_bc.jpg"
+        },
+        {
+          "id": "patrick_fischler",
+          "name": "Patrick Fischler",
+          "character": "",
+          "image": "https://resizing.flixster.com/ql10n6UHT8yl2lQ0Ny0vlYMQtV8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/212189_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -476,7 +482,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:14:42.067178Z"
+      "scraped_at": "2026-12-28T22:58:41.325027Z"
     },
     {
       "id": "autumn_2006",
@@ -493,15 +499,15 @@
       "release_date": null,
       "runtime_minutes": 110,
       "certificate": null,
-      "rating": 4.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 20,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
-      "plot": "Veteran assassin Jean-Pierre (Laurent Lucas) suffers a crisis of conscience during his latest assignment. Abandoning his profession, he raises the ire of mob chieftain Noël (Michel Aumont), who must then send in a novice (Dinara Drukarova) to clean up Jean-Pierre's mess. Jean-Pierre wants a new life with Michelle (Irène Jacob), his childhood sweetheart, but Michelle's theft of a mysterious briefcase may drag him back to the world of crime.",
+      "plot": "",
       "tagline": "",
       "poster": "https://resizing.flixster.com/OPHCR7Tq97PdTJKNgPQHlUe9ZyM=/300x450/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p162625_v_v8_aa.jpg",
       "images": [
@@ -576,6 +582,12 @@
           "name": "Jean-Claude Dreyfus",
           "character": "",
           "image": "https://resizing.flixster.com/12eIBpeRM8cMneOVY1rwJXTmkoY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/149794_v9_ba.jpg"
+        },
+        {
+          "id": "samuel_dupuy",
+          "name": "Samuel Dupuy",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -587,7 +599,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:25.949407Z"
+      "scraped_at": "2026-12-28T23:02:38.194699Z"
     },
     {
       "id": "ballad_of_a_white_cow",

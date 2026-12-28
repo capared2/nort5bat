@@ -2,7 +2,7 @@
   "genre": "action",
   "part": 6,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.642360Z",
+  "updated_at": "2026-12-28T23:01:08.918439Z",
   "titles": [
     {
       "id": "1001280-assault_on_precinct_13",
@@ -1511,7 +1511,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1599,6 +1599,12 @@
           "name": "Ashley Dakin",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "jessica_debonville",
+          "name": "Jessica DeBonville",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1619,7 +1625,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:25.518236Z"
+      "scraped_at": "2026-12-28T22:46:14.418022Z"
     },
     {
       "id": "assassins",
@@ -1636,10 +1642,10 @@
       "release_date": null,
       "runtime_minutes": 132,
       "certificate": "R",
-      "rating": 3.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 49,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1719,6 +1725,12 @@
           "name": "Muse Watson",
           "character": "",
           "image": "https://resizing.flixster.com/dbvX8_M5YS37YiuxyeqBwqB9KmM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/74621_v9_ba.jpg"
+        },
+        {
+          "id": "stephen-kahan",
+          "name": "Stephen Kahan",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1735,7 +1747,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:58.613993Z"
+      "scraped_at": "2026-12-28T22:56:28.934696Z"
     },
     {
       "id": "ballistic_ecks_vs_sever",

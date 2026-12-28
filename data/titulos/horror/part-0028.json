@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 28,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:40.577517Z",
+  "updated_at": "2026-12-28T22:47:49.105665Z",
   "titles": [
     {
       "id": "1016035-patrick",
@@ -498,10 +498,10 @@
       "release_date": null,
       "runtime_minutes": 91,
       "certificate": null,
-      "rating": 5.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 13,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -595,6 +595,12 @@
           "name": "Cliff Chamberlain",
           "character": "",
           "image": "https://resizing.flixster.com/_UClT4CJWKQoFcT9CnkEibd4fRU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/619435_v9_ba.jpg"
+        },
+        {
+          "id": "ryan_onan",
+          "name": "Ryan O'Nan",
+          "character": "",
+          "image": "https://resizing.flixster.com/EU6m_cCS3LgEGSh4JeKvoLXhVr8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/542781_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -611,7 +617,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:50.975664Z"
+      "scraped_at": "2026-12-28T22:40:10.210473Z"
     },
     {
       "id": "bagman_2024",

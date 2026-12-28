@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 4,
   "count": 59,
-  "updated_at": "2026-12-27T13:28:51.182831Z",
+  "updated_at": "2026-12-28T22:47:50.531480Z",
   "titles": [
     {
       "id": "1108704-planet_of_the_apes",
@@ -159,11 +159,11 @@
       "release_date": null,
       "runtime_minutes": 104,
       "certificate": "R",
-      "rating": 6.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 45,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -256,6 +256,12 @@
           "name": "Whitney Morgan Cox",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "veda_cienfuegos",
+          "name": "Veda Cienfuegos",
+          "character": "",
+          "image": "https://resizing.flixster.com/9xTlSa3vmyvQEFr29eNLAvbBA3U=/120x150/v2/https://resizing.flixster.com/AF4t5S_66UcHMjWf_s6ohf8Wtis=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvM2U1MmUxOTgtNWEwNi00ZjAyLTgwN2EtMzFkNzNiZWNmZGI5LmpwZw=="
         }
       ],
       "keywords": [],
@@ -272,19 +278,11 @@
         {
           "name": "Prime Video",
           "url": "http://www.amazon.com/gp/product/B0B8QSFZRK/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
-        },
-        {
-          "name": "Disney+",
-          "url": "https://disneyplus.bn5x.net/c/3465016/564546/9358?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Hulu",
-          "url": "https://www.kmtrak.com/SM94M2/3HWS9F7/?uid=233&cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:38.540897Z"
+      "scraped_at": "2026-12-28T22:46:52.239641Z"
     },
     {
       "id": "automata",

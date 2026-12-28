@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 2,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:43.899641Z",
+  "updated_at": "2026-12-28T22:47:49.457141Z",
   "titles": [
     {
       "id": "10008466-deep_end",
@@ -1394,10 +1394,10 @@
       "release_date": null,
       "runtime_minutes": 124,
       "certificate": "R",
-      "rating": 3.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 23,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1485,6 +1485,12 @@
           "name": "Zach Gilford",
           "character": "",
           "image": "https://resizing.flixster.com/rq9HQRcvPeomUXuRuhturmnngA0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/495065_v9_bb.jpg"
+        },
+        {
+          "id": "erik_palladino",
+          "name": "Erik Palladino",
+          "character": "",
+          "image": "https://resizing.flixster.com/Vc142uiTLHcIHDdocfSdHK5isSQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/68327_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1496,7 +1502,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:48.848741Z"
+      "scraped_at": "2026-12-28T22:43:52.836733Z"
     },
     {
       "id": "black_dog_2024",

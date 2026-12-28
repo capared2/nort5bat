@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-27T22:29:34.138561Z",
+  "updated_at": "2026-12-28T22:47:49.133092Z",
   "titles": [
     {
       "id": "10009132-rec",
@@ -993,10 +993,10 @@
       "release_date": null,
       "runtime_minutes": 99,
       "certificate": null,
-      "rating": 6.6,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1094,7 +1094,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:56:33.481159Z"
+      "scraped_at": "2026-12-28T22:33:41.881143Z"
     },
     {
       "id": "antlers",
@@ -1209,6 +1209,12 @@
           "name": "Scott Haze",
           "character": "",
           "image": "https://resizing.flixster.com/EhSHul-tPWBwo7Ol5r0puh-oNVM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/613961_v9_bb.jpg"
+        },
+        {
+          "id": "rory_cochrane",
+          "name": "Rory Cochrane",
+          "character": "",
+          "image": "https://resizing.flixster.com/-Fs0hqHcWLReemw-IOUIpaI9zJA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151315_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1229,7 +1235,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:03.458901Z"
+      "scraped_at": "2026-12-28T22:44:39.756558Z"
     },
     {
       "id": "apartment_7a",

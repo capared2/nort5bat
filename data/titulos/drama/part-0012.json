@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 12,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:43.917966Z",
+  "updated_at": "2026-12-28T23:09:07.912490Z",
   "titles": [
     {
       "id": "1046076-home_of_our_own",
@@ -1057,10 +1057,10 @@
       "release_date": null,
       "runtime_minutes": 84,
       "certificate": null,
-      "rating": 7.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 8,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1154,6 +1154,12 @@
           "name": "Calliah Sophie Estrada",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "caesar_hartman_2",
+          "name": "Caesar Hartman",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1174,7 +1180,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:05.090947Z"
+      "scraped_at": "2026-12-28T23:04:24.887921Z"
     },
     {
       "id": "bedtime_stories_tales_of_love_and_hate",

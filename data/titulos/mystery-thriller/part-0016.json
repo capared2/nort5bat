@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 16,
   "count": 60,
-  "updated_at": "2026-12-27T22:27:32.856944Z",
+  "updated_at": "2026-12-28T22:47:49.817420Z",
   "titles": [
     {
       "id": "10009225-body_of_lies",
@@ -668,10 +668,10 @@
       "release_date": null,
       "runtime_minutes": 98,
       "certificate": "PG",
-      "rating": 6.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 19,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -743,6 +743,12 @@
           "name": "Alan King",
           "character": "",
           "image": "https://resizing.flixster.com/pyVkxDdh3G1lztMe3Z3E3awSk8I=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/2845_v9_bb.jpg"
+        },
+        {
+          "id": "chris_walken",
+          "name": "Christopher Walken",
+          "character": "",
+          "image": "https://resizing.flixster.com/fb-XEDZZDqhBNrCYKJ0yQU4sNDA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/12855_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -759,7 +765,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:14.794420Z"
+      "scraped_at": "2026-12-28T22:36:07.221190Z"
     },
     {
       "id": "beacon",

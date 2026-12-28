@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 55,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:40.050649Z",
+  "updated_at": "2026-12-28T23:01:07.929001Z",
   "titles": [
     {
       "id": "10012426-lottery",
@@ -842,10 +842,10 @@
       "release_date": null,
       "runtime_minutes": 100,
       "certificate": null,
-      "rating": 6.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 12,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -913,6 +913,12 @@
           "name": "Sanja Buric",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "miraj_grbic",
+          "name": "Miraj Grbic",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -929,7 +935,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:19.828596Z"
+      "scraped_at": "2026-12-28T22:53:54.785024Z"
     },
     {
       "id": "beyond_the_mountains_and_hills",

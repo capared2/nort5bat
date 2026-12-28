@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 59,
   "count": 58,
-  "updated_at": "2026-12-28T06:51:40.680897Z",
+  "updated_at": "2026-12-28T22:47:49.292136Z",
   "titles": [
     {
       "id": "10007169-pied_piper",
@@ -1267,10 +1267,10 @@
       "release_date": null,
       "runtime_minutes": 128,
       "certificate": null,
-      "rating": 6.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 9,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1338,6 +1338,12 @@
           "name": "Gale Sondergaard",
           "character": "",
           "image": "https://resizing.flixster.com/P8vTh-AxFadLGjNJcQN7XtLuAuI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/22662_v9_ba.jpg"
+        },
+        {
+          "id": "mikhail_rasumny",
+          "name": "Mikhail Rasumny",
+          "character": "",
+          "image": "https://resizing.flixster.com/w2xm0uAheo-hpsjzdBbiCIgX1GU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/46502_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1354,7 +1360,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:05.504277Z"
+      "scraped_at": "2026-12-28T22:40:33.450255Z"
     },
     {
       "id": "bigger_than_life",

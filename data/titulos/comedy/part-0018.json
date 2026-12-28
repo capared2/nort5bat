@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.170089Z",
+  "updated_at": "2026-12-28T22:47:49.584081Z",
   "titles": [
     {
       "id": "10007139-park",
@@ -1807,10 +1807,10 @@
       "release_date": null,
       "runtime_minutes": 95,
       "certificate": "R",
-      "rating": 5.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 144,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1898,6 +1898,12 @@
           "name": "Reg Rogers",
           "character": "",
           "image": "https://resizing.flixster.com/kQ_Pb5WrVmd-PIBEel1eM1P_Ys8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/86492_v9_bb.jpg"
+        },
+        {
+          "id": "cathy_moriarty",
+          "name": "Cathy Moriarty",
+          "character": "",
+          "image": "https://resizing.flixster.com/DYxmmrn8OtXxSUdUM6fRrV71r_k=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1204_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1914,7 +1920,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:56:53.744870Z"
+      "scraped_at": "2026-12-28T22:34:58.148187Z"
     },
     {
       "id": "betsys_wedding",

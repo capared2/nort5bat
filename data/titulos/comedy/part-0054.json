@@ -1,8 +1,8 @@
 {
   "genre": "comedy",
   "part": 54,
-  "count": 15,
-  "updated_at": "2026-12-27T22:23:26.447832Z",
+  "count": 16,
+  "updated_at": "2026-12-28T23:09:08.279534Z",
   "titles": [
     {
       "id": "1088110-ill_be_home_for_christmas",
@@ -434,10 +434,10 @@
       "release_date": null,
       "runtime_minutes": 99,
       "certificate": null,
-      "rating": 7.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -513,6 +513,12 @@
           "name": "Alyssa Kyria",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "jarred_christmas",
+          "name": "Jarred Christmas",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -529,7 +535,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:34.014853Z"
+      "scraped_at": "2026-12-28T22:54:22.418221Z"
     },
     {
       "id": "bad_day_2026",
@@ -1599,6 +1605,113 @@
       "similar": [],
       "source": "rottentomatoes.com",
       "scraped_at": "2026-12-20T12:27:19.401027Z"
+    },
+    {
+      "id": "pickleheads",
+      "url": "https://www.rottentomatoes.com/m/pickleheads",
+      "category": "comedy",
+      "type": "movie",
+      "title": "Pickleheads",
+      "original_title": "Pickleheads",
+      "genres": [
+        "Comedy"
+      ],
+      "year": null,
+      "end_year": null,
+      "release_date": null,
+      "runtime_minutes": 80,
+      "certificate": "In Theaters Jan 15, 2027",
+      "rating": null,
+      "votes": null,
+      "tomatometer": null,
+      "tomatometer_count": 0,
+      "tomatometer_certified": false,
+      "audience_score": null,
+      "audience_count": null,
+      "metascore": null,
+      "plot": "A former ping pong player tries to make a comeback through the sport of pickleball after a shameful televised loss, hoping to save his family home while confronting his past trauma and a rival player.",
+      "tagline": "",
+      "poster": "https://resizing.flixster.com/Ty0YASZwBfG7pBlWpdYgOogWOOU=/300x450/v2/https://resizing.flixster.com/TX7B2yrotgniOlBr96f4PKiYocs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE2Y2Y4MGFhLTJmN2YtNGQxYy1iNGYyLWE0ODFmODZiYzRiNy5qcGc=",
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/Ty0YASZwBfG7pBlWpdYgOogWOOU=/300x450/v2/https://resizing.flixster.com/TX7B2yrotgniOlBr96f4PKiYocs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE2Y2Y4MGFhLTJmN2YtNGQxYy1iNGYyLWE0ODFmODZiYzRiNy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/3b2FYYuTQyWc9FO9mqnPCtKQH_I=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/485/610/thumb_821B6868-4289-4B1F-8F3A-C7EE98B03A5B.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/8RxHZdCzAYVFdpGJ765ivz0dp1Y=/fit-in/705x460/v2/https://resizing.flixster.com/TX7B2yrotgniOlBr96f4PKiYocs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzE2Y2Y4MGFhLTJmN2YtNGQxYy1iNGYyLWE0ODFmODZiYzRiNy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/AA7TYDKo6TkJ9Fv2AfXDeqWlgso=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p34580224_i_h8_aa.jpg",
+          "caption": "Pickleheads (2026)"
+        }
+      ],
+      "trailer": {
+        "id": "NTqbM7AYs_al",
+        "title": "Pickleheads: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/485/610/thumb_821B6868-4289-4B1F-8F3A-C7EE98B03A5B.jpg",
+        "seconds": 129,
+        "src": "https://link.theplatform.com/s/NGweTC/media/NTqbM7AYs_al?formats=M3U+none"
+      },
+      "directors": [
+        {
+          "id": "josh_flanagan",
+          "name": "Joshua Flanagan"
+        }
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "id": "adrianne_palicki",
+          "name": "Adrianne Palicki",
+          "character": "",
+          "image": "https://resizing.flixster.com/-p96EP4JInWlOCzp4m8XuZu7HM0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/408565_v9_bb.jpg"
+        },
+        {
+          "id": "harvey_guillen",
+          "name": "Harvey Guillén",
+          "character": "",
+          "image": "https://resizing.flixster.com/-EayKbKn9grKtBrUO3tcNtbHxbQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/516817_v9_bd.jpg"
+        },
+        {
+          "id": "jared_bonner",
+          "name": "Jared Bonner",
+          "character": "",
+          "image": "https://resizing.flixster.com/GW5xRZBYC1a2cWi_MIPW3uMlYCM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1713332_v9_aa.jpg"
+        },
+        {
+          "id": "kristine_froseth",
+          "name": "Kristine Froseth",
+          "character": "",
+          "image": "https://resizing.flixster.com/wKG6X36d0N1aY5BRGRyX8v_Xpe0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0039YE80.jpg"
+        },
+        {
+          "id": "pej_vahdat",
+          "name": "Pej Vahdat",
+          "character": "",
+          "image": "https://resizing.flixster.com/C2oipc1M66wNgC8Yj0WnzU7Lxy8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/503572_v9_bc.jpg"
+        },
+        {
+          "id": "lindsey_morgan",
+          "name": "Lindsey Morgan",
+          "character": "",
+          "image": "https://resizing.flixster.com/r6XgsSlHAGW3bOJN24UXwOf_DJU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/639064_v9_bb.jpg"
+        }
+      ],
+      "keywords": [],
+      "countries": [],
+      "languages": [],
+      "companies": [],
+      "budget": null,
+      "gross_worldwide": null,
+      "streaming": [],
+      "similar": [],
+      "source": "rottentomatoes.com",
+      "scraped_at": "2026-12-28T23:07:23.708623Z"
     },
     {
       "id": "the_incredible_shrinking_woman",

@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.236987Z",
+  "updated_at": "2026-12-28T23:09:08.013680Z",
   "titles": [
     {
       "id": "1093506-war_zone",
@@ -917,10 +917,10 @@
       "release_date": null,
       "runtime_minutes": 104,
       "certificate": null,
-      "rating": 5.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1008,6 +1008,12 @@
           "name": "Hemant Kher",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "muskan_aggarwal",
+          "name": "Muskan Aggarwal",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1019,7 +1025,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:06.162192Z"
+      "scraped_at": "2026-12-28T23:04:29.396670Z"
     },
     {
       "id": "barton_fink",

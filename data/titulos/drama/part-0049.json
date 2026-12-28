@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 49,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.290145Z",
+  "updated_at": "2026-12-28T22:47:49.344473Z",
   "titles": [
     {
       "id": "10005227-finding_home",
@@ -1138,10 +1138,10 @@
       "release_date": null,
       "runtime_minutes": 93,
       "certificate": "R",
-      "rating": 4.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 23,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1229,6 +1229,12 @@
           "name": "Mira Sorvino",
           "character": "",
           "image": "https://resizing.flixster.com/HzLMA3wOOiSc5lBFxr1N_8-_KMk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/46723_v9_ba.jpg"
+        },
+        {
+          "id": "kate_walsh_2",
+          "name": "Kate Walsh",
+          "character": "",
+          "image": "https://resizing.flixster.com/K9Zp0H8MH2Hm1GYFDhUjWMXLv0E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75486_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1245,7 +1251,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:41.698257Z"
+      "scraped_at": "2026-12-28T22:38:04.743022Z"
     },
     {
       "id": "at_war",

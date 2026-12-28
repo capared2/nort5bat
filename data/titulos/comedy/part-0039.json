@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 39,
   "count": 60,
-  "updated_at": "2026-12-27T22:27:33.238194Z",
+  "updated_at": "2026-12-28T22:47:49.679700Z",
   "titles": [
     {
       "id": "1001240-arthur",
@@ -870,10 +870,10 @@
       "release_date": null,
       "runtime_minutes": 111,
       "certificate": null,
-      "rating": 5.7,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 13,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -961,6 +961,12 @@
           "name": "Billie Lourd",
           "character": "",
           "image": "https://resizing.flixster.com/sAekBlh01IdnQYSV5vLhFdtkFlc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/892971_v9_bb.jpg"
+        },
+        {
+          "id": "aisling_bea",
+          "name": "Aisling Bea",
+          "character": "",
+          "image": "https://resizing.flixster.com/AkMvaKFdMCKof4JAfI1phXCtv08=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/669093_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -981,7 +987,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:06.235861Z"
+      "scraped_at": "2026-12-28T22:35:26.001564Z"
     },
     {
       "id": "another_happy_day_2023",
@@ -1090,6 +1096,12 @@
           "name": "Hanna Dworkin",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "alex_weisman",
+          "name": "Alex Weisman",
+          "character": "",
+          "image": "https://resizing.flixster.com/C-pMufIsmN2-xLRotNtyjtPk7bE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/788021_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -1110,7 +1122,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:37.566296Z"
+      "scraped_at": "2026-12-28T22:42:59.839083Z"
     },
     {
       "id": "blow_the_man_down",

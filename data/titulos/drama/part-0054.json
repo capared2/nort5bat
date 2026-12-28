@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 54,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:40.762472Z",
+  "updated_at": "2026-12-28T23:01:07.904326Z",
   "titles": [
     {
       "id": "1095795-fire",
@@ -1389,10 +1389,10 @@
       "release_date": null,
       "runtime_minutes": 114,
       "certificate": null,
-      "rating": 7.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 24,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1480,6 +1480,12 @@
           "name": "Amy Lloyd",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "andrew_lawson",
+          "name": "Andrew Lawson",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1496,7 +1502,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:00:07.849783Z"
+      "scraped_at": "2026-12-28T22:49:03.090170Z"
     },
     {
       "id": "chain_2005",

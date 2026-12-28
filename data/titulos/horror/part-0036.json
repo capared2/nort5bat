@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 36,
   "count": 30,
-  "updated_at": "2026-12-28T06:53:45.106007Z",
+  "updated_at": "2026-12-28T22:47:49.153048Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -227,7 +227,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -307,6 +307,12 @@
           "name": "Florentine Behrend",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "patricia_benjumea",
+          "name": "Patricia Benjumea",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -323,7 +329,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:32.647556Z"
+      "scraped_at": "2026-12-28T22:46:44.896677Z"
     },
     {
       "id": "buddy_2026",

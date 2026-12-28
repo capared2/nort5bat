@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-27T22:23:26.336883Z",
+  "updated_at": "2026-12-28T23:09:08.270383Z",
   "titles": [
     {
       "id": "1006250-dragnet",
@@ -985,10 +985,10 @@
       "release_date": null,
       "runtime_minutes": 94,
       "certificate": "R",
-      "rating": 5.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 8,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1052,6 +1052,12 @@
           "name": "Michael V. Gazzo",
           "character": "",
           "image": "https://resizing.flixster.com/BZ_4UMiGsqPdOZWfH8PJxdiZRnc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/73767_v9_ba.jpg"
+        },
+        {
+          "id": "dan_shor",
+          "name": "Dan Shor",
+          "character": "",
+          "image": "https://resizing.flixster.com/uQZYzZ2ZY9KbDs2TZj7cpbc436A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/14526_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1068,7 +1074,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:48.707809Z"
+      "scraped_at": "2026-12-28T23:07:12.915328Z"
     },
     {
       "id": "barbershop",

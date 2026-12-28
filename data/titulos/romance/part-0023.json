@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:40.425931Z",
+  "updated_at": "2026-12-28T22:47:50.172368Z",
   "titles": [
     {
       "id": "1000253-adams_rib",
@@ -1328,7 +1328,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 4,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1386,6 +1386,12 @@
           "name": "Carla Gravina",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "charles_gerard_2",
+          "name": "Charles Gérard",
+          "character": "",
+          "image": "https://resizing.flixster.com/vS4cBK2yhTRXOlxnzdK0BkTVfvg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/157718_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1397,7 +1403,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:06.813007Z"
+      "scraped_at": "2026-12-28T22:35:27.223178Z"
     },
     {
       "id": "ankahi_kahaniya",
@@ -1415,10 +1421,10 @@
       "release_date": null,
       "runtime_minutes": 110,
       "certificate": null,
-      "rating": 5.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 11,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1502,6 +1508,24 @@
           "name": "Zoya Hussain",
           "character": "",
           "image": "https://resizing.flixster.com/fr1ySzYUDc6mKC1VSJwbX5bNITM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1104882_v9_aa.jpg"
+        },
+        {
+          "id": "kunal_kapoor",
+          "name": "Kunal Kapoor",
+          "character": "",
+          "image": "https://resizing.flixster.com/VxKV1Gew-0LTIO8-uoXYCJtxgvI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/91138_v9_bc.jpg"
+        },
+        {
+          "id": "nikhil_dwivedi",
+          "name": "Nikhil Dwivedi",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "palomi_ghosh",
+          "name": "Palomi Ghosh",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1518,7 +1542,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:02.752756Z"
+      "scraped_at": "2026-12-28T22:41:25.362905Z"
     },
     {
       "id": "badrinath_ki_dulhania",

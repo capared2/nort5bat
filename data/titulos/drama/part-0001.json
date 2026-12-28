@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:40.078300Z",
+  "updated_at": "2026-12-28T23:01:07.920163Z",
   "titles": [
     {
       "id": "accidental_tourist",
@@ -346,10 +346,10 @@
       "release_date": null,
       "runtime_minutes": null,
       "certificate": null,
-      "rating": 3.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -415,6 +415,12 @@
           "name": "Myles Forster",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "madeleine_heil",
+          "name": "Madeleine Heil",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -426,7 +432,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:23.943604Z"
+      "scraped_at": "2026-12-28T22:57:47.345788Z"
     },
     {
       "id": "atlantis_2019",

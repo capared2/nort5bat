@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-27T22:29:33.974807Z",
+  "updated_at": "2026-12-28T23:01:09.078108Z",
   "titles": [
     {
       "id": "10000_km",
@@ -2015,10 +2015,10 @@
       "release_date": null,
       "runtime_minutes": 96,
       "certificate": "R",
-      "rating": 5.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 47,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2106,6 +2106,12 @@
           "name": "Kat Dennings",
           "character": "",
           "image": "https://resizing.flixster.com/tx30qwg02oZ0yfxxpdxbDYINe1Q=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002G29GQ.jpg"
+        },
+        {
+          "id": "nora_dunn",
+          "name": "Nora Dunn",
+          "character": "",
+          "image": "https://resizing.flixster.com/UsYoidy7fkO4vasUd8v3Fbx5r1o=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0032GLVY.jpg"
         }
       ],
       "keywords": [],
@@ -2126,7 +2132,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:47.477821Z"
+      "scraped_at": "2026-12-28T22:43:45.037507Z"
     },
     {
       "id": "asteroid_city",
@@ -2242,6 +2248,12 @@
           "name": "Tilda Swinton",
           "character": "",
           "image": "https://resizing.flixster.com/ltIIRHHDuckoQkmy1TQl9vkxp1w=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/62507_v9_ba.jpg"
+        },
+        {
+          "id": "bryan_cranston",
+          "name": "Bryan Cranston",
+          "character": "",
+          "image": "https://resizing.flixster.com/tQ0VGVkkqEk-1mrVf91-6bBbzXY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/164311_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -2262,7 +2274,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:09.982289Z"
+      "scraped_at": "2026-12-28T22:56:32.792766Z"
     },
     {
       "id": "bad_teacher",

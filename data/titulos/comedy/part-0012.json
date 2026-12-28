@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 12,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.216073Z",
+  "updated_at": "2026-12-28T23:09:08.235901Z",
   "titles": [
     {
       "id": "1001193-around_the_world_in_80_days",
@@ -1380,10 +1380,10 @@
       "release_date": null,
       "runtime_minutes": 103,
       "certificate": "R",
-      "rating": 7.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 102,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1477,6 +1477,12 @@
           "name": "Chazz Palminteri",
           "character": "",
           "image": "https://resizing.flixster.com/Obcm3yHH4BKIlNQD0Bo39O0CPH0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00358BFK.jpg"
+        },
+        {
+          "id": "joseph_rigano",
+          "name": "Joseph Rigano",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1493,7 +1499,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:56:54.722169Z"
+      "scraped_at": "2026-12-28T22:35:00.156875Z"
     },
     {
       "id": "baby_doll",
@@ -1511,10 +1517,10 @@
       "release_date": null,
       "runtime_minutes": 114,
       "certificate": "R",
-      "rating": 8.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 22,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1582,6 +1588,12 @@
           "name": "Lonny Chapman",
           "character": "",
           "image": "https://resizing.flixster.com/i2N7tg-cj24WLduI0S17rQatA34=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/85262_v9_ba.jpg"
+        },
+        {
+          "id": "eades_hogue",
+          "name": "Eades Hogue",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1594,15 +1606,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Baby-Doll/10650?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "HBO Max",
-          "url": "https://www.hbomax.com/?utm_source=rt&utm_medium=affiliate&utm_campaign=subscribe&cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:26.107408Z"
+      "scraped_at": "2026-12-28T23:06:05.475534Z"
     },
     {
       "id": "bad_behavior",

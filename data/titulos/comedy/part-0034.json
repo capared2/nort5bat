@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 34,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.587212Z",
+  "updated_at": "2026-12-28T22:47:49.609734Z",
   "titles": [
     {
       "id": "10009169-man_in_the_chair",
@@ -1039,11 +1039,11 @@
       "release_date": null,
       "runtime_minutes": 86,
       "certificate": null,
-      "rating": 7.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 63,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1130,6 +1130,12 @@
           "name": "Anh Duong",
           "character": "",
           "image": "https://resizing.flixster.com/inKzZYtz85kYfKtwfrmqh_A290s=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/241005_v9_ba.jpg"
+        },
+        {
+          "id": "hooman_majd",
+          "name": "Hooman Majd",
+          "character": "",
+          "image": "https://resizing.flixster.com/8PeJQ6FAJDecUVqpaMYm9I-29js=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/394703_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1150,7 +1156,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:47.492500Z"
+      "scraped_at": "2026-12-28T22:47:38.404170Z"
     },
     {
       "id": "bamboozled",

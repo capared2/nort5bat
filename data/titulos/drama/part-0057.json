@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 57,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:40.641217Z",
+  "updated_at": "2026-12-28T23:09:07.997884Z",
   "titles": [
     {
       "id": "1001063-anna_karenina",
@@ -1612,10 +1612,10 @@
       "release_date": null,
       "runtime_minutes": 71,
       "certificate": null,
-      "rating": 7.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1679,6 +1679,12 @@
           "name": "Owen Moore",
           "character": "",
           "image": "https://resizing.flixster.com/C3PWLf-auPZW9TdHZmC6JewrAag=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/77258_v9_ba.jpg"
+        },
+        {
+          "id": "rafaela_ottiano",
+          "name": "Rafaela Ottiano",
+          "character": "",
+          "image": "https://resizing.flixster.com/MhaI2UEDAwn1X5AbPJ9oEwwmFFw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/105958_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1690,7 +1696,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:24.556142Z"
+      "scraped_at": "2026-12-28T22:54:12.123153Z"
     },
     {
       "id": "baby_face",
@@ -1707,10 +1713,10 @@
       "release_date": null,
       "runtime_minutes": 71,
       "certificate": null,
-      "rating": 7.9,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 20,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1782,6 +1788,12 @@
           "name": "John Wayne",
           "character": "",
           "image": "https://resizing.flixster.com/Fxgp13zXgc_yv3lipvgFhE677WM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/33545_v9_bb.jpg"
+        },
+        {
+          "id": "henry_kolker",
+          "name": "Henry Kolker",
+          "character": "",
+          "image": "https://resizing.flixster.com/w1d3z1acJWBfMSPzrKV45YQt-aA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/97096_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1798,7 +1810,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:28.723356Z"
+      "scraped_at": "2026-12-28T23:06:06.421185Z"
     },
     {
       "id": "beloved_enemy",

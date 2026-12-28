@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 23,
   "count": 60,
-  "updated_at": "2026-12-28T06:54:05.911679Z",
+  "updated_at": "2026-12-28T23:09:08.129172Z",
   "titles": [
     {
       "id": "10008678-wild_child",
@@ -1344,10 +1344,10 @@
       "release_date": null,
       "runtime_minutes": 99,
       "certificate": "PG-13",
-      "rating": 6.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 158,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1435,6 +1435,12 @@
           "name": "Romany Malco",
           "character": "",
           "image": "https://resizing.flixster.com/Zu_GHp5yEAvUE-n_C5LjClREyUY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/182456_v9_bb.jpg"
+        },
+        {
+          "id": "sigourney_weaver",
+          "name": "Sigourney Weaver",
+          "character": "",
+          "image": "https://resizing.flixster.com/ao360YSZnGP0disSTv-JM_PeF04=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1898_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1455,7 +1461,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:33.056329Z"
+      "scraped_at": "2026-12-28T23:06:18.750272Z"
     },
     {
       "id": "bar_fight",

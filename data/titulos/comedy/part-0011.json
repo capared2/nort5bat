@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.246119Z",
+  "updated_at": "2026-12-28T23:09:08.146123Z",
   "titles": [
     {
       "id": "1008942-greetings",
@@ -1302,11 +1302,11 @@
       "release_date": null,
       "runtime_minutes": 110,
       "certificate": "R",
-      "rating": 6.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 141,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1399,6 +1399,12 @@
           "name": "Bill Skarsgård",
           "character": "",
           "image": "https://resizing.flixster.com/_FTXNmOXEbRHrdClsD1ByqaZ-5E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/596590_v9_bb.jpg"
+        },
+        {
+          "id": "bella_thorne",
+          "name": "Bella Thorne",
+          "character": "",
+          "image": "https://resizing.flixster.com/nGxxuXvf2WYDNKdVQv_rcvNbjCs=/120x150/v2/https://resizing.flixster.com/keg2eCpkEQJhuRxKrHbq77RHcUs=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvMDdkYmUxODItOWU3Mi00Zjg4LWI1NDgtMzczMzJmZmVjYmMyLmpwZw=="
         }
       ],
       "keywords": [],
@@ -1415,7 +1421,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:54.577899Z"
+      "scraped_at": "2026-12-28T22:56:09.963062Z"
     },
     {
       "id": "back_in_the_day",
@@ -1432,10 +1438,10 @@
       "release_date": null,
       "runtime_minutes": 93,
       "certificate": "R",
-      "rating": 3.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 9,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1523,6 +1529,12 @@
           "name": "Jay R. Ferguson",
           "character": "",
           "image": "https://resizing.flixster.com/Wem6WdsSMugffs7zTHpS_WgO5m0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/73630_v9_bc.jpg"
+        },
+        {
+          "id": "sarah_colonna",
+          "name": "Sarah Colonna",
+          "character": "",
+          "image": "https://resizing.flixster.com/HbgoyY6G23Yc1_NQznLmxTBG2ys=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/492089_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1534,7 +1546,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:45.353344Z"
+      "scraped_at": "2026-12-28T23:07:10.283720Z"
     },
     {
       "id": "baywatch_2017",

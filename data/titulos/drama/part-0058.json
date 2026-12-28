@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 58,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:43.927029Z",
+  "updated_at": "2026-12-28T22:47:49.276035Z",
   "titles": [
     {
       "id": "10002519-breaking_point",
@@ -2270,10 +2270,10 @@
       "release_date": null,
       "runtime_minutes": 112,
       "certificate": null,
-      "rating": 4.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 7,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -2345,6 +2345,12 @@
           "name": "Audrey Totter",
           "character": "",
           "image": "https://resizing.flixster.com/C8DJL3DqS1mDLsHEeAmp19ADmdI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/6670_v9_ba.jpg"
+        },
+        {
+          "id": "lewis_stone",
+          "name": "Lewis Stone",
+          "character": "",
+          "image": "https://resizing.flixster.com/2dhgA1EkThFnXFxYnGTzyTCYPho=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/39194_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -2361,7 +2367,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:13.457442Z"
+      "scraped_at": "2026-12-28T22:45:32.842566Z"
     },
     {
       "id": "barefoot_contessa",

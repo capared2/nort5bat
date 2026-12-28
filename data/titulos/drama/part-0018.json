@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:40.097922Z",
+  "updated_at": "2026-12-28T23:01:07.939719Z",
   "titles": [
     {
       "id": "10002635-bridge_of_san_luis_rey",
@@ -1011,10 +1011,10 @@
       "release_date": null,
       "runtime_minutes": 88,
       "certificate": "R",
-      "rating": 5.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 25,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1102,6 +1102,12 @@
           "name": "Andre Royo",
           "character": "",
           "image": "https://resizing.flixster.com/45BzOTITX3BPgRuRUXnx7mp1mgs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/219645_v9_bc.jpg"
+        },
+        {
+          "id": "emmanuelle_chriqui",
+          "name": "Emmanuelle Chriqui",
+          "character": "",
+          "image": "https://resizing.flixster.com/-apXls6biWR9A0ZWHsF-mYmOxlc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/151571_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1122,7 +1128,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:07.329287Z"
+      "scraped_at": "2026-12-28T23:00:03.852352Z"
     },
     {
       "id": "believe_in_me",

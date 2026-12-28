@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 17,
   "count": 60,
-  "updated_at": "2026-12-28T06:54:05.892182Z",
+  "updated_at": "2026-12-28T23:09:08.218378Z",
   "titles": [
     {
       "id": "1213684-big_fan",
@@ -913,11 +913,11 @@
       "release_date": null,
       "runtime_minutes": 91,
       "certificate": null,
-      "rating": 6.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 42,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1006,6 +1006,12 @@
           "name": "Nic Sampson",
           "character": "",
           "image": "https://resizing.flixster.com/i19VkgTSQ6_0SVfhgszHSQN3WFk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/886828_v9_aa.jpg"
+        },
+        {
+          "id": "madeleine_sami",
+          "name": "Madeleine Sami",
+          "character": "",
+          "image": "https://resizing.flixster.com/2EESt2TimSVhEeWt7RG_ej0SArM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/293315_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -1026,7 +1032,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:26.990737Z"
+      "scraped_at": "2026-12-28T23:06:14.450687Z"
     },
     {
       "id": "banana_split_2020",

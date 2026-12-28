@@ -2,7 +2,7 @@
   "genre": "fantasy",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:45.224858Z",
+  "updated_at": "2026-12-28T22:47:48.950210Z",
   "titles": [
     {
       "id": "1007839-freaky_friday",
@@ -1706,10 +1706,10 @@
       "release_date": null,
       "runtime_minutes": 77,
       "certificate": "PG",
-      "rating": 4.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 7,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1797,6 +1797,12 @@
           "name": "Lærke Winther Andersen",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "aske_bang",
+          "name": "Aske Bang",
+          "character": "",
+          "image": "https://resizing.flixster.com/zMpil7mT7P_b2opok7sY-iV9CYY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/629812_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1817,7 +1823,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:53.440388Z"
+      "scraped_at": "2026-12-28T22:44:00.761769Z"
     },
     {
       "id": "arabian_nights_1974",

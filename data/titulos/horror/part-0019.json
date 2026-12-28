@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 19,
   "count": 60,
-  "updated_at": "2026-12-27T22:29:34.105971Z",
+  "updated_at": "2026-12-28T23:09:08.640908Z",
   "titles": [
     {
       "id": "1003758-cat_people",
@@ -512,10 +512,10 @@
       "release_date": null,
       "runtime_minutes": 91,
       "certificate": "R",
-      "rating": 4.9,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 6,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -603,6 +603,12 @@
           "name": "César Vianco",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "michel_noher",
+          "name": "Michel Noher",
+          "character": "",
+          "image": "https://resizing.flixster.com/Ijv_E2mmGcPBFtWLmNgEIEZqZ7s=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/575773_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -623,7 +629,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:11.460379Z"
+      "scraped_at": "2026-12-28T22:35:46.307765Z"
     },
     {
       "id": "awakening_the_zodiac",
@@ -641,10 +647,10 @@
       "release_date": null,
       "runtime_minutes": 100,
       "certificate": "R",
-      "rating": 5.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 12,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -738,6 +744,12 @@
           "name": "Nicholas Campbell",
           "character": "",
           "image": "https://resizing.flixster.com/ZkOuElePtOO29C_XzTHMxCpsRhE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71669_v9_bb.jpg"
+        },
+        {
+          "id": "ken_walsh",
+          "name": "Kenneth Welsh",
+          "character": "",
+          "image": "https://resizing.flixster.com/tsB_hP2Zsf-pfszCxITDDx0NLZg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/36714_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -754,7 +766,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:56.091651Z"
+      "scraped_at": "2026-12-28T23:03:45.263888Z"
     },
     {
       "id": "bad_milo",

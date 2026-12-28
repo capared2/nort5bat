@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.418163Z",
+  "updated_at": "2026-12-28T23:01:08.313670Z",
   "titles": [
     {
       "id": "10011553-surviving_crooked_lake",
@@ -828,10 +828,10 @@
       "release_date": null,
       "runtime_minutes": 97,
       "certificate": "R",
-      "rating": 3.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 8,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -919,6 +919,12 @@
           "name": "Keith David",
           "character": "",
           "image": "https://resizing.flixster.com/r0GBAqO_ABp4WpCnDWeggQeTUl0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0032GQP5.jpg"
+        },
+        {
+          "id": "michael_pare",
+          "name": "Michael Paré",
+          "character": "",
+          "image": "https://resizing.flixster.com/quTxVxQw1wzwriW22Wp4CMqu17w=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72517_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -939,7 +945,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:02.771483Z"
+      "scraped_at": "2026-12-28T22:56:22.831927Z"
     },
     {
       "id": "backtrace",

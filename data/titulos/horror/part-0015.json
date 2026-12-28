@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 15,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:45.031911Z",
+  "updated_at": "2026-12-28T23:09:08.649610Z",
   "titles": [
     {
       "id": "10012050-final",
@@ -1334,10 +1334,10 @@
       "release_date": null,
       "runtime_minutes": 89,
       "certificate": "R",
-      "rating": 6.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 17,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1427,6 +1427,12 @@
           "name": "Wass Stevens",
           "character": "",
           "image": "https://resizing.flixster.com/v8x52hHntqRfReOWE6hiN1bQH1c=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/450249_v9_bb.jpg"
+        },
+        {
+          "id": "zachary_booth",
+          "name": "Zachary Booth",
+          "character": "",
+          "image": "https://resizing.flixster.com/IvLsCVyqA9DutRisq_k4K_cTI9c=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/517481_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1447,7 +1453,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:36.274711Z"
+      "scraped_at": "2026-12-28T23:03:14.298612Z"
     },
     {
       "id": "bad_moon",

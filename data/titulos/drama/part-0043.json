@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 43,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:40.586616Z",
+  "updated_at": "2026-12-28T23:01:07.988688Z",
   "titles": [
     {
       "id": "10009138-look",
@@ -1084,10 +1084,10 @@
       "release_date": null,
       "runtime_minutes": 105,
       "certificate": null,
-      "rating": 8.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 24,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1181,6 +1181,12 @@
           "name": "Carmen Giralt",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "max_madera",
+          "name": "Max Madera",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1201,7 +1207,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:00:47.917765Z"
+      "scraped_at": "2026-12-28T22:51:28.760666Z"
     },
     {
       "id": "badge_of_betrayal_2023",

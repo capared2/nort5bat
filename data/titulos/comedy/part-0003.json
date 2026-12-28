@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-26T21:57:56.491109Z",
+  "updated_at": "2026-12-28T22:47:49.662804Z",
   "titles": [
     {
       "id": "10008290-salon",
@@ -277,10 +277,10 @@
       "release_date": null,
       "runtime_minutes": 114,
       "certificate": "PG-13",
-      "rating": 6.6,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 85,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -358,6 +358,12 @@
           "name": "John Diehl",
           "character": "",
           "image": "https://resizing.flixster.com/SmrbE5a3FrydoBs0Ag8fcN66u4A=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/75396_v9_ba.jpg"
+        },
+        {
+          "id": "shawn_hatosy",
+          "name": "Shawn Hatosy",
+          "character": "",
+          "image": "https://resizing.flixster.com/Q70GQsyuQNojvnjZAxxHvcPkBuA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/162474_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -374,7 +380,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:22.406418Z"
+      "scraped_at": "2026-12-28T22:46:06.646938Z"
     },
     {
       "id": "aziz_ansari_nightclub_comedian",

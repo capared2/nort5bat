@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.201040Z",
+  "updated_at": "2026-12-28T23:09:07.948051Z",
   "titles": [
     {
       "id": "10009890-stone_angel",
@@ -1320,10 +1320,10 @@
       "release_date": null,
       "runtime_minutes": 90,
       "certificate": "R",
-      "rating": 5.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 26,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1411,6 +1411,12 @@
           "name": "Andy Comeau",
           "character": "",
           "image": "https://resizing.flixster.com/OrKZZUhvcUkELzGbSU1Am1W6wU8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/79291_v9_ba.jpg"
+        },
+        {
+          "id": "lauren_birkell",
+          "name": "Lauren Birkell",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1427,7 +1433,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:38.639122Z"
+      "scraped_at": "2026-12-28T23:06:44.379618Z"
     },
     {
       "id": "beaches",

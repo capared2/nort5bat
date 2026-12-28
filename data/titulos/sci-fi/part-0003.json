@@ -2,7 +2,7 @@
   "genre": "sci-fi",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:39.595177Z",
+  "updated_at": "2026-12-28T23:01:07.602693Z",
   "titles": [
     {
       "id": "10004504-ultraviolet",
@@ -678,10 +678,10 @@
       "release_date": null,
       "runtime_minutes": 116,
       "certificate": "PG-13",
-      "rating": 4.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 224,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -775,6 +775,12 @@
           "name": "Charlotte Rampling",
           "character": "",
           "image": "https://resizing.flixster.com/QK7n4j0q3Ew2GLN22xH_rqt7Ai8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/11892_v9_bc.jpg"
+        },
+        {
+          "id": "michael_k_williams",
+          "name": "Michael Kenneth Williams",
+          "character": "",
+          "image": "https://resizing.flixster.com/1x9qJtQ063ZyyRnKiMGnoh1282c=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/269615_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -795,7 +801,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:00.499694Z"
+      "scraped_at": "2026-12-28T22:56:11.182463Z"
     },
     {
       "id": "beyond_skyline_2017",

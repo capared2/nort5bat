@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:41.115405Z",
+  "updated_at": "2026-12-28T23:01:08.564465Z",
   "titles": [
     {
       "id": "1037024-commitments",
@@ -525,10 +525,10 @@
       "release_date": null,
       "runtime_minutes": 108,
       "certificate": null,
-      "rating": 7.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -616,6 +616,12 @@
           "name": "Paul Saulo",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "jace_greenwood",
+          "name": "Jace Greenwood",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -636,7 +642,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:26.880419Z"
+      "scraped_at": "2026-12-28T22:57:48.282367Z"
     },
     {
       "id": "bad_company_2002",

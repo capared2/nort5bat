@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 3,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:39.888006Z",
+  "updated_at": "2026-12-28T23:09:09.052456Z",
   "titles": [
     {
       "id": "1022314-uncommon_valor",
@@ -1070,10 +1070,10 @@
       "release_date": null,
       "runtime_minutes": 105,
       "certificate": null,
-      "rating": 8.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 17,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1147,7 +1147,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:27.426350Z"
+      "scraped_at": "2026-12-28T23:08:30.916582Z"
     },
     {
       "id": "apocalypse_now",
@@ -1165,11 +1165,11 @@
       "release_date": null,
       "runtime_minutes": 147,
       "certificate": "R",
-      "rating": 9.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 150,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1248,6 +1248,12 @@
           "name": "Albert Hall",
           "character": "",
           "image": "https://resizing.flixster.com/VCW5VTrpQMMvnGqHQtVg5LXJNh0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/152048_v9_ba.jpg"
+        },
+        {
+          "id": "sam_bottoms",
+          "name": "Sam Bottoms",
+          "character": "",
+          "image": "https://resizing.flixster.com/xIIdXuaTxKZwoZFfkT_O4Me6Nn4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/57582_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1264,7 +1270,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:30.395115Z"
+      "scraped_at": "2026-12-28T22:46:39.528708Z"
     },
     {
       "id": "apocalypse_now_redux_2001",
@@ -1282,11 +1288,11 @@
       "release_date": null,
       "runtime_minutes": 202,
       "certificate": "R",
-      "rating": 9.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 98,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1373,6 +1379,12 @@
           "name": "Albert Hall",
           "character": "",
           "image": "https://resizing.flixster.com/VCW5VTrpQMMvnGqHQtVg5LXJNh0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/152048_v9_ba.jpg"
+        },
+        {
+          "id": "sam_bottoms",
+          "name": "Sam Bottoms",
+          "character": "",
+          "image": "https://resizing.flixster.com/xIIdXuaTxKZwoZFfkT_O4Me6Nn4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/57582_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1393,7 +1405,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:31.380204Z"
+      "scraped_at": "2026-12-28T22:46:57.856994Z"
     },
     {
       "id": "bodyguard_of_lies",

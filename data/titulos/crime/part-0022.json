@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 22,
   "count": 60,
-  "updated_at": "2026-12-27T22:25:28.436507Z",
+  "updated_at": "2026-12-28T23:01:08.883117Z",
   "titles": [
     {
       "id": "10004890-narrow_margin",
@@ -1748,11 +1748,11 @@
       "release_date": null,
       "runtime_minutes": 112,
       "certificate": null,
-      "rating": 8.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 39,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1823,6 +1823,12 @@
           "name": "Jean Hagen",
           "character": "",
           "image": "https://resizing.flixster.com/uaAgjBWEIJZ_3X-nQrCCkfq-wio=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/76373_v9_ba.jpg"
+        },
+        {
+          "id": "james_whitmore",
+          "name": "James Whitmore",
+          "character": "",
+          "image": "https://resizing.flixster.com/LdFycVpe1XuEOqVTYrp2shPp2RQ=/120x150/v2/https://resizing.flixster.com/lmmQBXM21pD8J711b1h-ozEfuEQ=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvZDg4NTg1NWItY2RjYy00MTU3LTlmODEtODEwZTlkMjVmMTBkLmpwZw=="
         }
       ],
       "keywords": [],
@@ -1839,7 +1845,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:48.669181Z"
+      "scraped_at": "2026-12-28T22:55:26.046864Z"
     },
     {
       "id": "bad_day_at_black_rock",

@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.497809Z",
+  "updated_at": "2026-12-28T22:47:49.636150Z",
   "titles": [
     {
       "id": "10008830-bill",
@@ -855,10 +855,10 @@
       "release_date": null,
       "runtime_minutes": 115,
       "certificate": "R",
-      "rating": 5.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 34,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -946,6 +946,12 @@
           "name": "Ezra Miller",
           "character": "",
           "image": "https://resizing.flixster.com/eVUFTEx7lz3PnrZb1Njb8XLeiZ4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/528415_v9_bc.jpg"
+        },
+        {
+          "id": "thomas_haden_church",
+          "name": "Thomas Haden Church",
+          "character": "",
+          "image": "https://resizing.flixster.com/HNZmL4xwmYvo0Nd9cENfTEcIPr8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/62347_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -962,7 +968,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:36.942315Z"
+      "scraped_at": "2026-12-28T22:42:58.606642Z"
     },
     {
       "id": "banger_sisters",

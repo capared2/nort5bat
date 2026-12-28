@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 9,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:40.088053Z",
+  "updated_at": "2026-12-28T23:01:08.021542Z",
   "titles": [
     {
       "id": "1003617-carny",
@@ -768,10 +768,10 @@
       "release_date": null,
       "runtime_minutes": 85,
       "certificate": null,
-      "rating": 7.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 33,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -859,6 +859,12 @@
           "name": "Eden Halili",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "or_barak",
+          "name": "Or Barak",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -875,7 +881,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:38.650378Z"
+      "scraped_at": "2026-12-28T22:54:53.238242Z"
     },
     {
       "id": "at_any_price_2012",

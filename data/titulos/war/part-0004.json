@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 4,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.837494Z",
+  "updated_at": "2026-12-28T23:01:08.797848Z",
   "titles": [
     {
       "id": "1065684-braveheart",
@@ -1006,10 +1006,10 @@
       "release_date": null,
       "runtime_minutes": 120,
       "certificate": "R",
-      "rating": 6.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 105,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1103,6 +1103,12 @@
           "name": "Toby Jones",
           "character": "",
           "image": "https://resizing.flixster.com/HrY3w1CMijshINlTAULcrMogN_I=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/238249_v9_bc.jpg"
+        },
+        {
+          "id": "harry_lloyd",
+          "name": "Harry Lloyd",
+          "character": "",
+          "image": "https://resizing.flixster.com/Djo56kBua3EbUjMclKYsUfzyTrs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/495641_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1115,15 +1121,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Anthropoid/813185?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/watch/80114667?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:57.491080Z"
+      "scraped_at": "2026-12-28T22:44:04.394951Z"
     },
     {
       "id": "armadillo_2010",
@@ -1141,11 +1143,11 @@
       "release_date": null,
       "runtime_minutes": 100,
       "certificate": null,
-      "rating": 7.6,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 54,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1217,7 +1219,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:00:33.954451Z"
+      "scraped_at": "2026-12-28T22:50:43.613845Z"
     },
     {
       "id": "black_book",

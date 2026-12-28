@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 42,
   "count": 60,
-  "updated_at": "2026-12-28T06:54:05.601613Z",
+  "updated_at": "2026-12-28T22:47:49.318296Z",
   "titles": [
     {
       "id": "10005104-intruder",
@@ -1261,11 +1261,11 @@
       "release_date": null,
       "runtime_minutes": 230,
       "certificate": null,
-      "rating": 8.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 51,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1372,7 +1372,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:56:39.950313Z"
+      "scraped_at": "2026-12-28T22:33:50.970594Z"
     },
     {
       "id": "apprentice",
@@ -1464,7 +1464,7 @@
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "wan_hanafi_su_2",
+          "id": "wan_hanafi_su",
           "name": "Wan Hanafi Su",
           "character": "",
           "image": "https://resizing.flixster.com/0BfQolioRrEn-sA4PqPbywJAjuU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/670839_v9_aa.jpg"
@@ -1486,6 +1486,12 @@
           "name": "Nickson Cheng",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "crispian_chan",
+          "name": "Crispian Chan",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1502,7 +1508,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:45.697699Z"
+      "scraped_at": "2026-12-28T22:47:48.871226Z"
     },
     {
       "id": "before_i_disappear_2014",

@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-28T06:54:05.452201Z",
+  "updated_at": "2026-12-28T22:47:50.199663Z",
   "titles": [
     {
       "id": "10008611-my_best_friends_girl",
@@ -1317,11 +1317,11 @@
       "release_date": null,
       "runtime_minutes": 96,
       "certificate": "PG-13",
-      "rating": 6.6,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 61,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1414,6 +1414,12 @@
           "name": "Kelly Lamor Wilson",
           "character": "",
           "image": "https://resizing.flixster.com/e1ZFnctS4nhwH7o1KJ37mFaDGXc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/989298_v9_aa.jpg"
+        },
+        {
+          "id": "courtnee_carter",
+          "name": "Courtnee Carter",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1430,7 +1436,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:21.917828Z"
+      "scraped_at": "2026-12-28T22:46:03.820922Z"
     },
     {
       "id": "beautician_and_the_beast",

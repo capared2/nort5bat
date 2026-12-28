@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 26,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.556212Z",
+  "updated_at": "2026-12-28T22:47:50.055984Z",
   "titles": [
     {
       "id": "10012058-prodigal_sons",
@@ -355,10 +355,10 @@
       "release_date": null,
       "runtime_minutes": 115,
       "certificate": "PG",
-      "rating": 8.8,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 30,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -418,6 +418,12 @@
           "name": "Edith Frank",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "margot_frank",
+          "name": "Margot Frank",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -434,7 +440,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:14.525706Z"
+      "scraped_at": "2026-12-28T22:41:36.029433Z"
     },
     {
       "id": "blind_spot_hitlers_secretary",

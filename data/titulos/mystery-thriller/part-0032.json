@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 32,
   "count": 60,
-  "updated_at": "2026-12-26T22:04:00.515432Z",
+  "updated_at": "2026-12-28T23:01:08.352129Z",
   "titles": [
     {
       "id": "014dffa4-331e-3390-bde9-ef4ed16ecde8",
@@ -208,17 +208,17 @@
       "rating": 7.6,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 48,
-      "tomatometer_certified": false,
+      "tomatometer_count": 95,
+      "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
       "plot": "From Luca Guadagnino comes the story of OpenAI and the two decade artificial intelligence arms race. When computer scientist Ilya Sutskever (Yura Borisov) and AI pioneer Professor Geoffrey Hinton (Mark Rylance) make a breakthrough they are certain will alter humanity forever, the most prominent figures in Silicon Valley race to become a part of their vision. Years later, after a chance meeting with Sam Altman (Andrew Garfield), Ilya and a group of idealistic entrepreneurs create OpenAI with backing from Elon Musk (Ike Barinholtz) and assistance from engineer Mira Murati (Monica Barbaro). As generative AI transforms from theory into reality, the company becomes more powerful and more valuable than anyone imagined, and Ilya must determine who he can trust with this immensely important technology, waging a battle over the fate of humanity.",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/HQWDk_yVuJIRRlajmkiJWvmX11Q=/300x450/v2/https://resizing.flixster.com/Essmqoj5s4VwkMEgR_EleibDdHY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzA0ZTQyM2ZkLTJiYzAtNGEzNi04OTIxLTlhNzQyNzRhZWYwZi5qcGc=",
+      "poster": "https://resizing.flixster.com/BocCkd2_TbNVLG5eI2fwEyXqtvY=/300x450/v2/https://resizing.flixster.com/N5TzMQmqx300CY401yvvVEedLsI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ZjY2Y2ODcyLTg5ODEtNGFjMC05NWQ1LTFiZmU3NTVjMjY5NS5qcGc=",
       "images": [
         {
-          "url": "https://resizing.flixster.com/HQWDk_yVuJIRRlajmkiJWvmX11Q=/300x450/v2/https://resizing.flixster.com/Essmqoj5s4VwkMEgR_EleibDdHY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzA0ZTQyM2ZkLTJiYzAtNGEzNi04OTIxLTlhNzQyNzRhZWYwZi5qcGc=",
+          "url": "https://resizing.flixster.com/BocCkd2_TbNVLG5eI2fwEyXqtvY=/300x450/v2/https://resizing.flixster.com/N5TzMQmqx300CY401yvvVEedLsI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ZjY2Y2ODcyLTg5ODEtNGFjMC05NWQ1LTFiZmU3NTVjMjY5NS5qcGc=",
           "caption": ""
         },
         {
@@ -227,6 +227,10 @@
         },
         {
           "url": "https://resizing.flixster.com/9wOWRc4B6rlZVQfXJ71wHh5P_Bc=/fit-in/705x460/v2/https://resizing.flixster.com/kGZR65IpCxrlHGhXO4ehZCJ30F8=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2RhYjBjMGQ4LWRiNjItNDdjOC05NGMyLTMwNDg5YzJlZTcwZi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/xv4chgYQkwRsWYsxNf4wj-HiZxQ=/fit-in/705x460/v2/https://resizing.flixster.com/N5TzMQmqx300CY401yvvVEedLsI=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ZjY2Y2ODcyLTg5ODEtNGFjMC05NWQ1LTFiZmU3NTVjMjY5NS5qcGc=",
           "caption": ""
         },
         {
@@ -282,6 +286,12 @@
           "name": "Mark Rylance",
           "character": "",
           "image": "https://resizing.flixster.com/8UE2ckZnmLs7m1YUHDtEVu0rdTU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43391_v9_ba.jpg"
+        },
+        {
+          "id": "ike-barinholtz",
+          "name": "Ike Barinholtz",
+          "character": "",
+          "image": "https://resizing.flixster.com/_gLDqVx8m5wzed9Gk5UBMWBDblI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00325C6Z.jpg"
         }
       ],
       "keywords": [],
@@ -290,10 +300,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Artificial/5510889?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:09.409320Z"
+      "scraped_at": "2026-12-28T22:52:36.776394Z"
     },
     {
       "id": "bad_apples_2025",

@@ -2,7 +2,7 @@
   "genre": "music",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.294919Z",
+  "updated_at": "2026-12-28T23:09:08.980492Z",
   "titles": [
     {
       "id": "10006490",
@@ -646,10 +646,10 @@
       "release_date": null,
       "runtime_minutes": 89,
       "certificate": "R",
-      "rating": 6.6,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 16,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -737,6 +737,12 @@
           "name": "Darryl McDaniels",
           "character": "",
           "image": "https://resizing.flixster.com/i-QMqi9JiLj-CojpCDMhPEtMqPw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/106955_v9_bc.jpg"
+        },
+        {
+          "id": "ben_stiller",
+          "name": "Ben Stiller",
+          "character": "",
+          "image": "https://resizing.flixster.com/foMARKsi058mgsCTZJrJjArodsA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002Q9B51.jpg"
         }
       ],
       "keywords": [],
@@ -748,7 +754,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:01.971997Z"
+      "scraped_at": "2026-12-28T23:04:23.848695Z"
     },
     {
       "id": "bang_the_bert_berns_story",

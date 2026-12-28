@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 10,
   "count": 60,
-  "updated_at": "2026-12-27T13:32:53.007259Z",
+  "updated_at": "2026-12-28T23:01:08.342882Z",
   "titles": [
     {
       "id": "1017502-revenge",
@@ -754,11 +754,11 @@
       "release_date": null,
       "runtime_minutes": 109,
       "certificate": "PG-13",
-      "rating": 7.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 48,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -829,6 +829,12 @@
           "name": "Stuart Pankin",
           "character": "",
           "image": "https://resizing.flixster.com/SDNyxqOuv1pdQsB4c3WcIDYIhBQ=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1306_v9_ba.jpg"
+        },
+        {
+          "id": "brian_mcnamara",
+          "name": "Brian McNamara",
+          "character": "",
+          "image": "https://resizing.flixster.com/AXaZVlBVPWwexS2LpW3i2avED8I=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/86644_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -849,7 +855,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:59.399586Z"
+      "scraped_at": "2026-12-28T22:48:28.401482Z"
     },
     {
       "id": "assassin_club",

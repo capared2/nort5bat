@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 22,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:41.605688Z",
+  "updated_at": "2026-12-28T23:01:08.161702Z",
   "titles": [
     {
       "id": "10011736-suck",
@@ -1225,7 +1225,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1293,6 +1293,12 @@
           "name": "Eric Stanze",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "dj_vivona",
+          "name": "D.J. Vivona",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1309,7 +1315,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:10.522875Z"
+      "scraped_at": "2026-12-28T22:45:05.935058Z"
     },
     {
       "id": "asphyx",
@@ -1624,6 +1630,12 @@
           "name": "Norman Lloyd",
           "character": "",
           "image": "https://resizing.flixster.com/VcAc8tZHYUCUtS0I9vlGkH_ysGk=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/155371_v9_ba.jpg"
+        },
+        {
+          "id": "john_hillerman",
+          "name": "John Hillerman",
+          "character": "",
+          "image": "https://resizing.flixster.com/k2QAw7kRVWvfvHJmWS104F5hAVA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/153283_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1640,7 +1652,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:02.997142Z"
+      "scraped_at": "2026-12-28T22:59:42.577639Z"
     },
     {
       "id": "beast_within",

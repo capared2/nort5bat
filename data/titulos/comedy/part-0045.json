@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 45,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.596413Z",
+  "updated_at": "2026-12-28T23:09:08.137946Z",
   "titles": [
     {
       "id": "10009001-the_freshman",
@@ -712,10 +712,10 @@
       "release_date": null,
       "runtime_minutes": 99,
       "certificate": "PG",
-      "rating": 4.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 19,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -787,6 +787,12 @@
           "name": "Joe Pantoliano",
           "character": "",
           "image": "https://resizing.flixster.com/Uo26eHj31_iWvb1OaLZSORGJdRI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/32287_v9_bb.jpg"
+        },
+        {
+          "id": "brian_haley",
+          "name": "Brian Haley",
+          "character": "",
+          "image": "https://resizing.flixster.com/1dPXJ5NF8moSIcJdGP9IMklDafs=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/713_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -807,7 +813,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:36.930877Z"
+      "scraped_at": "2026-12-28T23:06:27.448235Z"
     },
     {
       "id": "barefoot_in_the_park",

@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 24,
   "count": 60,
-  "updated_at": "2026-12-27T22:27:32.866489Z",
+  "updated_at": "2026-12-28T22:47:49.874674Z",
   "titles": [
     {
       "id": "1052200-dream_lover",
@@ -399,10 +399,10 @@
       "release_date": null,
       "runtime_minutes": 100,
       "certificate": "PG",
-      "rating": 5.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 8,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -474,6 +474,12 @@
           "name": "Clare Kelly",
           "character": "",
           "image": "https://resizing.flixster.com/sHHAE0nmNHOy3RP7ir-9fB-K2l8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/120974_v9_aa.jpg"
+        },
+        {
+          "id": "hana_maria_pravda",
+          "name": "Hana Maria Pravda",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -494,7 +500,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:09.788083Z"
+      "scraped_at": "2026-12-28T22:35:45.364790Z"
     },
     {
       "id": "basic_instinct",

@@ -2,7 +2,7 @@
   "genre": "documentary",
   "part": 9,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.603081Z",
+  "updated_at": "2026-12-28T23:09:08.904318Z",
   "titles": [
     {
       "id": "1136293-lightning_in_a_bottle",
@@ -530,11 +530,11 @@
       "release_date": null,
       "runtime_minutes": 100,
       "certificate": "PG",
-      "rating": 6.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 157,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -619,6 +619,18 @@
           "name": "Bill Clinton",
           "character": "",
           "image": "https://resizing.flixster.com/JxaIRnTzkwsSjx-0BladgZOiMUA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/335_v9_bc.jpg"
+        },
+        {
+          "id": "al_franken",
+          "name": "Al Franken",
+          "character": "",
+          "image": "https://resizing.flixster.com/6ZQSlDyHQTWvujlDTAChlb3K0mM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/2622_v9_ba.jpg"
+        },
+        {
+          "id": "chris_hayes_4",
+          "name": "Chris Hayes",
+          "character": "",
+          "image": "https://resizing.flixster.com/ikixXj4K-F-FgoozDY9GSyN-XiU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/640918_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -635,7 +647,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:56:41.275038Z"
+      "scraped_at": "2026-12-28T23:08:31.777490Z"
     },
     {
       "id": "an_unknown_compelling_force",
@@ -655,7 +667,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 4,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -716,7 +728,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:56:47.775392Z"
+      "scraped_at": "2026-12-28T22:34:38.389175Z"
     },
     {
       "id": "anonymous_sister",
@@ -733,10 +745,10 @@
       "release_date": null,
       "runtime_minutes": 94,
       "certificate": null,
-      "rating": 8.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -838,7 +850,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:26.456313Z"
+      "scraped_at": "2026-12-28T22:42:08.458320Z"
     },
     {
       "id": "assholes_a_theory",
@@ -855,10 +867,10 @@
       "release_date": null,
       "runtime_minutes": 81,
       "certificate": null,
-      "rating": 6.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 8,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -917,7 +929,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:04.881646Z"
+      "scraped_at": "2026-12-28T22:56:28.570671Z"
     },
     {
       "id": "athlete_a",
@@ -934,11 +946,11 @@
       "release_date": null,
       "runtime_minutes": 103,
       "certificate": "PG-13",
-      "rating": 8.4,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 60,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1033,7 +1045,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:14:35.818415Z"
+      "scraped_at": "2026-12-28T22:58:26.734357Z"
     },
     {
       "id": "black_power_a_british_story_of_resistance",

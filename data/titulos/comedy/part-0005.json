@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:39.155826Z",
+  "updated_at": "2026-12-28T23:09:08.164023Z",
   "titles": [
     {
       "id": "action_point",
@@ -295,10 +295,10 @@
       "release_date": null,
       "runtime_minutes": 98,
       "certificate": null,
-      "rating": 6.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 18,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -386,6 +386,12 @@
           "name": "Ivan Kaye",
           "character": "",
           "image": "https://resizing.flixster.com/oKMyQZ6pFXBet07tObj96OUZ9fA=/120x150/v2/https://resizing.flixster.com/dpn99uqxMnh7Joj-zJiAs-Kj1PU=/ems.ZW1zLXByZC1hc3NldHMvY2VsZWJyaXRpZXMvZGM1NTRkOWEtNDEwZC00MmQ5LTllOTEtZjdkZDk1MDM4NzJjLnBuZw=="
+        },
+        {
+          "id": "tadhg_murphy",
+          "name": "Tadhg Murphy",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -406,7 +412,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:28.419411Z"
+      "scraped_at": "2026-12-28T22:46:44.709485Z"
     },
     {
       "id": "babes",
@@ -423,11 +429,11 @@
       "release_date": null,
       "runtime_minutes": 104,
       "certificate": "R",
-      "rating": 7.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 125,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -520,6 +526,12 @@
           "name": "Oliver Platt",
           "character": "",
           "image": "https://resizing.flixster.com/cZEK7xENJ0avZGWhEWpePDaU1L0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00330V76.jpg"
+        },
+        {
+          "id": "stephan_james",
+          "name": "Stephan James",
+          "character": "",
+          "image": "https://resizing.flixster.com/PfwvF2c-4E7euj0Lzwnd2nCHC90=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/645135_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -540,7 +552,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:22.049233Z"
+      "scraped_at": "2026-12-28T23:05:32.265505Z"
     },
     {
       "id": "bad_moms",

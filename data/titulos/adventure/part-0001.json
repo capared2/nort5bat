@@ -2,7 +2,7 @@
   "genre": "adventure",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-27T22:23:27.347995Z",
+  "updated_at": "2026-12-28T23:01:08.592675Z",
   "titles": [
     {
       "id": "1001425-aviator",
@@ -995,11 +995,11 @@
       "release_date": null,
       "runtime_minutes": 97,
       "certificate": "PG-13",
-      "rating": 7.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 150,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1096,7 +1096,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:00:11.747183Z"
+      "scraped_at": "2026-12-28T22:49:22.254402Z"
     },
     {
       "id": "around_the_world_under_the_sea",
@@ -1113,10 +1113,10 @@
       "release_date": null,
       "runtime_minutes": 117,
       "certificate": "G",
-      "rating": 4.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1188,6 +1188,12 @@
           "name": "Keenan Wynn",
           "character": "",
           "image": "https://resizing.flixster.com/z6QX2mDZKbmKNA4e8lU48paTWuU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/36293_v9_ba.jpg"
+        },
+        {
+          "id": "marshall_thompson",
+          "name": "Marshall Thompson",
+          "character": "",
+          "image": "https://resizing.flixster.com/sn-cOHIBPPoAUrjrFeN051CKT8g=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/43540_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1204,7 +1210,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:00:45.897374Z"
+      "scraped_at": "2026-12-28T22:51:22.260245Z"
     },
     {
       "id": "arthur_the_king",
@@ -1319,6 +1325,12 @@
           "name": "Ali Suliman",
           "character": "",
           "image": "https://resizing.flixster.com/asv9PmH_T7jgVMGaJEYBOX08C9Y=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/444562_v9_bc.jpg"
+        },
+        {
+          "id": "juliet_rylance",
+          "name": "Juliet Rylance",
+          "character": "",
+          "image": "https://resizing.flixster.com/mflSYUQmioMw1uQJf5YOQNlG4U4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/659467_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1339,7 +1351,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:07.247230Z"
+      "scraped_at": "2026-12-28T22:52:18.458712Z"
     },
     {
       "id": "atanarjuat_the_fast_runner_2002",

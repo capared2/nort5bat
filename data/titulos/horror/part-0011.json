@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 11,
   "count": 60,
-  "updated_at": "2026-12-28T06:54:05.359089Z",
+  "updated_at": "2026-12-28T23:09:08.667988Z",
   "titles": [
     {
       "id": "10008606-eye",
@@ -1448,10 +1448,10 @@
       "release_date": null,
       "runtime_minutes": 93,
       "certificate": "R",
-      "rating": 5.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 80,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1539,6 +1539,12 @@
           "name": "Marion Lambert",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "ali_marhyar",
+          "name": "Ali Marhyar",
+          "character": "",
+          "image": "https://resizing.flixster.com/xByGeFSfipOJwIb3jDIN0uXBJt8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/599431_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1555,7 +1561,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:01:13.020357Z"
+      "scraped_at": "2026-12-28T22:52:58.574784Z"
     },
     {
       "id": "avp2",
@@ -1575,10 +1581,10 @@
       "release_date": null,
       "runtime_minutes": 94,
       "certificate": "R",
-      "rating": 3.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 77,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1670,6 +1676,18 @@
           "name": "Johnny Lewis",
           "character": "",
           "image": "https://resizing.flixster.com/6wHaXmJ7sDWqtaOTxGprQEaAeO0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/295925_v9_ba.jpg"
+        },
+        {
+          "id": "ariel_gade",
+          "name": "Ariel Gade",
+          "character": "",
+          "image": "https://resizing.flixster.com/qaXs2qRse5eCpTomy_wOhpSd4Hc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/329004_v9_ba.jpg"
+        },
+        {
+          "id": "kristen-hager",
+          "name": "Kristen Hager",
+          "character": "",
+          "image": "https://resizing.flixster.com/XE-3ONHvrGEDCwB_pA-Gje8HjmY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/512734_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1686,7 +1704,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:48.952977Z"
+      "scraped_at": "2026-12-28T23:03:36.074305Z"
     },
     {
       "id": "bark_2023",

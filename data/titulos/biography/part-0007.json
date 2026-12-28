@@ -2,7 +2,7 @@
   "genre": "biography",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-27T22:23:27.178638Z",
+  "updated_at": "2026-12-28T23:01:08.966696Z",
   "titles": [
     {
       "id": "1006527-elephant_man",
@@ -750,10 +750,10 @@
       "release_date": null,
       "runtime_minutes": 133,
       "certificate": "PG",
-      "rating": 4.5,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -817,6 +817,12 @@
           "name": "Gabriel Macht",
           "character": "",
           "image": "https://resizing.flixster.com/8XLYRPGJ5jh1DhHahCPW3V2GCdI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/169884_v9_bb.jpg"
+        },
+        {
+          "id": "peter-giles",
+          "name": "Peter Giles",
+          "character": "",
+          "image": "https://resizing.flixster.com/vH1ZvzO6S25P8jzP8Y_DCZyZVKg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/169882_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -833,7 +839,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:01.847680Z"
+      "scraped_at": "2026-12-28T22:59:41.572983Z"
     },
     {
       "id": "bel_borba_aqui",

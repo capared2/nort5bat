@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 40,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:43.909292Z",
+  "updated_at": "2026-12-28T23:01:07.980672Z",
   "titles": [
     {
       "id": "10006007-the_second_chance",
@@ -857,10 +857,10 @@
       "release_date": null,
       "runtime_minutes": 96,
       "certificate": "R",
-      "rating": 5.9,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 86,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -948,6 +948,12 @@
           "name": "Judy Parfitt",
           "character": "",
           "image": "https://resizing.flixster.com/MT9SVudUCSBstqMY8s2NvUsAgQI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72958_v9_bb.jpg"
+        },
+        {
+          "id": "sean_harris",
+          "name": "Sean Harris",
+          "character": "",
+          "image": "https://resizing.flixster.com/9WkR5u7ohh61dXUC3tudv5C0qJM=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/279537_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -964,7 +970,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:02:14.843779Z"
+      "scraped_at": "2026-12-28T22:56:59.278071Z"
     },
     {
       "id": "bagdad_cafe",

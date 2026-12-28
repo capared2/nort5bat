@@ -2,7 +2,7 @@
   "genre": "history",
   "part": 1,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:39.413090Z",
+  "updated_at": "2026-12-28T22:47:50.449124Z",
   "titles": [
     {
       "id": "10007415-amazing_grace",
@@ -887,10 +887,10 @@
       "release_date": null,
       "runtime_minutes": 145,
       "certificate": "PG",
-      "rating": 6.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 12,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -962,6 +962,12 @@
           "name": "John Colicos",
           "character": "",
           "image": "https://resizing.flixster.com/z3ZaerFN0FiXTs4O6bdtxknKKhI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/83065_v9_ba.jpg"
+        },
+        {
+          "id": "michael_hordern",
+          "name": "Michael Hordern",
+          "character": "",
+          "image": "https://resizing.flixster.com/jTS3ezvWh9W5YxOpJBngWQevYa4=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/153458_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -978,7 +984,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:15.402235Z"
+      "scraped_at": "2026-12-28T22:41:17.356589Z"
     },
     {
       "id": "apollo_13",
@@ -1093,6 +1099,12 @@
           "name": "Ed Harris",
           "character": "",
           "image": "https://resizing.flixster.com/FV8MMQEwFAZcaeNJ0PlbtWLs7ZE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/71839_v9_bb.jpg"
+        },
+        {
+          "id": "kathleen_quinlan",
+          "name": "Kathleen Quinlan",
+          "character": "",
+          "image": "https://resizing.flixster.com/8Rd77QSgwmCWCvUB7NirIqCYPco=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1402_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1109,7 +1121,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:35.295883Z"
+      "scraped_at": "2026-12-28T22:46:47.989338Z"
     },
     {
       "id": "bigger",

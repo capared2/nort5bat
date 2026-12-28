@@ -2,7 +2,7 @@
   "genre": "romance",
   "part": 21,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.932300Z",
+  "updated_at": "2026-12-28T22:47:50.181651Z",
   "titles": [
     {
       "id": "1007105-far_from_the_madding_crowd",
@@ -1176,10 +1176,10 @@
       "release_date": null,
       "runtime_minutes": 96,
       "certificate": null,
-      "rating": 7.3,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 11,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1255,6 +1255,12 @@
           "name": "Sebastian Chacon",
           "character": "",
           "image": "https://resizing.flixster.com/GLGinuJv1cJZLH5T27eAK_C2y7Q=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1371514_v9_ba.jpg"
+        },
+        {
+          "id": "kaelyn_ambert_gonzalez",
+          "name": "Kaelyn Ambert-Gonzalez",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1275,7 +1281,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:57:38.406982Z"
+      "scraped_at": "2026-12-28T22:38:01.354893Z"
     },
     {
       "id": "another_man_another_chance",
@@ -1292,10 +1298,10 @@
       "release_date": null,
       "runtime_minutes": 132,
       "certificate": "PG",
-      "rating": 5.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 5,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1367,6 +1373,12 @@
           "name": "Susan Tyrrell",
           "character": "",
           "image": "https://resizing.flixster.com/X_wkp2m4EYwHQSrK3AUTbLMQ5S0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/60970_v9_ba.jpg"
+        },
+        {
+          "id": "rossie_harris",
+          "name": "Rossie Harris",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1383,7 +1395,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:38.467928Z"
+      "scraped_at": "2026-12-28T22:43:17.013018Z"
     },
     {
       "id": "better_than_sex",

@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 33,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:41.595181Z",
+  "updated_at": "2026-12-28T23:09:08.658279Z",
   "titles": [
     {
       "id": "10006940-silk",
@@ -930,10 +930,10 @@
       "release_date": null,
       "runtime_minutes": 91,
       "certificate": null,
-      "rating": 6.7,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 21,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1027,6 +1027,12 @@
           "name": "Grant Masters",
           "character": "",
           "image": "https://resizing.flixster.com/5_oWwnXsfr9Z_ZfBPHtEeYD87JY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/247122_v9_aa.jpg"
+        },
+        {
+          "id": "kris_saddler",
+          "name": "Kris Saddler",
+          "character": "",
+          "image": "https://resizing.flixster.com/76sd5_-WA9IKCuBWMdtI4zWcPVc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1167604_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -1047,7 +1053,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:15:50.943465Z"
+      "scraped_at": "2026-12-28T23:03:33.838113Z"
     },
     {
       "id": "bhootpori",

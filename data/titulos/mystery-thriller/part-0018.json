@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 18,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.736803Z",
+  "updated_at": "2026-12-28T23:09:08.412164Z",
   "titles": [
     {
       "id": "10010703-shuttle",
@@ -634,11 +634,11 @@
       "release_date": null,
       "runtime_minutes": 100,
       "certificate": null,
-      "rating": 8.0,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 46,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -725,6 +725,12 @@
           "name": "Juan Pablo Geretto",
           "character": "",
           "image": "https://resizing.flixster.com/1zWMfhZLdzteE9ZXuIK6z-QhJ2k=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/811578_v9_aa.jpg"
+        },
+        {
+          "id": "carmen_iriondo",
+          "name": "Carmen Iriondo",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -741,7 +747,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:10.044062Z"
+      "scraped_at": "2026-12-28T23:04:33.803034Z"
     },
     {
       "id": "basic_instinct_2",

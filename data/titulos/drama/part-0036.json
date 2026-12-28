@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 36,
   "count": 60,
-  "updated_at": "2026-12-28T06:51:40.658910Z",
+  "updated_at": "2026-12-28T22:47:49.440339Z",
   "titles": [
     {
       "id": "10006281-nana",
@@ -1454,11 +1454,11 @@
       "release_date": null,
       "runtime_minutes": 120,
       "certificate": "PG-13",
-      "rating": 7.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 141,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -1551,6 +1551,12 @@
           "name": "Earl Billings",
           "character": "",
           "image": "https://resizing.flixster.com/1P6j81LDYH9pai56sj04rCBY3xc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/241163_v9_bb.jpg"
+        },
+        {
+          "id": "undefined",
+          "name": "Kevin Connolly",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1571,7 +1577,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:59:07.263601Z"
+      "scraped_at": "2026-12-28T22:44:50.445487Z"
     },
     {
       "id": "bad_hurt",

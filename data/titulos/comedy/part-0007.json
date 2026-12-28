@@ -2,7 +2,7 @@
   "genre": "comedy",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.133003Z",
+  "updated_at": "2026-12-28T22:47:49.600912Z",
   "titles": [
     {
       "id": "10004352-going_the_distance",
@@ -1116,10 +1116,10 @@
       "release_date": null,
       "runtime_minutes": 105,
       "certificate": null,
-      "rating": 7.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 21,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1191,6 +1191,12 @@
           "name": "C. Aubrey Smith",
           "character": "",
           "image": "https://resizing.flixster.com/chtMbQK_li5uRCQJ7bYth_dxO2o=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/9949_v9_bb.jpg"
+        },
+        {
+          "id": "ruth_hussey",
+          "name": "Ruth Hussey",
+          "character": "",
+          "image": "https://resizing.flixster.com/ed_sn0C1afH9NMa94Jh5MX-9MPU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/74695_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1207,7 +1213,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:41.569199Z"
+      "scraped_at": "2026-12-28T22:43:27.262171Z"
     },
     {
       "id": "another_you",

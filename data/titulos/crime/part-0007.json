@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 7,
   "count": 60,
-  "updated_at": "2026-12-28T06:53:44.761038Z",
+  "updated_at": "2026-12-28T23:09:08.795602Z",
   "titles": [
     {
       "id": "1010249-hustle",
@@ -756,11 +756,11 @@
       "release_date": null,
       "runtime_minutes": 150,
       "certificate": "R",
-      "rating": 7.1,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 94,
-      "tomatometer_certified": true,
+      "tomatometer_count": null,
+      "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
@@ -847,6 +847,12 @@
           "name": "Jan Josef Liefers",
           "character": "",
           "image": "https://resizing.flixster.com/mnIDRhxTOVV2aGcNfU5h9NhBDLo=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/169988_v9_ba.jpg"
+        },
+        {
+          "id": "alexandra_maria_lara",
+          "name": "Alexandra Maria Lara",
+          "character": "",
+          "image": "https://resizing.flixster.com/GHWZ0WCLdLiw7Wyu7oHPLs6U_hw=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/263128_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -867,7 +873,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:14.911997Z"
+      "scraped_at": "2026-12-28T23:05:07.922215Z"
     },
     {
       "id": "before_the_devil_knows_youre_dead",

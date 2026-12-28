@@ -2,7 +2,7 @@
   "genre": "biography",
   "part": 5,
   "count": 60,
-  "updated_at": "2026-12-28T06:49:39.858604Z",
+  "updated_at": "2026-12-28T23:09:08.306156Z",
   "titles": [
     {
       "id": "1061000-rob_roy",
@@ -1144,7 +1144,7 @@
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1201,7 +1201,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T22:58:16.649060Z"
+      "scraped_at": "2026-12-28T22:41:22.819928Z"
     },
     {
       "id": "back_to_black",
@@ -1317,6 +1317,12 @@
           "name": "Sam Buchanan",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "lesley_manville",
+          "name": "Lesley Manville",
+          "character": "",
+          "image": "https://resizing.flixster.com/30foegO79YmQMQ56Zzq0JW8cBwg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/152560_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1329,15 +1335,11 @@
         {
           "name": "Stream",
           "url": "https://athome.fandango.com/content/browse/details/Back-to-Black/3224010?cmp=rt_where_to_watch"
-        },
-        {
-          "name": "Netflix",
-          "url": "https://www.netflix.com/watch/81776705?cmp=rt_where_to_watch"
         }
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-11T15:16:50.733401Z"
+      "scraped_at": "2026-12-28T23:07:14.591493Z"
     },
     {
       "id": "barry_and_joan",

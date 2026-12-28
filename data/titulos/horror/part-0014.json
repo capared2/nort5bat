@@ -2,7 +2,7 @@
   "genre": "horror",
   "part": 14,
   "count": 60,
-  "updated_at": "2026-12-28T06:47:38.997463Z",
+  "updated_at": "2026-12-28T23:01:08.179047Z",
   "titles": [
     {
       "id": "10001956-tattoo",
@@ -1282,10 +1282,10 @@
       "release_date": null,
       "runtime_minutes": 80,
       "certificate": null,
-      "rating": 6.2,
+      "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 11,
+      "tomatometer_count": null,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -1379,6 +1379,12 @@
           "name": "Charles Gould",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "adeline_thery",
+          "name": "Adeline Thery",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -1399,7 +1405,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-10T23:00:16.803733Z"
+      "scraped_at": "2026-12-28T22:49:26.951827Z"
     },
     {
       "id": "army_of_the_dead_2021",
