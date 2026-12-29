@@ -2,7 +2,7 @@
   "genre": "crime",
   "part": 24,
   "count": 9,
-  "updated_at": "2026-12-29T07:23:48.685591Z",
+  "updated_at": "2026-12-29T20:05:33.722704Z",
   "titles": [
     {
       "id": "a_cool_fish_3",
@@ -276,11 +276,11 @@
         "Crime",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 2027,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 109,
-      "certificate": null,
+      "certificate": "In Theaters Jan 8",
       "rating": null,
       "votes": null,
       "tomatometer": null,
@@ -334,7 +334,13 @@
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "fPHT3Gp_fW_f",
+        "title": "Blood Behind Us: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/880/870/thumb_D140F31C-E711-4C02-9D0C-18F9056B6DFC.jpg",
+        "seconds": 110,
+        "src": "https://link.theplatform.com/s/NGweTC/media/fPHT3Gp_fW_f?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "brendan_gabriel_murphy",
@@ -372,6 +378,12 @@
           "name": "Ramsey Krull",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "russell_quinn",
+          "name": "Russell Quinn",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -383,7 +395,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-12T09:47:03.813552Z"
+      "scraped_at": "2026-12-29T20:03:52.230357Z"
     },
     {
       "id": "casque_dor",

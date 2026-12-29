@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 19,
   "count": 60,
-  "updated_at": "2026-12-29T07:17:14.784121Z",
+  "updated_at": "2026-12-29T20:05:33.834698Z",
   "titles": [
     {
       "id": "1002526-black_sunday",
@@ -1391,7 +1391,7 @@
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/ADQn2ajNAdbdEPxnWY6r-umIhgo=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p29809_i_h10_ac.jpg",
+          "url": "https://resizing.flixster.com/BcH86SL7UsbJiJIkqCBOEBS6yfc=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/548/263/thumb_8D91DC27-DC6F-49DB-813C-54355256CF27.jpg",
           "caption": ""
         },
         {
@@ -1427,7 +1427,13 @@
           "caption": ""
         }
       ],
-      "trailer": null,
+      "trailer": {
+        "id": "591oNeGLPQRo",
+        "title": "Blood Work: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/548/263/thumb_8D91DC27-DC6F-49DB-813C-54355256CF27.jpg",
+        "seconds": 92,
+        "src": "https://link.theplatform.com/s/NGweTC/media/591oNeGLPQRo?formats=M3U+none"
+      },
       "directors": [
         {
           "id": "clint_eastwood",
@@ -1465,6 +1471,12 @@
           "name": "Tina Lifford",
           "character": "",
           "image": "https://resizing.flixster.com/_8Zh7MjPhsIBB2pbBJrrB_Wl-DU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/73817_v9_bb.jpg"
+        },
+        {
+          "id": "paul_rodriguez",
+          "name": "Paul Rodriguez",
+          "character": "",
+          "image": "https://resizing.flixster.com/5mRn7VjK3O7lZxfk_2dxYOOz9iE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1485_v9_bb.jpg"
         }
       ],
       "keywords": [],
@@ -1481,7 +1493,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-12T09:47:26.145572Z"
+      "scraped_at": "2026-12-29T20:04:14.484211Z"
     },
     {
       "id": "china_syndrome",
