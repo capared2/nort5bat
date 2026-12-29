@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 59,
   "count": 58,
-  "updated_at": "2026-12-28T22:47:49.292136Z",
+  "updated_at": "2026-12-29T07:23:48.504397Z",
   "titles": [
     {
       "id": "10007169-pied_piper",
@@ -1452,6 +1452,12 @@
           "name": "Christopher Olsen",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "roland_winters",
+          "name": "Roland Winters",
+          "character": "",
+          "image": "https://resizing.flixster.com/HtlCGnC8mVtLgo6t04EXcZDkl10=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/56253_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1463,7 +1469,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-12T09:43:32.593702Z"
+      "scraped_at": "2026-12-29T07:22:15.061746Z"
     },
     {
       "id": "billy_knight",
@@ -1475,29 +1481,61 @@
       "genres": [
         "Drama"
       ],
-      "year": null,
+      "year": 2025,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 90,
-      "certificate": "In Theaters Jan 8, 2027",
+      "certificate": "R",
       "rating": null,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 0,
+      "tomatometer_count": 1,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
       "plot": "When Alex, a troubled film student, discovers a handkerchief embroidered with the name Billy Knight among his late father's belongings, he sets off on a cinematic journey through the lost memories of Hollywood's Golden Age. A lavish meta-drama about creative ego, artistic inheritance, and the cost of building a life on someone else's stories.",
       "tagline": "",
-      "poster": "https://resizing.flixster.com/Xlo8gKshxWx2fQMN0RcyGgTJ59c=/300x450/v2/https://resizing.flixster.com/HvzhDgVT0aYeZiyUgDRfwxg9YSE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VmNDc5ODNlLTJkYWEtNDg3NC05N2M0LTU3MmZkYTMyOGVjNC5qcGc=",
+      "poster": "https://resizing.flixster.com/A3ijrkMyt0AMBANshFeqttACM8U=/300x450/v2/https://resizing.flixster.com/gnvOQ4t8nyBW9GtKiDwZuiVYhic=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzAxMDdjNzJmLWQ0NjgtNDE2Ni1iMzc3LWZlZjJlMmE0MGQxOS5qcGc=",
       "images": [
         {
-          "url": "https://resizing.flixster.com/Xlo8gKshxWx2fQMN0RcyGgTJ59c=/300x450/v2/https://resizing.flixster.com/HvzhDgVT0aYeZiyUgDRfwxg9YSE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VmNDc5ODNlLTJkYWEtNDg3NC05N2M0LTU3MmZkYTMyOGVjNC5qcGc=",
+          "url": "https://resizing.flixster.com/A3ijrkMyt0AMBANshFeqttACM8U=/300x450/v2/https://resizing.flixster.com/gnvOQ4t8nyBW9GtKiDwZuiVYhic=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzAxMDdjNzJmLWQ0NjgtNDE2Ni1iMzc3LWZlZjJlMmE0MGQxOS5qcGc=",
           "caption": ""
         },
         {
-          "url": "https://resizing.flixster.com/37YaFozSOSfJTEpNQCW_ExbqwwI=/fit-in/705x460/v2/https://resizing.flixster.com/HvzhDgVT0aYeZiyUgDRfwxg9YSE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2VmNDc5ODNlLTJkYWEtNDg3NC05N2M0LTU3MmZkYTMyOGVjNC5qcGc=",
+          "url": "https://resizing.flixster.com/XFREO_d8GlMwdqOi55D-llw1wgM=/620x336/v2/https://resizing.flixster.com/bKsfSMaVtZ7B6lZfme7Ih1Zefs4=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2RkZmRhMzc2LTEwZGUtNGUyNi04YzgyLWY3NDM1ZWU2N2UyNi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/Ald2GDOdeOSdaIqPL-o9F6cmP6o=/fit-in/705x460/v2/https://resizing.flixster.com/dZ5DV_EjqDAszdmsAT4lmxlgEUs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U0YWRjNjQwLTNiZjUtNGQ5Zi05MGVhLTU0ZDQ0OTAwOWQwYS5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/71FgRnSTH_wkrErGEbwuBUf8W1A=/fit-in/705x460/v2/https://resizing.flixster.com/bKsfSMaVtZ7B6lZfme7Ih1Zefs4=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2RkZmRhMzc2LTEwZGUtNGUyNi04YzgyLWY3NDM1ZWU2N2UyNi5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/azxPvrt9673Den0WWjZVV6as6LE=/fit-in/705x460/v2/https://resizing.flixster.com/z9Cjf57EdCk_7jOxY3cn8mbAVwQ=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2E5NzU5MjFjLTFkZDMtNDM3Zi04YzdhLThmMTJmMDcwMjRhZC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/VvYwqKVBkVob3BnwsMdEl56XGLU=/fit-in/705x460/v2/https://resizing.flixster.com/IibEG9IzmlPQl9DA1shaDp2kH-c=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzg3ODZmZDI2LTcyNDItNDhkZS04ZTJjLTRjOTk0N2ZhYjQ1NC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/4hCx8mmB5VdJmkWtO2FqtVmlYhY=/fit-in/705x460/v2/https://resizing.flixster.com/q5LiVGiL71-3t_27X8rEIKSJR6Q=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZmMzc3NTg4LTM2MWMtNGYzZS1iM2M0LWZmMjNiOGNiZWEyMy5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/SxJi2RM6jnae_hDvFw15aBv2bx4=/fit-in/705x460/v2/https://resizing.flixster.com/LY3um-4qILLc76dgV2Bjss6cMlY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzEyM2ZiNmY4LWZlOWEtNDAxZS1iNGUyLWMwMjU1M2ZkOGUwMC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/W1evwz39AVMtLe8JAyzPcIbLfOQ=/fit-in/705x460/v2/https://resizing.flixster.com/XWE7qACPtRZzzU1xNog0SJNCdHY=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzkyOTM2NGJlLTU1ZjUtNDBjNS04NjViLTA2YzE2OTc3MGViYS5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/Wj8UHWJZCod5gH9HuOFTfuslw6Y=/fit-in/705x460/v2/https://resizing.flixster.com/stqxfEeinBSWsdg3KIHu-Vz3P9Y=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2E5YWUxYjBkLTM0Y2UtNGNjOC05ZjBmLWQ0NmRiYjAxMDRjYS5qcGc=",
           "caption": ""
         }
       ],
@@ -1511,22 +1549,22 @@
       "writers": [],
       "cast": [
         {
+          "id": "charlie_heaton",
+          "name": "Charlie Heaton",
+          "character": "",
+          "image": "https://resizing.flixster.com/xrbEvTlEjuuxTcbVjGo0zlMxqgc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002NGJ4W.jpg"
+        },
+        {
+          "id": "diana_silvers",
+          "name": "Diana Silvers",
+          "character": "",
+          "image": "https://resizing.flixster.com/2NwN9owZc_nlfIzdL_It-8o39tY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1158533_v9_bb.jpg"
+        },
+        {
           "id": "al_pacino",
           "name": "Al Pacino",
           "character": "",
           "image": "https://resizing.flixster.com/CwoXI3Wv77d65yfJ21YaR3LZVhY=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/2657_v9_bb.jpg"
-        },
-        {
-          "id": "patrick_schwarzenegger",
-          "name": "Patrick Schwarzenegger",
-          "character": "",
-          "image": "https://resizing.flixster.com/UIDBuIlfEhvg8oxhVe9JhGi-HH0=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/705660_v9_bd.jpg"
-        },
-        {
-          "id": "angela_sarafyan",
-          "name": "Angela Sarafyan",
-          "character": "",
-          "image": "https://resizing.flixster.com/lzpMVT-WqV7O4a2VbvUlK0tc_0I=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/256156_v9_bc.jpg"
         },
         {
           "id": "sara_sampaio",
@@ -1535,10 +1573,16 @@
           "image": "https://resizing.flixster.com/oBEbbE6tFvDlwBVf_VANnYref_Q=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/936769_v9_bb.jpg"
         },
         {
-          "id": "elsie_hewitt",
-          "name": "Elsie Hewitt",
+          "id": "billy_zane",
+          "name": "Billy Zane",
           "character": "",
-          "image": "https://resizing.flixster.com/hr6iWkDu7qHJwqTWEzXnnpxGcuI=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/1346147_v9_aa.jpg"
+          "image": "https://resizing.flixster.com/_8-GtL2C_op3WMocIWGkngA9EFc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0028CS74.jpg"
+        },
+        {
+          "id": "wesley_pentz",
+          "name": "Diplo",
+          "character": "",
+          "image": "https://resizing.flixster.com/33TwI2uJoG0i5vTIHIEo3KG_wuE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG00268TG0.jpg"
         }
       ],
       "keywords": [],
@@ -1550,7 +1594,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-12T09:43:53.544429Z"
+      "scraped_at": "2026-12-29T07:22:35.695103Z"
     },
     {
       "id": "clarissa",
