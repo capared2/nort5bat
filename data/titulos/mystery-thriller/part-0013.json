@@ -2,7 +2,7 @@
   "genre": "mystery-thriller",
   "part": 13,
   "count": 60,
-  "updated_at": "2026-12-29T20:03:33.208287Z",
+  "updated_at": "2026-12-30T06:45:58.059658Z",
   "titles": [
     {
       "id": "1011319-juggernaut",
@@ -1826,6 +1826,12 @@
           "name": "Tom Wilkinson",
           "character": "",
           "image": "https://resizing.flixster.com/yZsMtyIeu53kcjCY8LE42ashUO8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/63163_v9_bc.jpg"
+        },
+        {
+          "id": "tim_curry",
+          "name": "Tim Curry",
+          "character": "",
+          "image": "https://resizing.flixster.com/5nL_jGEU8jiJ6CQj2zv7US8vBcE=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/72978_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -1837,7 +1843,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-13T04:39:07.233875Z"
+      "scraped_at": "2026-12-30T06:40:19.850249Z"
     },
     {
       "id": "catfish",
@@ -1927,7 +1933,20 @@
         }
       ],
       "writers": [],
-      "cast": [],
+      "cast": [
+        {
+          "id": "wendy_whelan_2",
+          "name": "Wendy Whelan",
+          "character": "",
+          "image": "https://resizing.flixster.com/raHV9NeSt1p2cpsEnGbx1-MrqHg=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0038J5XH.jpg"
+        },
+        {
+          "id": "tiler_peck",
+          "name": "Tiler Peck",
+          "character": "",
+          "image": "https://resizing.flixster.com/mZiJpmkZ5UuQwSJzbTfPTo8p0y8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG002HPQ46.jpg"
+        }
+      ],
       "keywords": [],
       "countries": [],
       "languages": [],
@@ -1946,7 +1965,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-13T21:47:42.245318Z"
+      "scraped_at": "2026-12-30T06:44:44.724096Z"
     },
     {
       "id": "compromising_positions",
