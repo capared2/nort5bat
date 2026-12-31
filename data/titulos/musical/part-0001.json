@@ -2,7 +2,7 @@
   "genre": "musical",
   "part": 1,
   "count": 59,
-  "updated_at": "2026-12-30T22:39:19.947516Z",
+  "updated_at": "2026-12-31T06:40:35.112318Z",
   "titles": [
     {
       "id": "1036999-shout",
@@ -1322,15 +1322,15 @@
       "release_date": null,
       "runtime_minutes": 123,
       "certificate": "PG-13",
-      "rating": null,
+      "rating": 7.3,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": null,
-      "tomatometer_certified": false,
+      "tomatometer_count": 254,
+      "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
       "metascore": null,
-      "plot": "",
+      "plot": "Award-winning director Joe Wright envelops moviegoers in a symphony of emotions with music, romance, and beauty in Cyrano, re-imagining the timeless tale of a heartbreaking love triangle. A man ahead of his time, Cyrano de Bergerac (played by Peter Dinklage) dazzles whether with ferocious wordplay at a verbal joust or with brilliant swordplay in a duel. But, convinced that his appearance renders him unworthy of the love of a devoted friend, the luminous Roxanne (Haley Bennett), Cyrano has yet to declare his feelings for her -- and Roxanne has fallen in love, at first sight, with Christian (Kelvin Harrison, Jr.).",
       "tagline": "",
       "poster": "https://resizing.flixster.com/Mhxev2EsmcMGQ_frQ7m1gmJvnwg=/300x450/v2/https://resizing.flixster.com/x__MRHYR-6L0rAGus1tbnmmYXEc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzVjMjRmMTdjLWNmYmUtNDUxZS1iNDQyLTBlYThlNDBmNzliNC5qcGc=",
       "images": [
@@ -1419,6 +1419,12 @@
           "name": "Bashir Salahuddin",
           "character": "",
           "image": "https://resizing.flixster.com/D7GBHKZsFqPN0JzqUpJKHYqz_Qc=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/253927_v9_ba.jpg"
+        },
+        {
+          "id": "monica_dolan",
+          "name": "Monica Dolan",
+          "character": "",
+          "image": "https://resizing.flixster.com/M38N1DLc3Hp9qOPOPKXXbPeRn7k=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/233928_v9_bc.jpg"
         }
       ],
       "keywords": [],
@@ -1439,7 +1445,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-14T14:24:47.382291Z"
+      "scraped_at": "2026-12-31T06:37:02.594766Z"
     },
     {
       "id": "david_byrnes_american_utopia",
@@ -1534,7 +1540,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-15T14:02:23.518326Z"
+      "scraped_at": "2026-12-31T06:39:48.679056Z"
     },
     {
       "id": "dear_evan_hansen",

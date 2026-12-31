@@ -2,7 +2,7 @@
   "genre": "war",
   "part": 6,
   "count": 10,
-  "updated_at": "2026-12-29T07:17:14.228323Z",
+  "updated_at": "2026-12-31T06:40:34.923643Z",
   "titles": [
     {
       "id": "1133964-king_arthur",
@@ -434,15 +434,15 @@
         "History",
         "Drama"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 120,
-      "certificate": null,
+      "certificate": "Now Playing",
       "rating": 7.8,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 41,
+      "tomatometer_count": 71,
       "tomatometer_certified": true,
       "audience_score": null,
       "audience_count": null,
@@ -536,6 +536,12 @@
           "name": "Boris Bouchat",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "mathieu_carpentier",
+          "name": "Mathieu Carpentier",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
       ],
       "keywords": [],
@@ -544,10 +550,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Coward/5496199?cmp=rt_where_to_watch"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-14T14:21:47.734630Z"
+      "scraped_at": "2026-12-31T06:33:59.906895Z"
     },
     {
       "id": "de_gaulle_part_ii_liberty",
@@ -567,10 +578,10 @@
       "release_date": null,
       "runtime_minutes": 157,
       "certificate": "Dec 2026",
-      "rating": null,
+      "rating": 8.4,
       "votes": null,
       "tomatometer": null,
-      "tomatometer_count": 9,
+      "tomatometer_count": 10,
       "tomatometer_certified": false,
       "audience_score": null,
       "audience_count": null,
@@ -640,10 +651,10 @@
           "image": "https://resizing.flixster.com/9EenILUQvEYAORpxPOYGmEfB3Ng=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/76257_v9_ba.jpg"
         },
         {
-          "id": "undefined",
+          "id": "karim_leklou",
           "name": "Karim Leklou",
           "character": "",
-          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+          "image": "https://resizing.flixster.com/anIl5_dhPcBnVuDqYQBAxnSfFF8=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/671251_v9_ba.jpg"
         }
       ],
       "keywords": [],
@@ -664,7 +675,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-15T14:03:03.482882Z"
+      "scraped_at": "2026-12-31T06:40:28.558575Z"
     },
     {
       "id": "flyboys",
