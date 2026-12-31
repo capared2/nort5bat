@@ -1,8 +1,8 @@
 {
   "genre": "horror",
   "part": 36,
-  "count": 31,
-  "updated_at": "2026-12-30T22:41:21.753847Z",
+  "count": 32,
+  "updated_at": "2026-12-31T19:56:58.530493Z",
   "titles": [
     {
       "id": "a_good_hand_wasted",
@@ -687,7 +687,7 @@
         "Horror",
         "Mystery & Thriller"
       ],
-      "year": null,
+      "year": 2026,
       "end_year": null,
       "release_date": null,
       "runtime_minutes": 109,
@@ -785,8 +785,125 @@
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "undefined",
+          "id": "alex_camacho",
           "name": "Alex Camacho",
+          "character": "",
+          "image": "https://resizing.flixster.com/kvMDu8cUIPq8qiPWzwQkPNAxZpU=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/GNLZZGG0028HW02.jpg"
+        }
+      ],
+      "keywords": [],
+      "countries": [],
+      "languages": [],
+      "companies": [],
+      "budget": null,
+      "gross_worldwide": null,
+      "streaming": [
+        {
+          "name": "Stream",
+          "url": "https://athome.fandango.com/content/browse/details/Dead-of-Night/5288279?cmp=rt_where_to_watch"
+        }
+      ],
+      "similar": [],
+      "source": "rottentomatoes.com",
+      "scraped_at": "2026-12-31T19:55:09.274236Z"
+    },
+    {
+      "id": "death_bitch_2024",
+      "url": "https://www.rottentomatoes.com/m/death_bitch_2024",
+      "category": "horror",
+      "type": "movie",
+      "title": "Death Bitch",
+      "original_title": "Death Bitch",
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "year": 2024,
+      "end_year": null,
+      "release_date": null,
+      "runtime_minutes": 87,
+      "certificate": null,
+      "rating": null,
+      "votes": null,
+      "tomatometer": null,
+      "tomatometer_count": 2,
+      "tomatometer_certified": false,
+      "audience_score": null,
+      "audience_count": null,
+      "metascore": null,
+      "plot": "Alexis Walker lost her mother and brother in a home invasion. Now, Alexis has become a vigilante and walks the streets in search of vengeance. All the while a serial killer known as The South Bay Slasher adds more victims to his list.",
+      "tagline": "",
+      "poster": "https://resizing.flixster.com/2ia4prMjAo1xF-w6psAxfNftNBs=/300x450/v2/https://resizing.flixster.com/zlAzTz2xZ7mWU0GKzV8GaMX4aCc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q5MWU0YTdkLTNlNjYtNGFiZi1iYjM5LTllYzdlZDY4NWY1ZC5qcGc=",
+      "images": [
+        {
+          "url": "https://resizing.flixster.com/2ia4prMjAo1xF-w6psAxfNftNBs=/300x450/v2/https://resizing.flixster.com/zlAzTz2xZ7mWU0GKzV8GaMX4aCc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q5MWU0YTdkLTNlNjYtNGFiZi1iYjM5LTllYzdlZDY4NWY1ZC5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/DR9U7uBgvEicVil2wOwa0NEPpKE=/620x336/v2/https://statcdn.fandango.com/MPX/image/NBCU_Fandango/914/835/thumb_DBABF4A2-4684-4B92-B253-EB08F02C240B.jpg",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/lGJC63TT1x9-TtfOcCVH3GPRB6o=/fit-in/705x460/v2/https://resizing.flixster.com/kM5YoKTDbyKoV8t55W8l4F-T96c=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzMxNjgzMzcxLWZiNGYtNDNiNC05NjFlLTJkMzc5MDljOWYyZS5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/xaE_LnS69yfiawRqV2EHhvNyUMA=/fit-in/705x460/v2/https://resizing.flixster.com/x-56JRjPtNWkKLR-_hP3yAscUrA=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2ZlODk1NGNjLWRiNGUtNDM3My1iZWUwLTdhNmFlYTJjYzgwZS5qcGc=",
+          "caption": ""
+        },
+        {
+          "url": "https://resizing.flixster.com/O8qwo9tuS-XUCX5CGjeNoF3I54E=/fit-in/705x460/v2/https://resizing.flixster.com/zlAzTz2xZ7mWU0GKzV8GaMX4aCc=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q5MWU0YTdkLTNlNjYtNGFiZi1iYjM5LTllYzdlZDY4NWY1ZC5qcGc=",
+          "caption": ""
+        }
+      ],
+      "trailer": {
+        "id": "_Bgvyc84zLNU",
+        "title": "Death Bitch: Trailer 1",
+        "thumbnail": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/914/835/thumb_DBABF4A2-4684-4B92-B253-EB08F02C240B.jpg",
+        "seconds": 151,
+        "src": "https://link.theplatform.com/s/NGweTC/media/_Bgvyc84zLNU?formats=M3U+none"
+      },
+      "directors": [
+        {
+          "id": "ken_brewer",
+          "name": "Ken Brewer"
+        }
+      ],
+      "writers": [],
+      "cast": [
+        {
+          "id": "august_kyss",
+          "name": "August Kyss",
+          "character": "",
+          "image": "https://resizing.flixster.com/JH6EhM_fwAKNvlwpsO9cYJK7CXw=/120x150/v2/https://resizing.flixster.com/5Ni9W20D86zuet052Qy97tmE5vc=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvZWZhMzIyMzEtZDFjNS00MmU5LWFiMjktZmJkYTc3YWEyM2IzLmpwZw=="
+        },
+        {
+          "id": "traci_burr",
+          "name": "Traci Burr",
+          "character": "",
+          "image": "https://resizing.flixster.com/1c2lSOi2cpb2mfpDodJlSzgvNZE=/120x150/v2/https://resizing.flixster.com/1QTtF0NfnjWt3wpECG_apDTi2k8=/ems.cHJkLWVtcy1hc3NldHMvY2VsZWJyaXRpZXMvZjUyOWI0YzUtZTk4ZC00NTQxLTg4NzgtMThhMDA0NTE4NGQ2LmpwZw=="
+        },
+        {
+          "id": "bridget_powers",
+          "name": "Bridget Powers",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "doug_waugh",
+          "name": "Doug Waugh",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "linnea_swanson",
+          "name": "Linnea Swanson",
+          "character": "",
+          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+        },
+        {
+          "id": "alana_dro",
+          "name": "Alana Dro",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         }
@@ -800,7 +917,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-15T14:03:32.727903Z"
+      "scraped_at": "2026-12-31T19:56:10.390689Z"
     },
     {
       "id": "fresh_meat_2013",

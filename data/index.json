@@ -1,13 +1,13 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2026-12-30T06:46:33.238714Z",
-  "total_titles": 21316,
+  "generated_at": "2026-12-31T20:03:39.023961Z",
+  "total_titles": 21317,
   "total_genres": 27,
   "genres": [
     {
       "genre": "drama",
       "name": "Drama",
-      "titles": 3735,
+      "titles": 3736,
       "files": [
         {
           "file": "titulos/drama/part-0001.json",
@@ -259,7 +259,7 @@
         },
         {
           "file": "titulos/drama/part-0063.json",
-          "count": 20
+          "count": 21
         }
       ],
       "tagged": 9705
@@ -854,12 +854,12 @@
           "count": 23
         }
       ],
-      "tagged": 2310
+      "tagged": 2311
     },
     {
       "genre": "horror",
       "name": "Horror",
-      "titles": 2129,
+      "titles": 2130,
       "files": [
         {
           "file": "titulos/horror/part-0001.json",
@@ -1003,10 +1003,10 @@
         },
         {
           "file": "titulos/horror/part-0036.json",
-          "count": 31
+          "count": 32
         }
       ],
-      "tagged": 2134
+      "tagged": 2135
     },
     {
       "genre": "romance",
@@ -1311,7 +1311,7 @@
     {
       "genre": "sci-fi",
       "name": "Sci-Fi",
-      "titles": 841,
+      "titles": 840,
       "files": [
         {
           "file": "titulos/sci-fi/part-0001.json",
@@ -1371,10 +1371,10 @@
         },
         {
           "file": "titulos/sci-fi/part-0015.json",
-          "count": 3
+          "count": 2
         }
       ],
-      "tagged": 998
+      "tagged": 997
     },
     {
       "genre": "kids-family",
