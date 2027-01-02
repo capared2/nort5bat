@@ -1,6 +1,6 @@
 {
   "source": "rottentomatoes.com",
-  "generated_at": "2027-01-01T20:04:32.186658Z",
+  "generated_at": "2027-01-02T06:40:27.862959Z",
   "total_titles": 21317,
   "total_genres": 28,
   "genres": [
@@ -626,7 +626,7 @@
           "count": 5
         }
       ],
-      "tagged": 4087
+      "tagged": 4086
     },
     {
       "genre": "documentary",
@@ -1142,7 +1142,7 @@
           "count": 31
         }
       ],
-      "tagged": 1521
+      "tagged": 1520
     },
     {
       "genre": "crime",
@@ -1306,12 +1306,12 @@
           "count": 16
         }
       ],
-      "tagged": 1028
+      "tagged": 1027
     },
     {
       "genre": "sci-fi",
       "name": "Sci-Fi",
-      "titles": 840,
+      "titles": 839,
       "files": [
         {
           "file": "titulos/sci-fi/part-0001.json",
@@ -1371,10 +1371,10 @@
         },
         {
           "file": "titulos/sci-fi/part-0015.json",
-          "count": 2
+          "count": 1
         }
       ],
-      "tagged": 997
+      "tagged": 996
     },
     {
       "genre": "kids-family",
@@ -1386,7 +1386,7 @@
           "count": 43
         }
       ],
-      "tagged": 909
+      "tagged": 908
     },
     {
       "genre": "biography",
@@ -1678,11 +1678,11 @@
     {
       "genre": "other",
       "name": "Other",
-      "titles": 4,
+      "titles": 5,
       "files": [
         {
           "file": "titulos/other/part-0001.json",
-          "count": 4
+          "count": 5
         }
       ],
       "tagged": 21

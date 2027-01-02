@@ -2,7 +2,7 @@
   "genre": "drama",
   "part": 42,
   "count": 60,
-  "updated_at": "2027-01-01T20:01:57.872170Z",
+  "updated_at": "2027-01-02T06:40:00.926041Z",
   "titles": [
     {
       "id": "10005104-intruder",
@@ -2947,10 +2947,10 @@
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "undefined",
+          "id": "joanne_baron",
           "name": "Joanne Baron",
           "character": "",
-          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+          "image": "https://resizing.flixster.com/mjglbsHkRz_p605YYRAjQ6FFAjA=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/78279_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -2959,10 +2959,15 @@
       "companies": [],
       "budget": null,
       "gross_worldwide": null,
-      "streaming": [],
+      "streaming": [
+        {
+          "name": "Prime Video",
+          "url": "http://www.amazon.com/gp/product/B0GXHDYPN8/ref=pv_ag_gcf?cmp=rt_where_to_watch&tag=rottetomao-20"
+        }
+      ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-17T06:06:09.289573Z"
+      "scraped_at": "2027-01-02T06:36:59.596007Z"
     },
     {
       "id": "free_in_deed",
@@ -3078,7 +3083,7 @@
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "undefined",
+          "id": "kathy_smith",
           "name": "Kathy Smith",
           "character": "",
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
@@ -3102,7 +3107,7 @@
       ],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-17T13:14:39.450241Z"
+      "scraped_at": "2027-01-02T06:37:22.622352Z"
     },
     {
       "id": "frontiere_de_laube",
@@ -3212,10 +3217,10 @@
           "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
         },
         {
-          "id": "undefined",
+          "id": "jerome_robart",
           "name": "Jérôme Robart",
           "character": "",
-          "image": "https://resizing.flixster.com/4cVv9MTcdKmVak6KwbsssaRFnFg=/120x150/v2/https://images.fandango.com/cms/assets/b0cefeb0-b6a8-11ed-81d8-51a487a38835--poster-default-thumbnail.jpg"
+          "image": "https://resizing.flixster.com/shbsaC9TB3EMhdg9qLHjM_ALJ6E=/120x150/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/263991_v9_aa.jpg"
         }
       ],
       "keywords": [],
@@ -3227,7 +3232,7 @@
       "streaming": [],
       "similar": [],
       "source": "rottentomatoes.com",
-      "scraped_at": "2026-12-17T13:16:17.545528Z"
+      "scraped_at": "2027-01-02T06:39:04.111689Z"
     },
     {
       "id": "grocers_son",
